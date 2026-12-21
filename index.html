@@ -2,103 +2,52 @@
 <html lang="hi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>मरीन ड्राइव पे साथ-साथ</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Hind:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--sea:#081428;--sea2:#0d2142;--land:#121722;--ink:#f7efe2;--mut:#a7b1c6;--gold:#ffcf6b;--me:#4fd8c8;--her:#ff78aa}
-*{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{margin:0;background:var(--sea);color:var(--ink);font:16px/1.5 Hind,system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column;min-height:100dvh}
-h1,h2{font-family:"Tiro Devanagari Hindi",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+:root{--gold:#ffcf6b;--me:#4fd8c8;--her:#ff78aa;--ink:#f7efe2}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#0a1428;color:var(--ink);font:16px/1.45 Hind,system-ui,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
 button{font:inherit;color:inherit;cursor:pointer}
-button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .hide{display:none!important}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#hud{position:fixed;top:0;left:0;right:0;padding:calc(10px + env(safe-area-inset-top)) 12px 0;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:6px}
+#st{background:rgba(8,16,34,.78);border:1px solid #2c3a5c;border-radius:999px;padding:6px 16px;font-weight:600;font-size:15px;text-align:center;max-width:94vw}
+#bar{position:relative;width:min(320px,80vw);height:22px}
+#bar .ln{position:absolute;left:0;right:0;top:10px;height:3px;background:rgba(255,207,107,.35);border-radius:3px}
+#bar .d{position:absolute;top:4px;width:14px;height:14px;border-radius:50%;border:2px solid #fff;transform:translateX(-50%)}
+#bar small{position:absolute;top:-2px;font-size:11px;color:#c9d2e6}
+#dm{background:var(--me)}#dh{background:var(--her)}
+#hint{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom));left:0;right:0;display:flex;justify-content:space-between;padding:0 16px;font-size:13px;color:#c9d2e6;pointer-events:none;opacity:.85}
+#joy{position:fixed;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);pointer-events:none}
+#knob{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:rgba(255,207,107,.85)}
+.ov{position:fixed;inset:0;background:rgba(4,10,22,.8);display:grid;place-items:center;padding:20px;z-index:5;touch-action:auto}
+.box{background:#101a30;border:1px solid #2c3a5c;border-radius:22px;padding:24px 22px;max-width:420px;width:100%;text-align:center}
+.box h2{font:400 30px/1.15 "Tiro Devanagari Hindi",serif;color:var(--gold);margin:0 0 10px}
+.box p{margin:0 0 16px;font-size:17px;white-space:pre-line}
+.box button{min-height:52px;border-radius:14px;border:0;padding:0 18px;font-size:17px;font-weight:600;width:100%;margin-top:8px}
+#pA{background:var(--me);color:#06201d}#pR{background:var(--her);color:#2a0716}#cBtn{background:var(--gold);color:#221705}
+#cSign{color:#a7b1c6;font-size:15px;margin-top:-6px}
+#load{position:fixed;inset:0;display:grid;place-items:center;font-size:18px;color:var(--gold)}
 </style>
 </head>
 <body>
-
-<style>
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px 6px;max-width:640px;width:100%;margin:0 auto}
-header h1{font-size:clamp(24px,6vw,34px);color:var(--gold)}
-header p{margin:2px 0 0;color:var(--mut);font-size:14px}
-#reset{background:none;border:1px solid #33405c;border-radius:999px;padding:8px 14px;font-size:13px;color:var(--mut);min-height:40px;flex:none}
-</style>
-<header>
-  <div>
-    <h1>मरीन ड्राइव पे साथ-साथ</h1>
-    <p>नरीमन पॉइंट से गिरगाँव चौपाटी तक</p>
-  </div>
-  <button id="reset" type="button">फिर से शुरू</button>
-</header>
-
-<style>
-#wrap{flex:1;display:flex;justify-content:center;padding:0 8px;min-height:0}
-#map{width:100%;max-width:640px;height:auto;max-height:64dvh;display:block}
-.cpt{font:600 11px Hind,sans-serif;fill:var(--ink);paint-order:stroke;stroke:#0b1222;stroke-width:3px}
-.nm{font:600 11px Hind,sans-serif;paint-order:stroke;stroke:#0b1222;stroke-width:3px;text-anchor:middle}
-#heart{transition:opacity .4s}
-@keyframes beat{50%{transform:scale(1.25)}}
-#heart path{animation:beat 1s infinite;transform-box:fill-box;transform-origin:center}
-</style>
-<div id="wrap">
-<svg id="map" viewBox="0 0 400 560" role="img" aria-label="रात में मरीन ड्राइव का नक्शा, जिस पर दो तीर साथ चलते हैं">
-  <defs>
-    <radialGradient id="sg" cx="20%" cy="15%" r="90%"><stop offset="0" stop-color="#16305c"/><stop offset="1" stop-color="#081428"/></radialGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <rect width="400" height="560" fill="url(#sg)"/>
-  <g id="stars" fill="#fff"></g>
-  <circle cx="72" cy="78" r="22" fill="#fff4d6" filter="url(#glow)"/>
-  <circle cx="81" cy="72" r="20" fill="#11264b"/>
-  <g stroke="#2a4a7a" stroke-width="1" fill="none" opacity=".6">
-    <path d="M20 300 q12 -5 24 0 t24 0"/><path d="M110 150 q12 -5 24 0 t24 0"/><path d="M14 450 q12 -5 24 0 t24 0"/><path d="M190 90 q12 -5 24 0 t24 0"/>
-  </g>
-  <path d="M70 545 C 52 395, 118 262, 205 200 S 330 118, 362 68 L400 60 L400 560 L60 560 Z" fill="var(--land)"/>
-  <g id="bld"></g>
-  <path id="road" d="M70 545 C 52 395, 118 262, 205 200 S 330 118, 362 68" fill="none" stroke="#2b3244" stroke-width="12" stroke-linecap="round"/>
-  <path d="M70 545 C 52 395, 118 262, 205 200 S 330 118, 362 68" fill="none" stroke="#4a5470" stroke-width="1" stroke-dasharray="5 6"/>
-  <g id="lights" fill="var(--gold)" filter="url(#glow)"></g>
-  <g id="cps"></g>
-  <g id="heart" opacity="0"><path d="M0 4 C-9 -3 -6 -11 0 -6 C6 -11 9 -3 0 4Z" fill="#ff4f8b" filter="url(#glow)"/></g>
-  <g id="gHer" opacity=".35"><g class="ar"><path d="M0 -10 L7.5 8 L0 3.5 L-7.5 8Z" fill="var(--her)" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></g><text class="nm" y="-15" fill="var(--her)">रश्मि</text></g>
-  <g id="gMe"><g class="ar"><path d="M0 -10 L7.5 8 L0 3.5 L-7.5 8Z" fill="var(--me)" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></g><text class="nm" y="-15" fill="var(--me)">आशुतोष</text></g>
-</svg>
+<div id="load">मरीन ड्राइव लोड हो रहा है…</div>
+<canvas id="c"></canvas>
+<div id="hud">
+  <div id="st">साथी से जुड़ रहे हैं…</div>
+  <div id="bar"><div class="ln"></div><small style="left:0">नरीमन पॉइंट</small><small style="right:0">चौपाटी</small><div class="d" id="dh" style="left:0"></div><div class="d" id="dm" style="left:0"></div></div>
 </div>
+<div id="hint"><span>← बाएँ तरफ़ उंगली रखकर चलो</span><span>दाएँ तरफ़ खींचकर घूमो →</span></div>
+<div id="joy" class="hide"><div id="knob"></div></div>
 
-<style>
-#panel{max-width:640px;width:100%;margin:0 auto;padding:10px 16px calc(16px + env(safe-area-inset-bottom))}
-#status{margin:0 0 4px;font-size:17px;font-weight:600;min-height:1.5em}
-#sub{margin:0 0 12px;color:var(--mut);font-size:14px;min-height:1.4em}
-#go{width:100%;min-height:64px;border:0;border-radius:18px;background:var(--gold);color:#221705;font-size:19px;font-weight:600;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:transform .1s,background .2s}
-#go.on{transform:scale(.97);background:#ffe0a0}
-#go:disabled{background:#3a4258;color:#8c95aa}
-</style>
-<section id="panel">
-  <p id="status">साथी से जुड़ रहे हैं…</p>
-  <p id="sub">नीचे वाला बटन दबाए रखो, तीर आगे चलेगा</p>
-  <button id="go" type="button">दबाए रखो, साथ चलो</button>
-</section>
-
-<style>
-.ov{position:fixed;inset:0;background:rgba(4,10,22,.82);display:grid;place-items:center;padding:20px;z-index:5}
-.box{background:#101a30;border:1px solid #2c3a5c;border-radius:22px;padding:24px 22px;max-width:420px;width:100%;text-align:center}
-.box h2{font-size:30px;color:var(--gold);margin-bottom:10px}
-.box p{margin:0 0 18px;color:var(--ink);font-size:17px;white-space:pre-line}
-.box button{min-height:52px;border-radius:14px;border:0;padding:0 18px;font-size:17px;font-weight:600;width:100%;margin-top:8px}
-#pAshu{background:var(--me);color:#06201d}
-#pRisu{background:var(--her);color:#2a0716}
-#cBtn{background:var(--gold);color:#221705}
-#cSign{color:var(--mut);font-size:15px;margin-top:-8px}
-</style>
 <div id="pick" class="ov">
   <div class="box">
     <h2>तुम कौन हो?</h2>
-    <p>अपना नाम चुनो, फिर दोनों साथ चलेंगे</p>
-    <button id="pAshu" type="button">मैं आशुतोष हूँ</button>
-    <button id="pRisu" type="button">मैं रश्मि हूँ</button>
+    <p>अपना नाम चुनो, फिर दोनों साथ घूमेंगे</p>
+    <button id="pA" type="button">मैं आशुतोष हूँ</button>
+    <button id="pR" type="button">मैं रश्मि हूँ</button>
   </div>
 </div>
 <div id="card" class="ov hide">
@@ -110,102 +59,156 @@ header p{margin:2px 0 0;color:var(--mut);font-size:14px}
   </div>
 </div>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/mqtt@5.10.1/dist/mqtt.min.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i), NS='http://www.w3.org/2000/svg';
-const road=$('road'), L=road.getTotalLength();
+const $=i=>document.getElementById(i);
+if(!window.THREE){$('load').textContent='3D लोड नहीं हुआ — इंटरनेट चेक करके पेज दोबारा खोलो';throw 0}
 const NAME={ashu:'आशुतोष',risu:'रश्मि'};
 const POEM='रूठी हो तुम तो, दिन भी अधूरा लगता है,\nतुम्हारी हँसी बिना, हर रंग फीका लगता है।\nमाफ़ कर दो रश्मि, अब और न सताऊँगा,\nएक मुस्कान दे दो, बस उसी पे जी जाऊँगा।';
+const END=-495;
 const CP=[
- {p:.25,n:'कटिंग चाय',t:'पहली चाय साथ में',m:'दो कटिंग चाय, एक तुम्हारी, एक मेरी।\nगरम है, फूँक मार के पीना।'},
- {p:.5,n:'समंदर किनारे',t:'थोड़ा बैठते हैं',m:'ये लहरें गिनो,\nमैं तब तक तुम्हें देखता हूँ।'},
- {p:.75,n:'भुट्टे वाला',t:'नींबू-मिर्च वाला भुट्टा',m:'आधा तुम्हारा, आधा मेरा।\nपर बड़ा वाला हिस्सा तुम ही लेना।'},
- {p:1,n:'गिरगाँव चौपाटी',t:'हम पहुँच गए',m:POEM,end:1}
+ {x:3,z:-120,n:'कटिंग चाय',t:'पहली चाय साथ में',m:'दो कटिंग चाय, एक तुम्हारी, एक मेरी।\nगरम है, फूँक मार के पीना।'},
+ {x:-3.5,z:-250,n:'समंदर किनारे',t:'थोड़ा बैठते हैं',m:'ये लहरें गिनो,\nमैं तब तक तुम्हें देखता हूँ।'},
+ {x:3,z:-370,n:'भुट्टे वाला',t:'नींबू-मिर्च वाला भुट्टा',m:'आधा तुम्हारा, आधा मेरा।\nपर बड़ा वाला हिस्सा तुम ही लेना।'},
+ {x:0,z:-492,n:'गिरगाँव चौपाटी',t:'हम पहुँच गए',m:POEM,end:1}
 ];
-const SPEED=1/80000;
-let me=null, other=null, p=0, peer=null, peerOn=false, room=null, failed=false, lastSeen=-1e9, holding=false, seen={}, lastSend=0, lastBeat=0, cardOpen=false;
 
-function el(t,a,parent){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);parent.appendChild(e);return e}
-function pos(q,off){const d=Math.max(0,Math.min(1,q))*L,a=road.getPointAtLength(d),b=road.getPointAtLength(Math.min(L,d+1)),c=road.getPointAtLength(Math.max(0,d-1));const tx=b.x-c.x,ty=b.y-c.y,n=Math.hypot(tx,ty)||1;return{x:a.x-(ty/n)*off,y:a.y+(tx/n)*off,ang:Math.atan2(ty,tx)*180/Math.PI}}
+// ---------- renderer / scene ----------
+const cv=$('c');
+const R=new THREE.WebGLRenderer({canvas:cv,antialias:true});
+R.setPixelRatio(Math.min(devicePixelRatio,1.75));
+R.outputEncoding=THREE.sRGBEncoding;
+const S=new THREE.Scene();
+S.background=new THREE.Color(0x0b1730);
+S.fog=new THREE.Fog(0x0b1730,35,230);
+const cam=new THREE.PerspectiveCamera(60,1,.1,900);
+function resize(){R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()}
+addEventListener('resize',resize);resize();
 
-// scenery
-let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
-for(let i=0;i<40;i++){const x=rnd()*220,y=rnd()*260;if(x+y<330)el('circle',{cx:x.toFixed(1),cy:y.toFixed(1),r:(rnd()*.9+.3).toFixed(2),opacity:(rnd()*.6+.3).toFixed(2)},$('stars'))}
-for(let d=6;d<L;d+=13){const s=road.getPointAtLength(d);el('circle',{cx:s.x.toFixed(1),cy:s.y.toFixed(1),r:1.7},$('lights'))}
-for(let q=.02;q<.98;q+=.045){const s=pos(q,-(20+rnd()*10)),w=10+rnd()*10,h=16+rnd()*34;const g=el('g',{},$('bld'));el('rect',{x:(s.x-w/2).toFixed(1),y:(s.y-h/2).toFixed(1),width:w.toFixed(1),height:h.toFixed(1),fill:'#1d2436'},g);for(let k=0;k<5;k++)if(rnd()>.4)el('rect',{x:(s.x-w/2+2+rnd()*(w-5)).toFixed(1),y:(s.y-h/2+2+rnd()*(h-5)).toFixed(1),width:1.8,height:2.2,fill:'#ffd98a',opacity:.8},g)}
-{const s=pos(0,0);el('circle',{cx:s.x,cy:s.y,r:5,fill:'#fff'},$('cps'));const t=el('text',{x:s.x+12,y:s.y+4,class:'cpt'},$('cps'));t.textContent='नरीमन पॉइंट'}
-for(const c of CP){const s=pos(c.p,0);el('circle',{cx:s.x.toFixed(1),cy:s.y.toFixed(1),r:6.5,fill:'#0b1222',stroke:'var(--gold)','stroke-width':2.2},$('cps'));const l=pos(c.p,c.end?12:-16);const t=el('text',{x:(c.end?l.x-6:l.x+8).toFixed(1),y:(c.end?l.y-14:l.y+4).toFixed(1),class:'cpt','text-anchor':c.end?'end':'start'},$('cps'));t.textContent=c.n}
+S.add(new THREE.HemisphereLight(0x5068a8,0x141018,.75));
+const moonL=new THREE.DirectionalLight(0xb8c8ff,.55);moonL.position.set(-80,90,-60);S.add(moonL);
+S.add(new THREE.AmbientLight(0x8890b0,.35));const camL=new THREE.PointLight(0xfff0e0,.75,14,1.2);S.add(camL);
+const warm=new THREE.PointLight(0xffb866,.7,24,1.6);S.add(warm);
 
-// state helpers
+const M=(c,o={})=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:.85},o));
+const box=(w,h,d,m,x,y,z,p)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.position.set(x,y,z);(p||S).add(o);return o};
+
+function canvasTex(w,h,draw){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return t}
+function glowTex(col){return canvasTex(64,64,(g)=>{const r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,col);r.addColorStop(.25,col.replace('1)','.5)'));r.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=r;g.fillRect(0,0,64,64)})}
+const lampGlow=new THREE.SpriteMaterial({map:glowTex('rgba(255,214,140,1)'),blending:THREE.AdditiveBlending,depthWrite:false,transparent:true});
+function label(text,color,sc){const t=canvasTex(512,128,(g,w,h)=>{g.font='600 58px Hind, "Noto Sans Devanagari", sans-serif';g.textAlign='center';g.textBaseline='middle';g.lineWidth=12;g.strokeStyle='rgba(8,14,30,.85)';g.strokeText(text,w/2,h/2);g.fillStyle=color;g.fillText(text,w/2,h/2)});const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,transparent:true,depthWrite:false}));s.scale.set(sc*4,sc,1);return s}
+
+// sky
+{const g=new THREE.BufferGeometry(),a=[];for(let i=0;i<700;i++){const th=Math.random()*Math.PI*2,ph=Math.random()*1.3;a.push(Math.cos(th)*Math.cos(ph)*500,Math.sin(ph)*500+20,Math.sin(th)*Math.cos(ph)*500-250)}g.setAttribute('position',new THREE.Float32BufferAttribute(a,3));S.add(new THREE.Points(g,new THREE.PointsMaterial({color:0xffffff,size:1.4,sizeAttenuation:false,fog:false})))}
+{const moon=new THREE.Mesh(new THREE.SphereGeometry(14,24,16),new THREE.MeshBasicMaterial({color:0xfff2d2,fog:false}));moon.position.set(-260,120,-330);S.add(moon);const mg=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex('rgba(255,240,200,1)'),blending:THREE.AdditiveBlending,fog:false,depthWrite:false}));mg.scale.set(110,110,1);mg.position.copy(moon.position);S.add(mg)}
+
+// sea
+const seaG=new THREE.PlaneGeometry(420,760,48,150);seaG.rotateX(-Math.PI/2);seaG.translate(-217,-1.4,-250);
+const seaP=seaG.attributes.position, seaBase=Float32Array.from(seaP.array);
+const sea=new THREE.Mesh(seaG,M(0x123a6b,{roughness:.35,metalness:.2,flatShading:true}));S.add(sea);
+// promenade, wall, tetrapods
+box(12,.3,540,M(0x4a4e58),0,-.15,-245);
+box(.9,1,540,M(0x8a8d95),-6.45,.35,-245);
+{const tg=new THREE.IcosahedronGeometry(.95,0),im=new THREE.InstancedMesh(tg,M(0x5b5d63,{flatShading:true}),260),o=new THREE.Object3D();for(let i=0;i<260;i++){o.position.set(-7.6-Math.random()*3.6,-.6+Math.random()*.5,8-Math.random()*530);o.rotation.set(Math.random()*3,Math.random()*3,Math.random()*3);o.updateMatrix();im.setMatrixAt(i,o.matrix)}S.add(im)}
+// road + dashes + footpath
+box(14,.2,540,M(0x23262f),13,-.2,-245);
+{const im=new THREE.InstancedMesh(new THREE.BoxGeometry(.25,.02,3),new THREE.MeshBasicMaterial({color:0xd9d9d9}),90),o=new THREE.Object3D();for(let i=0;i<90;i++){o.position.set(13,-.08,8-i*6);o.updateMatrix();im.setMatrixAt(i,o.matrix)}S.add(im)}
+box(5,.35,540,M(0x5d606a),22.5,-.1,-245);
+// buildings
+const winTex=canvasTex(64,128,(g)=>{g.fillStyle='#000';g.fillRect(0,0,64,128);for(let y=4;y<128;y+=12)for(let x=4;x<64;x+=10)if(Math.random()<.45){g.fillStyle=Math.random()<.8?'#ffd48a':'#cfe3ff';g.fillRect(x,y,6,7)}});
+winTex.wrapS=winTex.wrapT=THREE.RepeatWrapping;
+for(let z=10;z>-540;){const w=10+Math.random()*7,h=14+Math.random()*34,d=12+Math.random()*6;const t=winTex.clone();t.needsUpdate=true;t.repeat.set(w/8,h/14);const cols=[0x2a2f3d,0x33303a,0x2c3440,0x3a3530];const b=box(d,h,w,M(cols[Math.floor(Math.random()*4)],{emissive:0xffffff,emissiveMap:t,emissiveIntensity:.9}),25+d/2,h/2,z-w/2);z-=w+1.5}
+// lamps (Queen's necklace)
+{const pole=M(0x3c4150,{metalness:.5}),bulbM=new THREE.MeshBasicMaterial({color:0xffe6b0});for(let z=4;z>-530;z-=18){box(.16,7,.16,pole,6.3,3.5,z);box(1.6,.12,.12,pole,7.05,6.95,z);const b=new THREE.Mesh(new THREE.SphereGeometry(.2,10,8),bulbM);b.position.set(7.8,6.8,z);S.add(b);const s=new THREE.Sprite(lampGlow);s.scale.set(3.6,3.6,1);s.position.copy(b.position);S.add(s)}}
+// cars
+const cars=[];{const cc=[0xc0392b,0xf1c40f,0x2c3e50,0xecf0f1,0x16a085];for(let i=0;i<6;i++){const g=new THREE.Group();box(1.8,.7,3.8,M(cc[i%5],{roughness:.4,metalness:.4}),0,.55,0,g);box(1.6,.55,2,M(0x1b2230,{roughness:.2}),0,1.15,.2,g);const hl=new THREE.MeshBasicMaterial({color:i<3?0xfff6d8:0xff3030});box(.35,.18,.05,hl,-.6,.6,-1.93,g);box(.35,.18,.05,hl,.6,.6,-1.93,g);const dir=i<3?-1:1;g.position.set(i<3?10:16,0,-Math.random()*520);g.rotation.y=dir<0?0:Math.PI;g.userData={dir,sp:9+Math.random()*7};S.add(g);cars.push(g)}}
+
+// checkpoint props
+{const wood=M(0x8b3a1a),tin=M(0xb0b6c0,{metalness:.6,roughness:.4}),glowO=new THREE.MeshBasicMaterial({color:0xff7a2a});
+ const cart=(z,glow)=>{box(1.8,.9,1,wood,4.4,.65,z);box(2.1,.08,1.3,M(0xd35400),4.4,2.1,z);box(.08,1.2,.08,tin,3.5,1.5,z-.5);box(.08,1.2,.08,tin,5.3,1.5,z+.5);if(glow)box(1,.12,.6,glowO,4.4,1.16,z);else{const k=new THREE.Mesh(new THREE.CylinderGeometry(.18,.22,.35,12),tin);k.position.set(4.1,1.28,z);S.add(k)}const s=new THREE.Sprite(lampGlow);s.scale.set(3,3,1);s.position.set(4.4,1.9,z);S.add(s)};
+ cart(-120,0);cart(-370,1);
+ const bm=M(0x7a5230);box(2.2,.1,.6,bm,-4.6,.55,-250);box(2.2,.5,.08,bm,-4.6,.85,-250.3);for(const dx of[-1,1])box(.1,.5,.5,M(0x333333),-4.6+dx,.3,-250);
+ box(14,.25,30,M(0xc9a46a),0,-.1,-505);
+ const arch=M(0xffffff,{emissive:0x553311});box(.5,5,.5,arch,-5,2.5,-488);box(.5,5,.5,arch,5,2.5,-488);
+ const sign=new THREE.Mesh(new THREE.PlaneGeometry(10.5,1.6),new THREE.MeshBasicMaterial({map:canvasTex(1024,160,(g,w,h)=>{g.fillStyle='#b3123f';g.fillRect(0,0,w,h);g.font='600 92px Hind, sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillStyle='#fff';g.fillText('गिरगाँव चौपाटी',w/2,h/2+6)})}));sign.position.set(0,5.4,-488);sign.rotation.y=0;S.add(sign);
+ const sign2=sign.clone();sign2.rotation.y=Math.PI;sign2.position.z=-488.02;S.add(sign2);
+ for(const c of CP){const l=label(c.n,'#ffcf6b',.9);l.position.set(c.x,c.end?7:3.4,c.z);S.add(l)}
+}
+
+// ---------- cartoon people ----------
+function person(o){
+ const g=new THREE.Group(),skin=M(o.skin),u={};
+ const legGeo=new THREE.CylinderGeometry(.11,.09,.8,10);legGeo.translate(0,-.4,0);
+ const shoe=M(0x1c1c22);
+ for(const s of[-1,1]){const l=new THREE.Mesh(legGeo,M(o.pants));l.position.set(.13*s,.86,0);box(.17,.1,.3,shoe,0,-.8,.05,l);g.add(l);u[s<0?'lL':'lR']=l}
+ const body=new THREE.Group();g.add(body);u.body=body;
+ if(o.girl){const k=new THREE.Mesh(new THREE.CylinderGeometry(.2,.42,1,14),M(o.shirt));k.position.y=1.03;body.add(k);
+   const dup=new THREE.Mesh(new THREE.TorusGeometry(.26,.05,6,16,Math.PI),M(o.dupatta));dup.rotation.set(Math.PI/2+.5,0,Math.PI);dup.position.set(0,1.42,.02);body.add(dup)}
+ else{box(.5,.62,.28,M(o.shirt),0,1.2,0,body);box(.52,.1,.3,M(o.pants),0,.92,0,body)}
+ const armGeo=new THREE.CylinderGeometry(.07,.06,.6,8);armGeo.translate(0,-.3,0);
+ for(const s of[-1,1]){const a=new THREE.Mesh(armGeo,M(o.sleeve||o.shirt));a.position.set(.31*s,1.47,0);a.rotation.z=.08*s;const h=new THREE.Mesh(new THREE.SphereGeometry(.075,8,6),skin);h.position.y=-.63;a.add(h);body.add(a);u[s<0?'aL':'aR']=a}
+ // big cartoon head
+ const head=new THREE.Group();head.position.y=1.86;body.add(head);
+ box(.12,.14,.12,skin,0,-.2,0,head);
+ const hd=new THREE.Mesh(new THREE.SphereGeometry(.3,24,18),skin);hd.scale.set(1,1.04,.95);head.add(hd);
+ const white=new THREE.MeshBasicMaterial({color:0xffffff}),black=new THREE.MeshBasicMaterial({color:0x15110f}),shine=new THREE.MeshBasicMaterial({color:0xffffff});
+ for(const s of[-1,1]){const e=new THREE.Mesh(new THREE.SphereGeometry(.07,12,10),white);e.scale.set(1,1.15,.5);e.position.set(.11*s,.03,.27);head.add(e);const p=new THREE.Mesh(new THREE.SphereGeometry(.045,10,8),black);p.scale.set(1,1.1,.5);p.position.set(.11*s,.02,.3);head.add(p);const sh=new THREE.Mesh(new THREE.SphereGeometry(.014,6,4),shine);sh.position.set(.11*s+.015,.045,.318);head.add(sh);
+   const br=box(.1,.022,.02,M(o.hair),.11*s,.14,.28,head);br.rotation.z=-.15*s;
+   if(o.girl){const bl=new THREE.Mesh(new THREE.CircleGeometry(.045,12),new THREE.MeshBasicMaterial({color:0xff8fa8,transparent:true,opacity:.75}));bl.position.set(.17*s,-.07,.262);bl.rotation.y=.5*s;head.add(bl);
+     const lash=box(.08,.015,.015,black,.11*s+.02*s,.105,.29,head);lash.rotation.z=-.4*s}}
+ const sm=new THREE.Mesh(new THREE.TorusGeometry(.065,.014,6,14,Math.PI),new THREE.MeshBasicMaterial({color:o.girl?0xc0304a:0x5a2a1e}));sm.rotation.z=Math.PI;sm.position.set(0,-.1,.275);head.add(sm);
+ const nose=new THREE.Mesh(new THREE.SphereGeometry(.03,8,6),skin);nose.position.set(0,-.03,.29);head.add(nose);
+ const hairM=M(o.hair,{roughness:.6});
+ const cap=new THREE.Mesh(new THREE.SphereGeometry(.315,24,14,0,Math.PI*2,0,Math.PI*.52),hairM);cap.rotation.x=-.25;cap.position.y=.02;head.add(cap);
+ if(o.girl){box(.5,.62,.14,hairM,0,-.22,-.2,head);const br=new THREE.Mesh(new THREE.CylinderGeometry(.07,.03,.7,8),hairM);br.position.set(0,-.62,-.26);head.add(br);
+   const bindi=new THREE.Mesh(new THREE.CircleGeometry(.022,10),new THREE.MeshBasicMaterial({color:0xd0102a}));bindi.position.set(0,.135,.292);head.add(bindi);
+   for(const s of[-1,1]){const er=new THREE.Mesh(new THREE.SphereGeometry(.028,8,6),M(0xffcc44,{metalness:.8,roughness:.3}));er.position.set(.3*s,-.1,0);head.add(er)}}
+ else{for(let i=0;i<5;i++){const sp=new THREE.Mesh(new THREE.ConeGeometry(.07,.16,6),hairM);sp.position.set(-.16+i*.08,.3,.12);sp.rotation.x=.6;head.add(sp)}
+   const mu=box(.16,.03,.03,hairM,0,-.06,.288,head)}
+ u.head=head;u.ph=0;u.sw=0;g.userData=u;return g}
+
+function anim(p,moving,dt){const u=p.userData;u.sw+=((moving?1:0)-u.sw)*Math.min(1,dt*8);if(moving)u.ph+=dt*9.5;const s=Math.sin(u.ph)*.65*u.sw;u.lL.rotation.x=s;u.lR.rotation.x=-s;u.aL.rotation.x=-s*.8;u.aR.rotation.x=s*.8;u.body.position.y=Math.abs(Math.cos(u.ph))*.05*u.sw;u.head.rotation.y=Math.sin(performance.now()/1400)*.12*(1-u.sw)}
+
+const P={
+ ashu:person({skin:0xc68b5e,hair:0x1a1210,shirt:0x2bb3a3,pants:0x27354f}),
+ risu:person({girl:1,skin:0xd9a07a,hair:0x120c0a,shirt:0xe8457c,sleeve:0xe8457c,pants:0xf3d7c4,dupatta:0xffd34d})
+};
+for(const k in P){P[k].position.set(k==='ashu'?.8:-.8,0,2);P[k].rotation.y=Math.PI;S.add(P[k]);const l=label(NAME[k],k==='ashu'?'#4fd8c8':'#ff78aa',.42);l.position.y=2.55;P[k].add(l)}
+const heart=new THREE.Sprite(new THREE.SpriteMaterial({map:canvasTex(128,128,(g)=>{g.fillStyle='#ff3d7f';g.beginPath();g.moveTo(64,112);g.bezierCurveTo(-20,50,30,-10,64,34);g.bezierCurveTo(98,-10,148,50,64,112);g.fill()}),transparent:true,depthWrite:false}));heart.scale.set(.55,.55,1);heart.visible=false;S.add(heart);
+
+// ---------- state ----------
+let me=null,other=null,peerOn=false,lastSeen=-1e9,peerT=null,peerMv=false,seen={},cardOpen=false,client=null,connected=false,failed=false;
+let yaw=0,camPos=new THREE.Vector3(0,4,10);
 const g=(f,m)=>other==='risu'?f:m;
-const both=c=>p>=c-1e-4&&peer!=null&&peer>=c-1e-4;
-function cap(){for(const c of CP)if(!both(c.p))return c.p;return 1}
-function save(){try{localStorage.setItem('md-'+me,JSON.stringify({p,seen}))}catch(e){}}
-function load(){try{const s=JSON.parse(localStorage.getItem('md-'+me)||'{}');p=Math.min(1,Math.max(0,+s.p||0));seen=s.seen||{}}catch(e){}}
-const T='ashu-rashmi-marinedrive-k7q2x9/';
-function send(force){if(!room||!me)return;const now=performance.now();if(!force&&now-lastSend<150)return;lastSend=now;try{room.publish(T+me,JSON.stringify({p:+p.toFixed(4)}),{retain:true,qos:0})}catch(e){}}
+function save(){try{const p=P[me].position;localStorage.setItem('md3-'+me,JSON.stringify({x:p.x,z:p.z,r:P[me].rotation.y,seen}))}catch(e){}}
+function load(){try{const s=JSON.parse(localStorage.getItem('md3-'+me)||'{}');if(Number.isFinite(s.x)){P[me].position.set(s.x,0,s.z);P[me].rotation.y=s.r||Math.PI}seen=s.seen||{}}catch(e){}}
 
-function place(id,q,off){const s=pos(q,off),gr=$(id);gr.setAttribute('transform',`translate(${s.x.toFixed(1)} ${s.y.toFixed(1)})`);gr.querySelector('.ar').setAttribute('transform',`rotate(${(s.ang+90).toFixed(1)})`)}
+const T='ashu-rashmi-md3d-k7q2x9/';
+let lastSend=0,lastBeat=0,sentKey='';
+function send(force,mv){if(!client||!connected||!me)return;const now=performance.now();if(!force&&now-lastSend<110)return;const p=P[me].position,msg={x:+p.x.toFixed(2),z:+p.z.toFixed(2),r:+P[me].rotation.y.toFixed(2),m:mv?1:0},k=JSON.stringify(msg);if(!force&&k===sentKey)return;sentKey=k;lastSend=now;try{client.publish(T+me,k,{retain:true,qos:0})}catch(e){}}
+function onMsg(topic,buf,pkt){const r=String(topic).split('/').pop();if(r!==other)return;let d;try{d=JSON.parse(String(buf))}catch(e){return}const x=+d.x,z=+d.z,ry=+d.r;if(![x,z,ry].every(Number.isFinite))return;peerT={x:Math.max(-6,Math.min(6,x)),z:Math.max(-520,Math.min(8,z)),r:ry};peerMv=!!d.m&&!(pkt&&pkt.retain);if(!(pkt&&pkt.retain)){lastSeen=performance.now()}}
 
-function render(){
- if(!me)return;
- const myG=me==='ashu'?'gMe':'gHer', otG=me==='ashu'?'gHer':'gMe';
- place(myG,p,me==='ashu'?6:-6); $(myG).setAttribute('opacity',1);
- place(otG,peer??0,me==='ashu'?-6:6); $(otG).setAttribute('opacity',peerOn?1:.3);
- const close=peerOn&&Math.abs(p-peer)<.02;
- if(close){const s=pos((p+peer)/2,0);$('heart').setAttribute('transform',`translate(${s.x.toFixed(1)} ${(s.y-24).toFixed(1)})`)}
- $('heart').setAttribute('opacity',close?1:0);
- const on=NAME[other], c=cap(), done=CP.filter(x=>both(x.p)).length;
- let st,sub;
- if(failed){st='कनेक्शन नहीं बन पाया';sub='पेज बंद करके दोबारा खोलो'}
- else if(!room){st='साथी से जुड़ रहे हैं…';sub='इंटरनेट चालू है? बस एक पल'}
- else if(!peerOn){st=`${on} अभी ${g('आई','आए')} नहीं`;sub=`${g('उसे','उन्हें')} लिंक भेजो, तब तक तुम चल सकते हो`}
- else if(both(1)){st='चौपाटी पहुँच गए, साथ में';sub='सफ़र पूरा हुआ'}
- else if(p>=c-1e-4&&peer<c){st=`${on} का इंतज़ार…`;sub=`अगला पड़ाव तभी खुलेगा जब ${on} भी यहाँ ${g('आएगी','आएँगे')}`}
- else if(peer>=c-1e-4&&p<c){st=`${on} आगे पड़ाव पे इंतज़ार कर ${g('रही है','रहे हैं')}`;sub='जल्दी चलो!'}
- else if(close){st='साथ-साथ चल रहे हो';sub=`पड़ाव ${done} / ${CP.length} पूरे`}
- else {st='चलते रहो';sub=`पड़ाव ${done} / ${CP.length} पूरे`}
- $('status').textContent=st;$('sub').textContent=sub;
- $('go').disabled=p>=c-1e-4||failed;
- if(!cardOpen)for(const x of CP)if(both(x.p)&&!seen[x.p]){showCard(x);break}
-}
-function showCard(x){cardOpen=true;seen[x.p]=1;save();holding=false;$('go').classList.remove('on');$('cT').textContent=x.t;$('cB').textContent=x.m;$('cSign').classList.toggle('hide',!x.end);$('cBtn').textContent=x.end?'❤':'आगे चलें';$('card').classList.remove('hide');$('cBtn').focus()}
-$('cBtn').onclick=()=>{$('card').classList.add('hide');cardOpen=false;render()};
+function choose(r){me=r;other=r==='ashu'?'risu':'ashu';try{localStorage.setItem('md3-role',r)}catch(e){}$('pick').classList.add('hide');load();yaw=0;send(true)}
+$('pA').onclick=()=>choose('ashu');$('pR').onclick=()=>choose('risu');
+{const h=location.hash.slice(1);let sv=null;try{sv=localStorage.getItem('md3-role')}catch(e){}if(h==='ashu'||h==='risu')choose(h);else if(sv==='ashu'||sv==='risu')choose(sv)}
 
-let prev=performance.now();
-function tick(now){const dt=Math.min(100,now-prev);prev=now;
- if(holding&&me&&!cardOpen){const c=cap(),np=Math.min(c,p+dt*SPEED);if(np!==p){p=np;send();save();render()}}
- if(now-lastBeat>3000){lastBeat=now;send(true)}
- const on=now-lastSeen<9000;if(on!==peerOn){peerOn=on;render()}
- requestAnimationFrame(tick)}
-requestAnimationFrame(tick);
+function showCard(c){cardOpen=true;seen[c.z]=1;save();$('cT').textContent=c.t;$('cB').textContent=c.m;$('cSign').classList.toggle('hide',!c.end);$('cBtn').textContent=c.end?'❤':'आगे चलें';$('card').classList.remove('hide')}
+$('cBtn').onclick=()=>{$('card').classList.add('hide');cardOpen=false};
 
-const go=$('go');
-const down=e=>{if(go.disabled)return;holding=true;go.classList.add('on');if(e.pointerId!=null)try{go.setPointerCapture(e.pointerId)}catch(_){}};
-const up=()=>{holding=false;go.classList.remove('on');send(true)};
-go.addEventListener('pointerdown',down);
-for(const t of['pointerup','pointercancel','lostpointercapture'])go.addEventListener(t,up);
-go.addEventListener('contextmenu',e=>e.preventDefault());
-go.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();down(e)}});
-go.addEventListener('keyup',e=>{if(e.key===' '||e.key==='Enter')up()});
+// ---------- input ----------
+let joy=null,look=null;const jv={x:0,y:0},keys={};
+cv.addEventListener('pointerdown',e=>{if(cardOpen||!me)return;if(e.clientX<innerWidth/2&&!joy){joy={id:e.pointerId,x:e.clientX,y:e.clientY};const j=$('joy');j.style.left=e.clientX+'px';j.style.top=e.clientY+'px';j.classList.remove('hide');$('hint').classList.add('hide')}else if(!look)look={id:e.pointerId,x:e.clientX};try{cv.setPointerCapture(e.pointerId)}catch(_){}});
+cv.addEventListener('pointermove',e=>{if(joy&&e.pointerId===joy.id){let dx=e.clientX-joy.x,dy=e.clientY-joy.y;const l=Math.hypot(dx,dy),mx=50;if(l>mx){dx*=mx/l;dy*=mx/l}jv.x=dx/mx;jv.y=dy/mx;$('knob').style.transform=`translate(${dx}px,${dy}px)`}else if(look&&e.pointerId===look.id){yaw-=(e.clientX-look.x)*.009;look.x=e.clientX}});
+const end=e=>{if(joy&&e.pointerId===joy.id){joy=null;jv.x=jv.y=0;$('joy').classList.add('hide');$('knob').style.transform=''}if(look&&e.pointerId===look.id)look=null};
+for(const t of['pointerup','pointercancel'])cv.addEventListener(t,end);
+addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=1});addEventListener('keyup',e=>{keys[e.key.toLowerCase()]=0});
 
-function onMsg(topic,buf,pkt){const r=String(topic).split('/').pop();if(r!==other)return;let q;try{q=+JSON.parse(String(buf)).p}catch(e){return}if(!Number.isFinite(q))return;peer=Math.min(1,Math.max(0,q));if(!pkt||!pkt.retain){lastSeen=performance.now();peerOn=true}render()}
-
-function choose(r){me=r;other=r==='ashu'?'risu':'ashu';try{localStorage.setItem('md-role',r)}catch(e){}$('pick').classList.add('hide');load();send(true);render()}
-$('pAshu').onclick=()=>choose('ashu');$('pRisu').onclick=()=>choose('risu');
-$('reset').onclick=()=>{if(!me)return;p=0;seen={};save();send(true);render()};
-
-const h=location.hash.slice(1);let saved=null;try{saved=localStorage.getItem('md-role')}catch(e){}
-if(h==='ashu'||h==='risu')choose(h);else if(saved==='ashu'||saved==='risu')choose(saved);
-
-if(!window.mqtt){failed=true;render()}else{
- const c=mqtt.connect('wss://broker.hivemq.com:8884/mqtt',{clientId:'md-'+Math.random().toString(16).slice(2,10),reconnectPeriod:2000,clean:true});
- c.on('connect',()=>{room=c;failed=false;c.subscribe(T+'+');send(true);render()});
- c.on('message',onMsg);
- c.on('offline',()=>{room=null;render()});
-}
-}
-</script>
-</body>
-</html>
+// ---------- loop ----------
+const clk=new THREE.Clock();let saveT=0;
+function angLerp(a,b,t){let d=((b-a+Math.PI)%(Math.PI*2)+Math.PI*2)%(Math.PI*2)-Math.PI;return a+d*t}
+function frame(){
+ const dt=Math.min(.05,clk.getDelta()),t=clk.elapsedTime;
+ // sea
+ for(let i=0;i<seaP.count;i++){const x=seaBase[i*3],z=seaBase[i*3+2];s
