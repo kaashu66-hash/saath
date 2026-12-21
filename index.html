@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>मरीन ड्राइव पे साथ-साथ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Hind:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sea:#081428;--sea2:#0d2142;--land:#121722;--ink:#f7efe2;--mut:#a7b1c6;--gold:#ffcf6b;--me:#4fd8c8;--her:#ff78aa}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--sea);color:var(--ink);font:16px/1.5 Hind,system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column;min-height:100dvh}
+h1,h2{font-family:"Tiro Devanagari Hindi",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px 6px;max-width:640px;width:100%;margin:0 auto}
+header h1{font-size:clamp(24px,6vw,34px);color:var(--gold)}
+header p{margin:2px 0 0;color:var(--mut);font-size:14px}
+#reset{background:none;border:1px solid #33405c;border-radius:999px;padding:8px 14px;font-size:13px;color:var(--mut);min-height:40px;flex:none}
+</style>
+<header>
+  <div>
+    <h1>मरीन ड्राइव पे साथ-साथ</h1>
+    <p>नरीमन पॉइंट से गिरगाँव चौपाटी तक</p>
+  </div>
+  <button id="reset" type="button">फिर से शुरू</button>
+</header>
+
+<style>
+#wrap{flex:1;display:flex;justify-content:center;padding:0 8px;min-height:0}
+#map{width:100%;max-width:640px;height:auto;max-height:64dvh;display:block}
+.cpt{font:600 11px Hind,sans-serif;fill:var(--ink);paint-order:stroke;stroke:#0b1222;stroke-width:3px}
+.nm{font:600 11px Hind,sans-serif;paint-order:stroke;stroke:#0b1222;stroke-width:3px;text-anchor:middle}
+#heart{transition:opacity .4s}
+@keyframes beat{50%{transform:scale(1.25)}}
+#heart path{animation:beat 1s infinite;transform-box:fill-box;transform-origin:center}
+</style>
+<div id="wrap">
+<svg id="map" viewBox="0 0 400 560" role="img" aria-label="रात में मरीन ड्राइव का नक्शा, जिस पर दो तीर साथ चलते हैं">
+  <defs>
+    <radialGradient id="sg" cx="20%" cy="15%" r="90%"><stop offset="0" stop-color="#16305c"/><stop offset="1" stop-color="#081428"/></radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="400" height="560" fill="url(#sg)"/>
+  <g id="stars" fill="#fff"></g>
+  <circle cx="72" cy="78" r="22" fill="#fff4d6" filter="url(#glow)"/>
+  <circle cx="81" cy="72" r="20" fill="#11264b"/>
+  <g stroke="#2a4a7a" stroke-width="1" fill="none" opacity=".6">
+    <path d="M20 300 q12 -5 24 0 t24 0"/><path d="M110 150 q12 -5 24 0 t24 0"/><path d="M14 450 q12 -5 24 0 t24 0"/><path d="M190 90 q12 -5 24 0 t24 0"/>
+  </g>
+  <path d="M70 545 C 52 395, 118 262, 205 200 S 330 118, 362 68 L400 60 L400 560 L60 560 Z" fill="var(--land)"/>
+  <g id="bld"></g>
+  <path id="road" d="M70 545 C 52 395, 118 262, 205 200 S 330 118, 362 68" fill="none" stroke="#2b3244" stroke-width="12" stroke-linecap="round"/>
+  <path d="M70 545 C 52 395, 118 262, 205 200 S 330 118, 362 68" fill="none" stroke="#4a5470" stroke-width="1" stroke-dasharray="5 6"/>
+  <g id="lights" fill="var(--gold)" filter="url(#glow)"></g>
+  <g id="cps"></g>
+  <g id="heart" opacity="0"><path d="M0 4 C-9 -3 -6 -11 0 -6 C6 -11 9 -3 0 4Z" fill="#ff4f8b" filter="url(#glow)"/></g>
+  <g id="gHer" opacity=".35"><g class="ar"><path d="M0 -10 L7.5 8 L0 3.5 L-7.5 8Z" fill="var(--her)" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></g><text class="nm" y="-15" fill="var(--her)">रश्मि</text></g>
+  <g id="gMe"><g class="ar"><path d="M0 -10 L7.5 8 L0 3.5 L-7.5 8Z" fill="var(--me)" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></g><text class="nm" y="-15" fill="var(--me)">आशुतोष</text></g>
+</svg>
+</div>
+
+<style>
+#panel{max-width:640px;width:100%;margin:0 auto;padding:10px 16px calc(16px + env(safe-area-inset-bottom))}
+#status{margin:0 0 4px;font-size:17px;font-weight:600;min-height:1.5em}
+#sub{margin:0 0 12px;color:var(--mut);font-size:14px;min-height:1.4em}
+#go{width:100%;min-height:64px;border:0;border-radius:18px;background:var(--gold);color:#221705;font-size:19px;font-weight:600;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:transform .1s,background .2s}
+#go.on{transform:scale(.97);background:#ffe0a0}
+#go:disabled{background:#3a4258;color:#8c95aa}
+</style>
+<section id="panel">
+  <p id="status">साथी से जुड़ रहे हैं…</p>
+  <p id="sub">नीचे वाला बटन दबाए रखो, तीर आगे चलेगा</p>
+  <button id="go" type="button">दबाए रखो, साथ चलो</button>
+</section>
+
+<style>
+.ov{position:fixed;inset:0;background:rgba(4,10,22,.82);display:grid;place-items:center;padding:20px;z-index:5}
+.box{background:#101a30;border:1px solid #2c3a5c;border-radius:22px;padding:24px 22px;max-width:420px;width:100%;text-align:center}
+.box h2{font-size:30px;color:var(--gold);margin-bottom:10px}
+.box p{margin:0 0 18px;color:var(--ink);font-size:17px;white-space:pre-line}
+.box button{min-height:52px;border-radius:14px;border:0;padding:0 18px;font-size:17px;font-weight:600;width:100%;margin-top:8px}
+#pAshu{background:var(--me);color:#06201d}
+#pRisu{background:var(--her);color:#2a0716}
+#cBtn{background:var(--gold);color:#221705}
+#cSign{color:var(--mut);font-size:15px;margin-top:-8px}
+</style>
+<div id="pick" class="ov">
+  <div class="box">
+    <h2>तुम कौन हो?</h2>
+    <p>अपना नाम चुनो, फिर दोनों साथ चलेंगे</p>
+    <button id="pAshu" type="button">मैं आशुतोष हूँ</button>
+    <button id="pRisu" type="button">मैं रश्मि हूँ</button>
+  </div>
+</div>
+<div id="card" class="ov hide">
+  <div class="box">
+    <h2 id="cT"></h2>
+    <p id="cB"></p>
+    <p id="cSign" class="hide">— आशुतोष</p>
+    <button id="cBtn" type="button">आगे चलें</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/mqtt@5.10.1/dist/mqtt.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i), NS='http://www.w3.org/2000/svg';
+const road=$('road'), L=road.getTotalLength();
+const NAME={ashu:'आशुतोष',risu:'रश्मि'};
+const POEM='रूठी हो तुम तो, दिन भी अधूरा लगता है,\nतुम्हारी हँसी बिना, हर रंग फीका लगता है।\nमाफ़ कर दो रश्मि, अब और न सताऊँगा,\nएक मुस्कान दे दो, बस उसी पे जी जाऊँगा।';
+const CP=[
+ {p:.25,n:'कटिंग चाय',t:'पहली चाय साथ में',m:'दो कटिंग चाय, एक तुम्हारी, एक मेरी।\nगरम है, फूँक मार के पीना।'},
+ {p:.5,n:'समंदर किनारे',t:'थोड़ा बैठते हैं',m:'ये लहरें गिनो,\nमैं तब तक तुम्हें देखता हूँ।'},
+ {p:.75,n:'भुट्टे वाला',t:'नींबू-मिर्च वाला भुट्टा',m:'आधा तुम्हारा, आधा मेरा।\nपर बड़ा वाला हिस्सा तुम ही लेना।'},
+ {p:1,n:'गिरगाँव चौपाटी',t:'हम पहुँच गए',m:POEM,end:1}
+];
+const SPEED=1/80000;
+let me=null, other=null, p=0, peer=null, peerOn=false, room=null, failed=false, lastSeen=-1e9, holding=false, seen={}, lastSend=0, lastBeat=0, cardOpen=false;
+
+function el(t,a,parent){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);parent.appendChild(e);return e}
+function pos(q,off){const d=Math.max(0,Math.min(1,q))*L,a=road.getPointAtLength(d),b=road.getPointAtLength(Math.min(L,d+1)),c=road.getPointAtLength(Math.max(0,d-1));const tx=b.x-c.x,ty=b.y-c.y,n=Math.hypot(tx,ty)||1;return{x:a.x-(ty/n)*off,y:a.y+(tx/n)*off,ang:Math.atan2(ty,tx)*180/Math.PI}}
+
+// scenery
+let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+for(let i=0;i<40;i++){const x=rnd()*220,y=rnd()*260;if(x+y<330)el('circle',{cx:x.toFixed(1),cy:y.toFixed(1),r:(rnd()*.9+.3).toFixed(2),opacity:(rnd()*.6+.3).toFixed(2)},$('stars'))}
+for(let d=6;d<L;d+=13){const s=road.getPointAtLength(d);el('circle',{cx:s.x.toFixed(1),cy:s.y.toFixed(1),r:1.7},$('lights'))}
+for(let q=.02;q<.98;q+=.045){const s=pos(q,-(20+rnd()*10)),w=10+rnd()*10,h=16+rnd()*34;const g=el('g',{},$('bld'));el('rect',{x:(s.x-w/2).toFixed(1),y:(s.y-h/2).toFixed(1),width:w.toFixed(1),height:h.toFixed(1),fill:'#1d2436'},g);for(let k=0;k<5;k++)if(rnd()>.4)el('rect',{x:(s.x-w/2+2+rnd()*(w-5)).toFixed(1),y:(s.y-h/2+2+rnd()*(h-5)).toFixed(1),width:1.8,height:2.2,fill:'#ffd98a',opacity:.8},g)}
+{const s=pos(0,0);el('circle',{cx:s.x,cy:s.y,r:5,fill:'#fff'},$('cps'));const t=el('text',{x:s.x+12,y:s.y+4,class:'cpt'},$('cps'));t.textContent='नरीमन पॉइंट'}
+for(const c of CP){const s=pos(c.p,0);el('circle',{cx:s.x.toFixed(1),cy:s.y.toFixed(1),r:6.5,fill:'#0b1222',stroke:'var(--gold)','stroke-width':2.2},$('cps'));const l=pos(c.p,c.end?12:-16);const t=el('text',{x:(c.end?l.x-6:l.x+8).toFixed(1),y:(c.end?l.y-14:l.y+4).toFixed(1),class:'cpt','text-anchor':c.end?'end':'start'},$('cps'));t.textContent=c.n}
+
+// state helpers
+const g=(f,m)=>other==='risu'?f:m;
+const both=c=>p>=c-1e-4&&peer!=null&&peer>=c-1e-4;
+function cap(){for(const c of CP)if(!both(c.p))return c.p;return 1}
+function save(){try{localStorage.setItem('md-'+me,JSON.stringify({p,seen}))}catch(e){}}
+function load(){try{const s=JSON.parse(localStorage.getItem('md-'+me)||'{}');p=Math.min(1,Math.max(0,+s.p||0));seen=s.seen||{}}catch(e){}}
+const T='ashu-rashmi-marinedrive-k7q2x9/';
+function send(force){if(!room||!me)return;const now=performance.now();if(!force&&now-lastSend<150)return;lastSend=now;try{room.publish(T+me,JSON.stringify({p:+p.toFixed(4)}),{retain:true,qos:0})}catch(e){}}
+
+function place(id,q,off){const s=pos(q,off),gr=$(id);gr.setAttribute('transform',`translate(${s.x.toFixed(1)} ${s.y.toFixed(1)})`);gr.querySelector('.ar').setAttribute('transform',`rotate(${(s.ang+90).toFixed(1)})`)}
+
+function render(){
+ if(!me)return;
+ const myG=me==='ashu'?'gMe':'gHer', otG=me==='ashu'?'gHer':'gMe';
+ place(myG,p,me==='ashu'?6:-6); $(myG).setAttribute('opacity',1);
+ place(otG,peer??0,me==='ashu'?-6:6); $(otG).setAttribute('opacity',peerOn?1:.3);
+ const close=peerOn&&Math.abs(p-peer)<.02;
+ if(close){const s=pos((p+peer)/2,0);$('heart').setAttribute('transform',`translate(${s.x.toFixed(1)} ${(s.y-24).toFixed(1)})`)}
+ $('heart').setAttribute('opacity',close?1:0);
+ const on=NAME[other], c=cap(), done=CP.filter(x=>both(x.p)).length;
+ let st,sub;
+ if(failed){st='कनेक्शन नहीं बन पाया';sub='पेज बंद करके दोबारा खोलो'}
+ else if(!room){st='साथी से जुड़ रहे हैं…';sub='इंटरनेट चालू है? बस एक पल'}
+ else if(!peerOn){st=`${on} अभी ${g('आई','आए')} नहीं`;sub=`${g('उसे','उन्हें')} लिंक भेजो, तब तक तुम चल सकते हो`}
+ else if(both(1)){st='चौपाटी पहुँच गए, साथ में';sub='सफ़र पूरा हुआ'}
+ else if(p>=c-1e-4&&peer<c){st=`${on} का इंतज़ार…`;sub=`अगला पड़ाव तभी खुलेगा जब ${on} भी यहाँ ${g('आएगी','आएँगे')}`}
+ else if(peer>=c-1e-4&&p<c){st=`${on} आगे पड़ाव पे इंतज़ार कर ${g('रही है','रहे हैं')}`;sub='जल्दी चलो!'}
+ else if(close){st='साथ-साथ चल रहे हो';sub=`पड़ाव ${done} / ${CP.length} पूरे`}
+ else {st='चलते रहो';sub=`पड़ाव ${done} / ${CP.length} पूरे`}
+ $('status').textContent=st;$('sub').textContent=sub;
+ $('go').disabled=p>=c-1e-4||failed;
+ if(!cardOpen)for(const x of CP)if(both(x.p)&&!seen[x.p]){showCard(x);break}
+}
+function showCard(x){cardOpen=true;seen[x.p]=1;save();holding=false;$('go').classList.remove('on');$('cT').textContent=x.t;$('cB').textContent=x.m;$('cSign').classList.toggle('hide',!x.end);$('cBtn').textContent=x.end?'❤':'आगे चलें';$('card').classList.remove('hide');$('cBtn').focus()}
+$('cBtn').onclick=()=>{$('card').classList.add('hide');cardOpen=false;render()};
+
+let prev=performance.now();
+function tick(now){const dt=Math.min(100,now-prev);prev=now;
+ if(holding&&me&&!cardOpen){const c=cap(),np=Math.min(c,p+dt*SPEED);if(np!==p){p=np;send();save();render()}}
+ if(now-lastBeat>3000){lastBeat=now;send(true)}
+ const on=now-lastSeen<9000;if(on!==peerOn){peerOn=on;render()}
+ requestAnimationFrame(tick)}
+requestAnimationFrame(tick);
+
+const go=$('go');
+const down=e=>{if(go.disabled)return;holding=true;go.classList.add('on');if(e.pointerId!=null)try{go.setPointerCapture(e.pointerId)}catch(_){}};
+const up=()=>{holding=false;go.classList.remove('on');send(true)};
+go.addEventListener('pointerdown',down);
+for(const t of['pointerup','pointercancel','lostpointercapture'])go.addEventListener(t,up);
+go.addEventListener('contextmenu',e=>e.preventDefault());
+go.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();down(e)}});
+go.addEventListener('keyup',e=>{if(e.key===' '||e.key==='Enter')up()});
+
+function onMsg(topic,buf,pkt){const r=String(topic).split('/').pop();if(r!==other)return;let q;try{q=+JSON.parse(String(buf)).p}catch(e){return}if(!Number.isFinite(q))return;peer=Math.min(1,Math.max(0,q));if(!pkt||!pkt.retain){lastSeen=performance.now();peerOn=true}render()}
+
+function choose(r){me=r;other=r==='ashu'?'risu':'ashu';try{localStorage.setItem('md-role',r)}catch(e){}$('pick').classList.add('hide');load();send(true);render()}
+$('pAshu').onclick=()=>choose('ashu');$('pRisu').onclick=()=>choose('risu');
+$('reset').onclick=()=>{if(!me)return;p=0;seen={};save();send(true);render()};
+
+const h=location.hash.slice(1);let saved=null;try{saved=localStorage.getItem('md-role')}catch(e){}
+if(h==='ashu'||h==='risu')choose(h);else if(saved==='ashu'||saved==='risu')choose(saved);
+
+if(!window.mqtt){failed=true;render()}else{
+ const c=mqtt.connect('wss://broker.hivemq.com:8884/mqtt',{clientId:'md-'+Math.random().toString(16).slice(2,10),reconnectPeriod:2000,clean:true});
+ c.on('connect',()=>{room=c;failed=false;c.subscribe(T+'+');send(true);render()});
+ c.on('message',onMsg);
+ c.on('offline',()=>{room=null;render()});
+}
+}
+</script>
+</body>
+</html>
