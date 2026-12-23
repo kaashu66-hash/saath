@@ -1,0 +1,5994 @@
+{
+ "isDone": {
+  "paper 1": 0,
+  "paper 2": 0,
+  "paper 3": 0,
+  "paper 4": 0,
+  "paper 5": 0,
+  "paper 6": 0,
+  "paper 7": 0,
+  "paper 8": 0,
+  "paper 9": 0,
+  "paper 10": 0,
+  "paper 11": 0,
+  "paper 12": 0,
+  "paper 13": 0,
+  "paper 14": 0,
+  "paper 15": 0
+ },
+ "passPercent": 75,
+ "papers": [
+  {
+   "id": "paper-01",
+   "title": "Rashmi Loves Ashutosh Test 1",
+   "minutes": 30,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "मुस्लिम लीग की स्थापना कहाँ हुई?",
+     "en": "Where was the Muslim League founded?",
+     "options": [
+      "लाहौर | Lahore",
+      "अलीगढ़ | Aligarh",
+      "ढाका | Dhaka",
+      "कराची | Karachi"
+     ],
+     "answer": "C",
+     "explain": "स्थापना दिसंबर 1906 में हुई।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "गांधी-इरविन समझौता कब हुआ?",
+     "en": "When was the Gandhi-Irwin Pact signed?",
+     "options": [
+      "1931",
+      "1935",
+      "1932",
+      "1930"
+     ],
+     "answer": "A",
+     "explain": "5 मार्च 1931 को। इसके बाद गांधीजी दूसरे गोलमेज सम्मेलन में गए।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "आज़ाद भारत में बिहार के पहले मुख्यमंत्री कौन थे?",
+     "en": "Who was the first Chief Minister of Bihar in independent India?",
+     "options": [
+      "श्रीकृष्ण सिंह | Shri Krishna Singh",
+      "बिनोदानंद झा | Binodanand Jha",
+      "अनुग्रह नारायण सिन्हा | Anugrah Narayan Sinha",
+      "कृष्ण बल्लभ सहाय | K. B. Sahay"
+     ],
+     "answer": "A",
+     "explain": "उन्हें 'बिहार केसरी' कहा जाता है। अनुग्रह नारायण सिन्हा उपमुख्यमंत्री थे।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "द्वितीय बौद्ध संगीति कहाँ हुई?",
+     "en": "Where was the Second Buddhist Council held?",
+     "options": [
+      "राजगृह | Rajgriha",
+      "पाटलिपुत्र | Pataliputra",
+      "सारनाथ | Sarnath",
+      "वैशाली | Vaishali"
+     ],
+     "answer": "D",
+     "explain": "यह कालाशोक के समय हुई।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "विक्रमशिला विश्वविद्यालय किसने स्थापित किया?",
+     "en": "Who established Vikramshila University?",
+     "options": [
+      "देवपाल | Devapala",
+      "महिपाल | Mahipala",
+      "गोपाल | Gopala",
+      "धर्मपाल | Dharmapala"
+     ],
+     "answer": "D",
+     "explain": "पाल शासक धर्मपाल ने इसे आज के भागलपुर ज़िले में बनाया।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "हर्ष को नर्मदा के तट पर किसने हराया?",
+     "en": "Who defeated Harsha on the banks of the Narmada?",
+     "options": [
+      "शशांक | Shashanka",
+      "नरसिंहवर्मन प्रथम | Narasimhavarman I",
+      "पुलकेशिन द्वितीय | Pulakeshin II",
+      "ध्रुवसेन द्वितीय | Dhruvasena II"
+     ],
+     "answer": "C",
+     "explain": "इसका वर्णन पुलकेशिन द्वितीय के ऐहोल अभिलेख में है।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "गोल गुंबद कहाँ स्थित है?",
+     "en": "Where is Gol Gumbaz located?",
+     "options": [
+      "गोलकुंडा | Golconda",
+      "अहमदनगर | Ahmednagar",
+      "बीजापुर | Bijapur",
+      "बीदर | Bidar"
+     ],
+     "answer": "C",
+     "explain": "यह मुहम्मद आदिल शाह का मकबरा है।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "शिवाजी की मंत्रिपरिषद को क्या कहा जाता था?",
+     "en": "What was Shivaji's council of ministers called?",
+     "options": [
+      "पंचायतन | Panchayatan",
+      "नवरत्न | Navaratna",
+      "अष्टप्रधान | Ashtapradhan",
+      "अष्टदिग्गज | Ashtadiggajas"
+     ],
+     "answer": "C",
+     "explain": "अष्टदिग्गज कृष्णदेव राय के दरबार के आठ कवि थे।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "खेतड़ी किस खनिज के लिए प्रसिद्ध है?",
+     "en": "Khetri is famous for which mineral?",
+     "options": [
+      "बॉक्साइट | Bauxite",
+      "ताँबा | Copper",
+      "लोहा | Iron",
+      "सोना | Gold"
+     ],
+     "answer": "B",
+     "explain": "खेतड़ी राजस्थान के झुंझुनू ज़िले में है।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "वाल्मीकि राष्ट्रीय उद्यान किस ज़िले में है?",
+     "en": "In which district is Valmiki National Park?",
+     "options": [
+      "कैमूर | Kaimur",
+      "मुंगेर | Munger",
+      "जमुई | Jamui",
+      "पश्चिम चंपारण | West Champaran"
+     ],
+     "answer": "D",
+     "explain": "यह बिहार का पहला बाघ अभयारण्य भी है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "संपत्ति का अधिकार अब किस प्रकार का अधिकार है?",
+     "en": "What kind of right is the Right to Property now?",
+     "options": [
+      "प्राकृतिक अधिकार | Natural right",
+      "मौलिक अधिकार | Fundamental right",
+      "राजनीतिक अधिकार | Political right",
+      "संवैधानिक (विधिक) अधिकार | Constitutional (legal) right"
+     ],
+     "answer": "D",
+     "explain": "44वें संशोधन (1978) ने इसे मौलिक अधिकारों से हटाकर अनुच्छेद 300A में रखा।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "धन विधेयक पहले कहाँ पेश होता है?",
+     "en": "Where is a Money Bill first introduced?",
+     "options": [
+      "संयुक्त बैठक में | In a joint sitting",
+      "किसी भी सदन में | In either House",
+      "राज्यसभा में | In the Rajya Sabha",
+      "लोकसभा में | In the Lok Sabha"
+     ],
+     "answer": "D",
+     "explain": "राज्यसभा इसे 14 दिन तक ही रोक सकती है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "अवैध हिरासत के ख़िलाफ़ कौन सी रिट है?",
+     "en": "Which writ is used against illegal detention?",
+     "options": [
+      "बंदी प्रत्यक्षीकरण | Habeas Corpus",
+      "अधिकार पृच्छा | Quo Warranto",
+      "उत्प्रेषण | Certiorari",
+      "परमादेश | Mandamus"
+     ],
+     "answer": "A",
+     "explain": "इसका शाब्दिक अर्थ है 'शरीर को पेश करो'।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "NABARD का संबंध किससे है?",
+     "en": "NABARD is related to:",
+     "options": [
+      "आवास | Housing",
+      "कृषि और ग्रामीण विकास | Agriculture and rural development",
+      "शेयर बाज़ार | Stock market",
+      "निर्यात | Exports"
+     ],
+     "answer": "B",
+     "explain": "इसकी स्थापना जुलाई 1982 में हुई।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "रबी की फ़सल कौन सी है?",
+     "en": "Which is a Rabi crop?",
+     "options": [
+      "धान | Paddy",
+      "कपास | Cotton",
+      "मक्का | Maize",
+      "गेहूँ | Wheat"
+     ],
+     "answer": "D",
+     "explain": "रबी फ़सल अक्टूबर-नवंबर में बोई जाती है।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "प्रकाश वर्ष किसका मात्रक है?",
+     "en": "Light year is a unit of:",
+     "options": [
+      "प्रकाश की तीव्रता | Light intensity",
+      "चाल | Speed",
+      "दूरी | Distance",
+      "समय | Time"
+     ],
+     "answer": "C",
+     "explain": "यह लगभग 9.46 × 10¹² किमी होता है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "प्रोटीन का निर्माण कोशिका में कहाँ होता है?",
+     "en": "Where are proteins made in a cell?",
+     "options": [
+      "माइटोकॉन्ड्रिया | Mitochondria",
+      "राइबोसोम | Ribosome",
+      "रिक्तिका | Vacuole",
+      "लाइसोसोम | Lysosome"
+     ],
+     "answer": "B",
+     "explain": "लाइसोसोम को 'आत्मघाती थैली' कहते हैं।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "आनुवंशिकी के जनक कौन हैं?",
+     "en": "Who is the father of genetics?",
+     "options": [
+      "ग्रेगर मेंडल | Gregor Mendel",
+      "जेम्स वाटसन | James Watson",
+      "ह्यूगो डी व्रीज़ | Hugo de Vries",
+      "चार्ल्स डार्विन | Charles Darwin"
+     ],
+     "answer": "A",
+     "explain": "उन्होंने मटर के पौधों पर प्रयोग किए।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "विषुवत रेखा को दो बार काटने वाली नदी कौन सी है?",
+     "en": "Which river crosses the Equator twice?",
+     "options": [
+      "नाइजर | Niger",
+      "अमेज़न | Amazon",
+      "नील | Nile",
+      "कांगो | Congo"
+     ],
+     "answer": "D",
+     "explain": "यह अफ़्रीका की दूसरी सबसे लंबी नदी है।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "A एक काम 10 दिन में और B 15 दिन में करता है। दोनों मिलकर कितने दिन में करेंगे?",
+     "en": "A does a work in 10 days and B in 15 days. In how many days will both finish it together?",
+     "options": [
+      "6",
+      "12.5",
+      "8",
+      "5"
+     ],
+     "answer": "A",
+     "explain": "1/10 + 1/15 = 1/6।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार का पहला मछली ब्रूड बैंक किस ज़िले में है?",
+     "en": "In which district is Bihar's first fish brood bank?",
+     "options": [
+      "सीतामढ़ी | Sitamarhi",
+      "मधुबनी | Madhubani",
+      "दरभंगा | Darbhanga",
+      "मोतिहारी | Motihari"
+     ],
+     "answer": "A",
+     "explain": "यह डुमरा प्रखंड में है, PMMSY के तहत।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "जल स्रोत पुनरुद्धार और गाद प्रबंधन नीति बनाने वाला पहला राज्य कौन सा है?",
+     "en": "Which is the first state with a water source restoration and silt management policy?",
+     "options": [
+      "ओडिशा | Odisha",
+      "बिहार | Bihar",
+      "पश्चिम बंगाल | West Bengal",
+      "असम | Assam"
+     ],
+     "answer": "B",
+     "explain": "बिहार ने इसे सितंबर 2026 में मंज़ूरी दी।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "सोन नदी जल समझौता (अगस्त 2026) बिहार और किस राज्य के बीच हुआ?",
+     "en": "The Sone water MoU (August 2026) was signed between Bihar and which state?",
+     "options": [
+      "छत्तीसगढ़ | Chhattisgarh",
+      "झारखंड | Jharkhand",
+      "उत्तर प्रदेश | Uttar Pradesh",
+      "मध्य प्रदेश | Madhya Pradesh"
+     ],
+     "answer": "B",
+     "explain": "बिहार को 5.75 MAF और झारखंड को 2 MAF पानी मिलेगा।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार DGP का प्रभार संभालने वाली पहली महिला कौन हैं?",
+     "en": "Who is the first woman to hold charge as Bihar DGP?",
+     "options": [
+      "प्रीता वर्मा | Preeta Verma",
+      "मंजरी जरुहार | Manjari Jaruhar",
+      "किरण बेदी | Kiran Bedi",
+      "शोभा अहोटकर | Shobha Ohatker"
+     ],
+     "answer": "A",
+     "explain": "उन्होंने 16 सितंबर 2026 को प्रभार लिया।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "NVS-03 उपग्रह किस प्रणाली का हिस्सा है?",
+     "en": "The NVS-03 satellite is part of which system?",
+     "options": [
+      "गगनयान | Gaganyaan",
+      "चंद्रयान | Chandrayaan",
+      "आदित्य | Aditya",
+      "नाविक | NavIC"
+     ],
+     "answer": "D",
+     "explain": "इसे GSLV-F18 से भेजा गया। नाविक भारत की दिशा-सूचक प्रणाली है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "चार श्रम संहिताएँ कब लागू हुईं?",
+     "en": "When did the four Labour Codes come into force?",
+     "options": [
+      "1 जुलाई 2024 | 1 July 2024",
+      "26 जनवरी 2026 | 26 January 2026",
+      "21 नवंबर 2025 | 21 November 2025",
+      "1 अप्रैल 2025 | 1 April 2025"
+     ],
+     "answer": "C",
+     "explain": "इनमें 29 पुराने कानून समाए हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "ICC पुरुष T20 विश्व कप 2026 के फ़ाइनल में भारत ने किसे हराया?",
+     "en": "Whom did India beat in the ICC Men's T20 World Cup 2026 final?",
+     "options": [
+      "इंग्लैंड | England",
+      "न्यूज़ीलैंड | New Zealand",
+      "ऑस्ट्रेलिया | Australia",
+      "दक्षिण अफ़्रीका | South Africa"
+     ],
+     "answer": "B",
+     "explain": "भारत 96 रन से जीता।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "2026 का रसायन का नोबेल किन्हें मिला?",
+     "en": "Who won the Nobel Prize in Chemistry 2026?",
+     "options": [
+      "डेविड बेकर और जॉन जंपर | David Baker and John Jumper",
+      "रॉबर्ट हॉल और माइकल वुडफ़ोर्ड | Robert Hall and Michael Woodford",
+      "पीटर हेगमैन और जॉर्ज नागेल | Peter Hegemann and Georg Nagel",
+      "हेनरी कागान और केन्सो सोआई | Henri Kagan and Kenso Soai"
+     ],
+     "answer": "D",
+     "explain": "यह असममित संश्लेषण के लिए मिला।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "WPL 2026 किस टीम ने जीता?",
+     "en": "Which team won WPL 2026?",
+     "options": [
+      "यूपी वॉरियर्स | UP Warriorz",
+      "दिल्ली कैपिटल्स | Delhi Capitals",
+      "रॉयल चैलेंजर्स बेंगलुरु | Royal Challengers Bengaluru",
+      "मुंबई इंडियंस | Mumbai Indians"
+     ],
+     "answer": "C",
+     "explain": "उपविजेता दिल्ली कैपिटल्स रही।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "आर्थिक सर्वेक्षण 2025-26 में 2026-27 की GDP वृद्धि का अनुमान क्या था?",
+     "en": "What GDP growth did the Economic Survey 2025-26 project for 2026-27?",
+     "options": [
+      "6.8% से 7.2% | 6.8% to 7.2%",
+      "6.3% से 6.8% | 6.3% to 6.8%",
+      "5.5% से 6% | 5.5% to 6%",
+      "7.5% से 8% | 7.5% to 8%"
+     ],
+     "answer": "A",
+     "explain": "यह सर्वेक्षण के समय का अनुमान था, बाद में अनुमान बदले।"
+    }
+   ]
+  },
+  {
+   "id": "paper-02",
+   "title": "Rashmi Loves Ashutosh Test 2",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "भारत छोड़ो प्रस्ताव 8 अगस्त 1942 को कहाँ पारित हुआ?",
+     "en": "Where was the Quit India Resolution passed on 8 August 1942?",
+     "options": [
+      "वर्धा | Wardha",
+      "इलाहाबाद | Allahabad",
+      "बंबई | Bombay",
+      "कलकत्ता | Calcutta"
+     ],
+     "answer": "C",
+     "explain": "बंबई के ग्वालिया टैंक मैदान में। यहीं गांधीजी ने 'करो या मरो' का नारा दिया।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "ब्रह्म समाज की स्थापना किसने की?",
+     "en": "Who founded the Brahmo Samaj?",
+     "options": [
+      "दयानंद सरस्वती | Dayananda Saraswati",
+      "राजा राममोहन राय | Raja Ram Mohan Roy",
+      "केशवचंद्र सेन | Keshub Chandra Sen",
+      "विवेकानंद | Vivekananda"
+     ],
+     "answer": "B",
+     "explain": "स्थापना 1828 में हुई।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "1940 के रामगढ़ कांग्रेस अधिवेशन के अध्यक्ष कौन थे?",
+     "en": "Who presided over the Ramgarh session of Congress in 1940?",
+     "options": [
+      "मौलाना अबुल कलाम आज़ाद | Maulana Abul Kalam Azad",
+      "जवाहरलाल नेहरू | Jawaharlal Nehru",
+      "सुभाष चंद्र बोस | Subhas Chandra Bose",
+      "राजेंद्र प्रसाद | Rajendra Prasad"
+     ],
+     "answer": "A",
+     "explain": "रामगढ़ तब बिहार में था, अब झारखंड में है।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "महावीर का जन्म कहाँ हुआ माना जाता है?",
+     "en": "Where is Mahavira believed to have been born?",
+     "options": [
+      "कुंडग्राम (वैशाली) | Kundagrama (Vaishali)",
+      "पावापुरी | Pawapuri",
+      "चंपा | Champa",
+      "राजगृह | Rajgriha"
+     ],
+     "answer": "A",
+     "explain": "उनका निर्वाण पावापुरी में हुआ।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "1857 के विद्रोह में जगदीशपुर (बिहार) से नेतृत्व किसने किया?",
+     "en": "Who led the Revolt of 1857 from Jagdishpur (Bihar)?",
+     "options": [
+      "नाना साहेब | Nana Saheb",
+      "तात्या टोपे | Tantia Tope",
+      "पीर अली | Pir Ali",
+      "वीर कुंवर सिंह | Veer Kunwar Singh"
+     ],
+     "answer": "D",
+     "explain": "भोजपुर के जगदीशपुर के ज़मींदार कुंवर सिंह ने क़रीब 80 साल की उम्र में नेतृत्व किया। पीर अली पटना के विद्रोह से जुड़े थे।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "अशोक के अभिलेखों को सबसे पहले किसने पढ़ा?",
+     "en": "Who first deciphered the Ashokan inscriptions?",
+     "options": [
+      "जेम्स प्रिंसेप | James Prinsep",
+      "अलेक्ज़ेंडर कनिंघम | Alexander Cunningham",
+      "मैक्स मूलर | Max Muller",
+      "विलियम जोन्स | William Jones"
+     ],
+     "answer": "A",
+     "explain": "प्रिंसेप ने 1837 में ब्राह्मी लिपि पढ़ी।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "सर टॉमस रो किस मुगल बादशाह के दरबार में आए?",
+     "en": "In the court of which Mughal emperor did Sir Thomas Roe come?",
+     "options": [
+      "जहाँगीर | Jahangir",
+      "अकबर | Akbar",
+      "औरंगज़ेब | Aurangzeb",
+      "शाहजहाँ | Shah Jahan"
+     ],
+     "answer": "A",
+     "explain": "वे 1615 में इंग्लैंड के राजा जेम्स प्रथम के दूत बनकर आए।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "कृष्णदेव राय की रचना कौन सी है?",
+     "en": "Which work was written by Krishnadevaraya?",
+     "options": [
+      "गीत गोविंद | Gita Govinda",
+      "मनुचरित्रम् | Manucharitram",
+      "पद्मावत | Padmavat",
+      "आमुक्तमाल्यद | Amuktamalyada"
+     ],
+     "answer": "D",
+     "explain": "यह तेलुगु में है। मनुचरित्रम् के लेखक पेद्दना थे।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "भारत का सबसे दक्षिणी बिंदु कौन सा है?",
+     "en": "Which is the southernmost point of India?",
+     "options": [
+      "इंदिरा पॉइंट | Indira Point",
+      "कन्याकुमारी | Kanyakumari",
+      "मिनिकॉय | Minicoy",
+      "रामेश्वरम | Rameswaram"
+     ],
+     "answer": "A",
+     "explain": "यह ग्रेट निकोबार में है। कन्याकुमारी मुख्य भूमि का दक्षिणी छोर है।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "विक्रमशिला गंगा डॉल्फ़िन अभयारण्य किस ज़िले में है?",
+     "en": "In which district is the Vikramshila Gangetic Dolphin Sanctuary?",
+     "options": [
+      "भागलपुर | Bhagalpur",
+      "बक्सर | Buxar",
+      "पटना | Patna",
+      "मुंगेर | Munger"
+     ],
+     "answer": "A",
+     "explain": "यह सुल्तानगंज से कहलगाँव तक गंगा में है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "डॉ. अंबेडकर ने किस अनुच्छेद को 'संविधान की आत्मा' कहा?",
+     "en": "Which Article did Dr. Ambedkar call the 'soul of the Constitution'?",
+     "options": [
+      "अनुच्छेद 226 | Article 226",
+      "अनुच्छेद 19 | Article 19",
+      "अनुच्छेद 32 | Article 32",
+      "अनुच्छेद 21 | Article 21"
+     ],
+     "answer": "C",
+     "explain": "यह संवैधानिक उपचारों का अधिकार है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "संविधान सभा की प्रारूप समिति के अध्यक्ष कौन थे?",
+     "en": "Who chaired the Drafting Committee of the Constituent Assembly?",
+     "options": [
+      "के. एम. मुंशी | K. M. Munshi",
+      "राजेंद्र प्रसाद | Rajendra Prasad",
+      "डॉ. बी. आर. अंबेडकर | Dr. B. R. Ambedkar",
+      "जवाहरलाल नेहरू | Jawaharlal Nehru"
+     ],
+     "answer": "C",
+     "explain": "समिति 29 अगस्त 1947 को बनी।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "अस्पृश्यता का अंत किस अनुच्छेद में है?",
+     "en": "Which Article abolishes untouchability?",
+     "options": [
+      "अनुच्छेद 17 | Article 17",
+      "अनुच्छेद 18 | Article 18",
+      "अनुच्छेद 14 | Article 14",
+      "अनुच्छेद 21 | Article 21"
+     ],
+     "answer": "A",
+     "explain": "अनुच्छेद 18 उपाधियों के अंत से जुड़ा है।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "भारत में नए आर्थिक सुधार कब शुरू हुए?",
+     "en": "When did the new economic reforms begin in India?",
+     "options": [
+      "1985",
+      "1998",
+      "2000",
+      "1991"
+     ],
+     "answer": "D",
+     "explain": "तब प्रधानमंत्री नरसिम्हा राव और वित्त मंत्री मनमोहन सिंह थे।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "मनरेगा कानून किस वर्ष पारित हुआ?",
+     "en": "In which year was the NREGA Act passed?",
+     "options": [
+      "2009",
+      "2014",
+      "2005",
+      "2001"
+     ],
+     "answer": "C",
+     "explain": "यह फ़रवरी 2006 से लागू हुआ।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "निकट दृष्टि दोष किस लेंस से ठीक होता है?",
+     "en": "Which lens corrects myopia?",
+     "options": [
+      "द्विफोकसी लेंस | Bifocal lens",
+      "बेलनाकार लेंस | Cylindrical lens",
+      "अवतल लेंस | Concave lens",
+      "उत्तल लेंस | Convex lens"
+     ],
+     "answer": "C",
+     "explain": "दूर दृष्टि दोष में उत्तल लेंस लगता है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "मानव शरीर की सबसे बड़ी ग्रंथि कौन सी है?",
+     "en": "Which is the largest gland in the human body?",
+     "options": [
+      "यकृत | Liver",
+      "अग्न्याशय | Pancreas",
+      "पीयूष ग्रंथि | Pituitary",
+      "थायरॉइड | Thyroid"
+     ],
+     "answer": "A",
+     "explain": "यकृत में पित्त बनता है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "पौधों में पानी किससे ऊपर जाता है?",
+     "en": "Through what does water move up in plants?",
+     "options": [
+      "फ़्लोएम | Phloem",
+      "ज़ाइलम | Xylem",
+      "एपिडर्मिस | Epidermis",
+      "कॉर्टेक्स | Cortex"
+     ],
+     "answer": "B",
+     "explain": "फ़्लोएम भोजन पहुँचाता है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "पनामा नहर किन महासागरों को जोड़ती है?",
+     "en": "Which oceans does the Panama Canal connect?",
+     "options": [
+      "हिंद और प्रशांत | Indian and Pacific",
+      "अटलांटिक और प्रशांत | Atlantic and Pacific",
+      "आर्कटिक और अटलांटिक | Arctic and Atlantic",
+      "अटलांटिक और हिंद | Atlantic and Indian"
+     ],
+     "answer": "B",
+     "explain": "स्वेज़ नहर भूमध्य सागर और लाल सागर को जोड़ती है।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "40 छात्रों की पंक्ति में राहुल बाएँ से 12वाँ है। दाएँ से वह कौन से स्थान पर है?",
+     "en": "In a row of 40 students, Rahul is 12th from the left. What is his position from the right?",
+     "options": [
+      "27वाँ | 27th",
+      "30वाँ | 30th",
+      "29वाँ | 29th",
+      "28वाँ | 28th"
+     ],
+     "answer": "C",
+     "explain": "40 − 12 + 1 = 29।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "अक्टूबर 2026 में CJI सूर्यकांत ने पटना में किस केंद्र का उद्घाटन किया?",
+     "en": "Which centre did CJI Surya Kant open in Patna in October 2026?",
+     "options": [
+      "मध्यस्थता विश्वविद्यालय | Arbitration University",
+      "पीड़ित अधिकार केंद्र | Victim Rights Centre",
+      "बाल न्यायालय | Children's Court",
+      "साइबर न्यायालय | Cyber Court"
+     ],
+     "answer": "B",
+     "explain": "यह राज्य विधिक सेवा प्राधिकार में है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार की जलप्रपात गणना में सबसे ज़्यादा झरने किस ज़िले में मिले?",
+     "en": "Which district had the most waterfalls in Bihar's census?",
+     "options": [
+      "गया | Gaya",
+      "नवादा | Nawada",
+      "रोहतास | Rohtas",
+      "कैमूर | Kaimur"
+     ],
+     "answer": "C",
+     "explain": "53 में से 29 झरने रोहतास में हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "आयुष्मान भारत डिजिटल मिशन में सबसे अच्छा मॉडल ज़िला (2026) कौन सा रहा?",
+     "en": "Which was the best performing model district under Ayushman Bharat Digital Mission (2026)?",
+     "options": [
+      "अररिया | Araria",
+      "बेगूसराय | Begusarai",
+      "मधुबनी | Madhubani",
+      "नालंदा | Nalanda"
+     ],
+     "answer": "B",
+     "explain": "यह सम्मान सितंबर 2026 में मिला।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "वैशाली के जफ़रपट्टी में कौन सा राष्ट्रीय संस्थान बनेगा?",
+     "en": "Which national institute will come up at Jafarpatti, Vaishali?",
+     "options": [
+      "IIM",
+      "NIFTEM",
+      "AIIMS",
+      "NIFT"
+     ],
+     "answer": "B",
+     "explain": "यह खाद्य प्रौद्योगिकी का संस्थान है। ज़मीन दिसंबर 2026 में सौंपी गई।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "दिसंबर 2026 में DRDO के अध्यक्ष कौन बने?",
+     "en": "Who became DRDO chairman in December 2026?",
+     "options": [
+      "जगन्नाथ नायक | Jagannath Nayak",
+      "समीर वी. कामत | Samir V. Kamat",
+      "वी. नारायणन | V. Narayanan",
+      "जी. सतीश रेड्डी | G. Satheesh Reddy"
+     ],
+     "answer": "A",
+     "explain": "वी. नारायणन ISRO के अध्यक्ष हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "2026 के जलवायु परिवर्तन प्रदर्शन सूचकांक (CCPI) में भारत का स्थान क्या है?",
+     "en": "What is India's rank in the Climate Change Performance Index 2026?",
+     "options": [
+      "7वाँ | 7th",
+      "10वाँ | 10th",
+      "23वाँ | 23rd",
+      "31वाँ | 31st"
+     ],
+     "answer": "C",
+     "explain": "2025 में भारत 10वें स्थान पर था।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "भ्रष्टाचार धारणा सूचकांक 2025 में भारत का स्थान क्या है?",
+     "en": "What is India's rank in the Corruption Perceptions Index 2025?",
+     "options": [
+      "91वाँ | 91st",
+      "93वाँ | 93rd",
+      "96वाँ | 96th",
+      "85वाँ | 85th"
+     ],
+     "answer": "A",
+     "explain": "पहले स्थान पर डेनमार्क है। इसे ट्रांसपेरेंसी इंटरनेशनल जारी करता है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "एशियाई खेल 2026 में भारत को कुल कितने पदक मिले?",
+     "en": "How many medals did India win at the Asian Games 2026?",
+     "options": [
+      "85",
+      "95",
+      "107",
+      "70"
+     ],
+     "answer": "A",
+     "explain": "21 स्वर्ण, 27 रजत और 37 कांस्य। भारत चौथे स्थान पर रहा।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "नीति आयोग के राजकोषीय स्वास्थ्य सूचकांक 2026 में पहला राज्य कौन सा है?",
+     "en": "Which state tops NITI Aayog's Fiscal Health Index 2026?",
+     "options": [
+      "गोवा | Goa",
+      "ओडिशा | Odisha",
+      "गुजरात | Gujarat",
+      "छत्तीसगढ़ | Chhattisgarh"
+     ],
+     "answer": "B",
+     "explain": "2025 के सूचकांक में भी ओडिशा पहला था।"
+    }
+   ]
+  },
+  {
+   "id": "paper-03",
+   "title": "Rashmi Loves Ashutosh Test 3",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "पूना पैक्ट (1932) किनके बीच हुआ?",
+     "en": "The Poona Pact (1932) was between:",
+     "options": [
+      "नेहरू और बोस | Nehru and Bose",
+      "गांधीजी और अंबेडकर | Gandhiji and Ambedkar",
+      "गांधीजी और जिन्ना | Gandhiji and Jinnah",
+      "गांधीजी और इरविन | Gandhiji and Irwin"
+     ],
+     "answer": "B",
+     "explain": "इससे दलितों के लिए अलग निर्वाचन की जगह आरक्षित सीटें तय हुईं।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "'पूर्ण स्वराज' का प्रस्ताव किस अधिवेशन में पारित हुआ?",
+     "en": "At which session was the 'Purna Swaraj' resolution passed?",
+     "options": [
+      "लाहौर, 1929 | Lahore, 1929",
+      "नागपुर, 1920 | Nagpur, 1920",
+      "कराची, 1931 | Karachi, 1931",
+      "मद्रास, 1927 | Madras, 1927"
+     ],
+     "answer": "A",
+     "explain": "अध्यक्ष जवाहरलाल नेहरू थे।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "मगध की सबसे पुरानी राजधानी कौन सी थी?",
+     "en": "Which was the earliest capital of Magadha?",
+     "options": [
+      "राजगृह (गिरिव्रज) | Rajgriha (Girivraja)",
+      "वैशाली | Vaishali",
+      "पाटलिपुत्र | Pataliputra",
+      "चंपा | Champa"
+     ],
+     "answer": "A",
+     "explain": "गिरिव्रज आज का राजगीर है। चंपा अंग की राजधानी थी।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "1922 के गया कांग्रेस अधिवेशन के अध्यक्ष कौन थे?",
+     "en": "Who presided over the Gaya session of Congress in 1922?",
+     "options": [
+      "राजेंद्र प्रसाद | Rajendra Prasad",
+      "लाला लाजपत राय | Lala Lajpat Rai",
+      "मोतीलाल नेहरू | Motilal Nehru",
+      "चित्तरंजन दास | Chittaranjan Das"
+     ],
+     "answer": "D",
+     "explain": "इसके बाद उन्होंने मोतीलाल नेहरू के साथ स्वराज पार्टी बनाई।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "शेरशाह का मकबरा कहाँ है?",
+     "en": "Where is Sher Shah's tomb?",
+     "options": [
+      "पटना | Patna",
+      "मनेर | Maner",
+      "सासाराम | Sasaram",
+      "दिल्ली | Delhi"
+     ],
+     "answer": "C",
+     "explain": "यह रोहतास ज़िले के सासाराम में झील के बीच है।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "'विशाल स्नानागार' कहाँ मिला है?",
+     "en": "Where was the 'Great Bath' found?",
+     "options": [
+      "हड़प्पा | Harappa",
+      "मोहनजोदड़ो | Mohenjo-daro",
+      "धोलावीरा | Dholavira",
+      "लोथल | Lothal"
+     ],
+     "answer": "B",
+     "explain": "यह मोहनजोदड़ो के दुर्ग क्षेत्र में मिला।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "विजयनगर साम्राज्य की स्थापना किसने की?",
+     "en": "Who founded the Vijayanagara Empire?",
+     "options": [
+      "कृष्णदेव राय | Krishnadevaraya",
+      "हरिहर और बुक्का | Harihara and Bukka",
+      "देवराय प्रथम | Devaraya I",
+      "हसन गंगू | Hasan Gangu"
+     ],
+     "answer": "B",
+     "explain": "स्थापना 1336 में हुई। हसन गंगू ने बहमनी राज्य बनाया।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "सड़क-ए-आज़म (ग्रैंड ट्रंक रोड) किसने बनवाई?",
+     "en": "Who built the Sadak-i-Azam (Grand Trunk Road)?",
+     "options": [
+      "अशोक | Ashoka",
+      "अकबर | Akbar",
+      "बाबर | Babur",
+      "शेरशाह सूरी | Sher Shah Suri"
+     ],
+     "answer": "D",
+     "explain": "शेरशाह ने चाँदी का रुपया भी चलाया।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "'दक्षिण गंगा' किस नदी को कहते हैं?",
+     "en": "Which river is called 'Dakshin Ganga'?",
+     "options": [
+      "गोदावरी | Godavari",
+      "कृष्णा | Krishna",
+      "पेन्नार | Pennar",
+      "कावेरी | Kaveri"
+     ],
+     "answer": "A",
+     "explain": "यह प्रायद्वीपीय भारत की सबसे लंबी नदी है।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "ककोलत जलप्रपात किस ज़िले में है?",
+     "en": "In which district is Kakolat waterfall?",
+     "options": [
+      "कैमूर | Kaimur",
+      "रोहतास | Rohtas",
+      "गया | Gaya",
+      "नवादा | Nawada"
+     ],
+     "answer": "D",
+     "explain": "यह गोविंदपुर के पास की पहाड़ी पर है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "प्रस्तावना में 'समाजवादी' और 'पंथनिरपेक्ष' शब्द किस संशोधन से जुड़े?",
+     "en": "Which amendment added 'Socialist' and 'Secular' to the Preamble?",
+     "options": [
+      "42वाँ | 42nd",
+      "44वाँ | 44th",
+      "52वाँ | 52nd",
+      "24वाँ | 24th"
+     ],
+     "answer": "A",
+     "explain": "1976 के 42वें संशोधन से 'अखंडता' शब्द भी जुड़ा।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "राष्ट्रपति का चुनाव कौन नहीं करता?",
+     "en": "Who does NOT vote in the election of the President?",
+     "options": [
+      "विधानसभाओं के निर्वाचित सदस्य | Elected members of Legislative Assemblies",
+      "राज्य विधान परिषद के सदस्य | Members of State Legislative Councils",
+      "लोकसभा के निर्वाचित सदस्य | Elected members of Lok Sabha",
+      "राज्यसभा के निर्वाचित सदस्य | Elected members of Rajya Sabha"
+     ],
+     "answer": "B",
+     "explain": "मनोनीत सदस्य और विधान परिषद के सदस्य वोट नहीं देते।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "राज्यसभा का पदेन सभापति कौन होता है?",
+     "en": "Who is the ex-officio Chairman of the Rajya Sabha?",
+     "options": [
+      "राष्ट्रपति | President",
+      "उपराष्ट्रपति | Vice-President",
+      "लोकसभा अध्यक्ष | Speaker of Lok Sabha",
+      "प्रधानमंत्री | Prime Minister"
+     ],
+     "answer": "B",
+     "explain": "यह अनुच्छेद 64 में है।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "1969 में कितने बैंकों का राष्ट्रीयकरण हुआ?",
+     "en": "How many banks were nationalised in 1969?",
+     "options": [
+      "14",
+      "20",
+      "10",
+      "6"
+     ],
+     "answer": "A",
+     "explain": "1980 में 6 और बैंकों का राष्ट्रीयकरण हुआ।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "GDP में से मूल्यह्रास घटाने पर क्या मिलता है?",
+     "en": "What do we get on subtracting depreciation from GDP?",
+     "options": [
+      "NNP",
+      "GNP",
+      "NDP",
+      "PCI"
+     ],
+     "answer": "C",
+     "explain": "NDP = GDP − मूल्यह्रास।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "शुद्ध पानी का pH मान कितना होता है?",
+     "en": "What is the pH value of pure water?",
+     "options": [
+      "5",
+      "7",
+      "14",
+      "0"
+     ],
+     "answer": "B",
+     "explain": "7 से कम अम्लीय और 7 से ज़्यादा क्षारीय होता है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "सूरज की रोशनी से शरीर में कौन सा विटामिन बनता है?",
+     "en": "Which vitamin is formed in the body with sunlight?",
+     "options": [
+      "विटामिन B12 | Vitamin B12",
+      "विटामिन D | Vitamin D",
+      "विटामिन K | Vitamin K",
+      "विटामिन A | Vitamin A"
+     ],
+     "answer": "B",
+     "explain": "इसकी कमी से बच्चों में रिकेट्स होता है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "अंडे देने वाला स्तनधारी कौन सा है?",
+     "en": "Which mammal lays eggs?",
+     "options": [
+      "प्लैटिपस | Platypus",
+      "कंगारू | Kangaroo",
+      "व्हेल | Whale",
+      "चमगादड़ | Bat"
+     ],
+     "answer": "A",
+     "explain": "एकिडना भी अंडे देने वाला स्तनधारी है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "पृथ्वी शिखर सम्मेलन 1992 कहाँ हुआ?",
+     "en": "Where was the Earth Summit of 1992 held?",
+     "options": [
+      "क्योटो | Kyoto",
+      "पेरिस | Paris",
+      "स्टॉकहोम | Stockholm",
+      "रियो डी जनेरियो | Rio de Janeiro"
+     ],
+     "answer": "D",
+     "explain": "स्टॉकहोम सम्मेलन 1972 में हुआ था।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "एक आदमी 3 किमी पूर्व और फिर 4 किमी उत्तर गया। वह शुरुआत से कितनी दूर है?",
+     "en": "A man goes 3 km east and then 4 km north. How far is he from the start?",
+     "options": [
+      "5 किमी | 5 km",
+      "6 किमी | 6 km",
+      "1 किमी | 1 km",
+      "7 किमी | 7 km"
+     ],
+     "answer": "A",
+     "explain": "√(9 + 16) = 5।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "केसरिया का कौन सा टीला 2026 में राष्ट्रीय महत्व का घोषित हुआ?",
+     "en": "Which mound at Kesariya was declared of national importance in 2026?",
+     "options": [
+      "चेचर टीला | Chechar mound",
+      "रनिवास टीला | Ranivas mound",
+      "चिरांद टीला | Chirand mound",
+      "बलिराजगढ़ टीला | Balirajgarh mound"
+     ],
+     "answer": "B",
+     "explain": "केसरिया पूर्वी चंपारण में है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "15 अप्रैल 2026 को बिहार के मुख्यमंत्री कौन बने?",
+     "en": "Who became Chief Minister of Bihar on 15 April 2026?",
+     "options": [
+      "विजय कुमार चौधरी | Vijay Kumar Choudhary",
+      "प्रशांत किशोर | Prashant Kishor",
+      "बिजेंद्र प्रसाद यादव | Bijendra Prasad Yadav",
+      "सम्राट चौधरी | Samrat Choudhary"
+     ],
+     "answer": "D",
+     "explain": "वे बिहार के 24वें और BJP के पहले मुख्यमंत्री हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "पटना नगर निगम ने नवंबर 2026 में बिहार का पहला क्या जारी किया?",
+     "en": "What 'first in Bihar' did Patna Municipal Corporation issue in November 2026?",
+     "options": [
+      "कार्बन क्रेडिट | Carbon credit",
+      "ग्रीन टैक्स | Green tax",
+      "डिजिटल मुद्रा | Digital currency",
+      "म्यूनिसिपल बॉन्ड | Municipal bond"
+     ],
+     "answer": "D",
+     "explain": "इससे लगभग ₹200 करोड़ जुटे और यह NSE पर सूचीबद्ध हुआ।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार की पहली नदी जोड़ परियोजना, बेलवा लिंक चैनल, किन नदियों को जोड़ती है?",
+     "en": "Which rivers does the Belwa link channel, Bihar's first river-link project, connect?",
+     "options": [
+      "बागमती और बूढ़ी गंडक | Bagmati and Burhi Gandak",
+      "गंडक और घाघरा | Gandak and Ghaghara",
+      "कोसी और मेची | Kosi and Mechi",
+      "सोन और फल्गु | Sone and Falgu"
+     ],
+     "answer": "A",
+     "explain": "यह शिवहर में है और 19 जुलाई 2026 को शुरू हुई।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "केंद्रीय बजट 2026-27 का कुल व्यय कितना है?",
+     "en": "What is the total expenditure in Union Budget 2026-27?",
+     "options": [
+      "₹53.5 लाख करोड़ | ₹53.5 lakh crore",
+      "₹60 लाख करोड़ | ₹60 lakh crore",
+      "₹48.2 लाख करोड़ | ₹48.2 lakh crore",
+      "₹50.6 लाख करोड़ | ₹50.6 lakh crore"
+     ],
+     "answer": "A",
+     "explain": "शुद्ध कर प्राप्ति ₹28.7 लाख करोड़ अनुमानित है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "बैंककार बही साक्ष्य अधिनियम 2026 ने किस वर्ष के कानून की जगह ली?",
+     "en": "The Bankers' Books Evidence Act, 2026 replaced the Act of which year?",
+     "options": [
+      "1872",
+      "1949",
+      "1934",
+      "1891"
+     ],
+     "answer": "D",
+     "explain": "नया कानून 1 अक्टूबर 2026 से लागू हुआ।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "एशियाई पैरा खेल 2026 में भारत को कितने पदक मिले?",
+     "en": "How many medals did India win at the Asian Para Games 2026?",
+     "options": [
+      "95",
+      "114",
+      "111",
+      "85"
+     ],
+     "answer": "B",
+     "explain": "यह भारत का रिकॉर्ड है, 30 स्वर्ण के साथ।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "बजट 2026-27 में कार्बन कैप्चर (CCUS) योजना के लिए कितना प्रावधान है?",
+     "en": "What is the provision for the CCUS scheme in Budget 2026-27?",
+     "options": [
+      "₹10,000 करोड़ | ₹10,000 crore",
+      "₹40,000 करोड़ | ₹40,000 crore",
+      "₹20,000 करोड़ | ₹20,000 crore",
+      "₹5,000 करोड़ | ₹5,000 crore"
+     ],
+     "answer": "C",
+     "explain": "CCUS का मतलब है कार्बन पकड़ना, इस्तेमाल करना और जमा करना।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "जियो प्लेटफ़ॉर्म्स का IPO (अक्टूबर 2026) किस बात के लिए जाना गया?",
+     "en": "What was the Jio Platforms IPO (October 2026) known for?",
+     "options": [
+      "सबसे छोटा IPO | Smallest IPO",
+      "भारत का पहला IPO | India's first IPO",
+      "पहला सरकारी IPO | First government IPO",
+      "भारत का सबसे बड़ा IPO | India's largest IPO"
+     ],
+     "answer": "D",
+     "explain": "इसका आकार लगभग ₹30,213 करोड़ था।"
+    }
+   ]
+  },
+  {
+   "id": "paper-04",
+   "title": "Rashmi Loves Ashutosh Test 4",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "काकोरी कांड किस वर्ष हुआ?",
+     "en": "In which year did the Kakori incident take place?",
+     "options": [
+      "1925",
+      "1928",
+      "1931",
+      "1922"
+     ],
+     "answer": "A",
+     "explain": "9 अगस्त 1925 को। रामप्रसाद बिस्मिल और अशफ़ाक़उल्ला ख़ान इसमें शामिल थे।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "कैबिनेट मिशन भारत कब आया?",
+     "en": "When did the Cabinet Mission come to India?",
+     "options": [
+      "1942",
+      "1947",
+      "1946",
+      "1945"
+     ],
+     "answer": "C",
+     "explain": "सदस्य पैथिक लॉरेंस, स्टैफ़र्ड क्रिप्स और ए. वी. अलेक्ज़ेंडर थे।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "पटना का गोलघर कब बनकर तैयार हुआ?",
+     "en": "When was the Golghar in Patna completed?",
+     "options": [
+      "1764",
+      "1786",
+      "1793",
+      "1812"
+     ],
+     "answer": "B",
+     "explain": "1770 के अकाल के बाद अनाज रखने के लिए इसे कैप्टन जॉन गार्स्टिन ने बनाया।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "बक्सर का युद्ध किस वर्ष हुआ था?",
+     "en": "In which year was the Battle of Buxar fought?",
+     "options": [
+      "1757",
+      "1761",
+      "1764",
+      "1775"
+     ],
+     "answer": "C",
+     "explain": "अक्टूबर 1764 में अंग्रेज़ों ने मीर क़ासिम, शुजाउद्दौला और शाह आलम द्वितीय की संयुक्त सेना को हराया।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "बिहार में कांग्रेस का पहला अधिवेशन 1912 में कहाँ हुआ?",
+     "en": "Where was the first Congress session in Bihar held in 1912?",
+     "options": [
+      "गया | Gaya",
+      "रामगढ़ | Ramgarh",
+      "बाँकीपुर (पटना) | Bankipore (Patna)",
+      "मुज़फ़्फ़रपुर | Muzaffarpur"
+     ],
+     "answer": "C",
+     "explain": "1912 का अधिवेशन बाँकीपुर में हुआ, अध्यक्ष आर. एन. मुधोलकर थे। गया अधिवेशन 1922 में हुआ।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "गायत्री मंत्र किस वेद में है?",
+     "en": "In which Veda is the Gayatri Mantra found?",
+     "options": [
+      "अथर्ववेद | Atharvaveda",
+      "सामवेद | Samaveda",
+      "ऋग्वेद | Rigveda",
+      "यजुर्वेद | Yajurveda"
+     ],
+     "answer": "C",
+     "explain": "यह ऋग्वेद के तीसरे मंडल में है और सवितृ देवता को समर्पित है।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "कबीर किसके शिष्य माने जाते हैं?",
+     "en": "Kabir is regarded as a disciple of:",
+     "options": [
+      "रामानंद | Ramananda",
+      "रामानुज | Ramanuja",
+      "चैतन्य | Chaitanya",
+      "वल्लभाचार्य | Vallabhacharya"
+     ],
+     "answer": "A",
+     "explain": "रैदास भी रामानंद के शिष्य माने जाते हैं।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "चिल्का झील किस राज्य में है?",
+     "en": "In which state is Chilika Lake?",
+     "options": [
+      "केरल | Kerala",
+      "आंध्र प्रदेश | Andhra Pradesh",
+      "ओडिशा | Odisha",
+      "पश्चिम बंगाल | West Bengal"
+     ],
+     "answer": "C",
+     "explain": "यह खारे पानी की लैगून झील है।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "नाथू ला दर्रा किस राज्य में है?",
+     "en": "In which state is Nathu La pass?",
+     "options": [
+      "हिमाचल प्रदेश | Himachal Pradesh",
+      "सिक्किम | Sikkim",
+      "अरुणाचल प्रदेश | Arunachal Pradesh",
+      "उत्तराखंड | Uttarakhand"
+     ],
+     "answer": "B",
+     "explain": "यह सिक्किम को तिब्बत से जोड़ता है।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "2011 की जनगणना में बिहार का जनसंख्या घनत्व कितना था?",
+     "en": "What was the population density of Bihar in the 2011 Census?",
+     "options": [
+      "1028 प्रति वर्ग किमी | 1028 per sq km",
+      "382 प्रति वर्ग किमी | 382 per sq km",
+      "1106 प्रति वर्ग किमी | 1106 per sq km",
+      "881 प्रति वर्ग किमी | 881 per sq km"
+     ],
+     "answer": "C",
+     "explain": "यह राज्यों में सबसे ज़्यादा था। भारत का औसत 382 था।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "बिहार से लोकसभा की कितनी सीटें हैं?",
+     "en": "How many Lok Sabha seats does Bihar have?",
+     "options": [
+      "42",
+      "40",
+      "54",
+      "39"
+     ],
+     "answer": "B",
+     "explain": "राज्यसभा में बिहार की 16 सीटें हैं।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "मतदान की उम्र 21 से 18 किस संशोधन से हुई?",
+     "en": "Which amendment lowered the voting age from 21 to 18?",
+     "options": [
+      "44वाँ | 44th",
+      "61वाँ | 61st",
+      "42वाँ | 42nd",
+      "73वाँ | 73rd"
+     ],
+     "answer": "B",
+     "explain": "यह 1989 में लागू हुआ।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "शिक्षा का अधिकार किस अनुच्छेद में है?",
+     "en": "Which Article provides the Right to Education?",
+     "options": [
+      "अनुच्छेद 16 | Article 16",
+      "अनुच्छेद 25 | Article 25",
+      "अनुच्छेद 21A | Article 21A",
+      "अनुच्छेद 19 | Article 19"
+     ],
+     "answer": "C",
+     "explain": "यह 86वें संशोधन (2002) से जुड़ा, 6 से 14 साल के बच्चों के लिए।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "दूसरी पंचवर्षीय योजना किस मॉडल पर आधारित थी?",
+     "en": "The Second Five Year Plan was based on which model?",
+     "options": [
+      "गांधीवादी मॉडल | Gandhian model",
+      "हैरॉड-डोमर मॉडल | Harrod-Domar model",
+      "गाडगिल सूत्र | Gadgil formula",
+      "महालनोबिस मॉडल | Mahalanobis model"
+     ],
+     "answer": "D",
+     "explain": "इसका ज़ोर भारी उद्योगों पर था।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "भारतीय रिज़र्व बैंक की स्थापना कब हुई?",
+     "en": "When was the Reserve Bank of India established?",
+     "options": [
+      "1921",
+      "1947",
+      "1949",
+      "1935"
+     ],
+     "answer": "D",
+     "explain": "1 अप्रैल 1935 को स्थापित हुआ, 1949 में राष्ट्रीयकरण हुआ।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "पानी का घनत्व किस तापमान पर सबसे ज़्यादा होता है?",
+     "en": "At what temperature is the density of water maximum?",
+     "options": [
+      "25°C",
+      "4°C",
+      "100°C",
+      "0°C"
+     ],
+     "answer": "B",
+     "explain": "इसीलिए झील ऊपर से जमती है और नीचे मछलियाँ जीवित रहती हैं।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "वयस्क मनुष्य में कितनी हड्डियाँ होती हैं?",
+     "en": "How many bones does an adult human have?",
+     "options": [
+      "212",
+      "300",
+      "208",
+      "206"
+     ],
+     "answer": "D",
+     "explain": "सबसे लंबी हड्डी फ़ीमर और सबसे छोटी स्टेपीज़ है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "क्लोरोफ़िल में कौन सी धातु होती है?",
+     "en": "Which metal is present in chlorophyll?",
+     "options": [
+      "ताँबा | Copper",
+      "मैग्नीशियम | Magnesium",
+      "लोहा | Iron",
+      "कोबाल्ट | Cobalt"
+     ],
+     "answer": "B",
+     "explain": "हीमोग्लोबिन में लोहा और विटामिन B12 में कोबाल्ट होता है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "रामसर समझौता किससे जुड़ा है?",
+     "en": "The Ramsar Convention is related to:",
+     "options": [
+      "आर्द्रभूमि | Wetlands",
+      "वन्यजीव व्यापार | Wildlife trade",
+      "मरुस्थल | Deserts",
+      "ओज़ोन | Ozone"
+     ],
+     "answer": "A",
+     "explain": "यह 1971 में ईरान के रामसर शहर में हुआ।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "पहली 10 प्राकृतिक संख्याओं का औसत कितना है?",
+     "en": "What is the average of the first 10 natural numbers?",
+     "options": [
+      "6",
+      "10",
+      "5.5",
+      "5"
+     ],
+     "answer": "C",
+     "explain": "योग 55 है, 55 / 10 = 5.5।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार का पहला महिला विश्वविद्यालय किसके नाम पर है?",
+     "en": "After whom is Bihar's first women's university named?",
+     "options": [
+      "भारती मंडन | Bharti Mandan",
+      "माता सीता | Mata Sita",
+      "सावित्रीबाई फुले | Savitribai Phule",
+      "रानी लक्ष्मीबाई | Rani Lakshmibai"
+     ],
+     "answer": "B",
+     "explain": "यह पटना में बनेगा।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "चौसा ताप बिजलीघर (1,320 मेगावाट) किस ज़िले में है?",
+     "en": "In which district is the Chausa thermal plant (1,320 MW)?",
+     "options": [
+      "औरंगाबाद | Aurangabad",
+      "भोजपुर | Bhojpur",
+      "बक्सर | Buxar",
+      "कैमूर | Kaimur"
+     ],
+     "answer": "C",
+     "explain": "पहली 660 मेगावाट इकाई सितंबर 2026 तक चालू हो गई।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार की EV संशोधन नीति 2026 में 2030 तक नई गाड़ियों में इलेक्ट्रिक का लक्ष्य कितना है?",
+     "en": "What share of new vehicles should be electric by 2030 under Bihar's EV (Amendment) Policy 2026?",
+     "options": [
+      "15%",
+      "70%",
+      "50%",
+      "30%"
+     ],
+     "answer": "D",
+     "explain": "यह नीति मई 2026 में आई।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार का 2026-27 का बजट लगभग कितने का है?",
+     "en": "What is the approximate size of Bihar's Budget 2026-27?",
+     "options": [
+      "₹3.47 लाख करोड़ | ₹3.47 lakh crore",
+      "₹2.78 लाख करोड़ | ₹2.78 lakh crore",
+      "₹4.10 लाख करोड़ | ₹4.10 lakh crore",
+      "₹3.17 लाख करोड़ | ₹3.17 lakh crore"
+     ],
+     "answer": "A",
+     "explain": "यह 3 फ़रवरी 2026 को पेश हुआ।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "केंद्रीय बजट 2026-27 में राजकोषीय घाटे का लक्ष्य GDP का कितना है?",
+     "en": "What is the fiscal deficit target in Union Budget 2026-27 (% of GDP)?",
+     "options": [
+      "3.0%",
+      "4.3%",
+      "5.1%",
+      "4.4%"
+     ],
+     "answer": "B",
+     "explain": "राजस्व घाटा 1.5% रखा गया।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "2026 का साहित्य का नोबेल किसे मिला?",
+     "en": "Who won the Nobel Prize in Literature 2026?",
+     "options": [
+      "ऐन कार्सन | Anne Carson",
+      "मार्गरेट एटवुड | Margaret Atwood",
+      "लास्लो क्रास्नाहोरकाई | Laszlo Krasznahorkai",
+      "हान कांग | Han Kang"
+     ],
+     "answer": "A",
+     "explain": "वे कनाडा की कवयित्री हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "राष्ट्रमंडल खेल 2026 में भारत को कितने पदक मिले?",
+     "en": "How many medals did India win at the Commonwealth Games 2026?",
+     "options": [
+      "39",
+      "22",
+      "61",
+      "45"
+     ],
+     "answer": "A",
+     "explain": "13 स्वर्ण, 17 रजत और 9 कांस्य।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "भारत के पहले भू-तापीय कुएँ 2026 में कहाँ चालू हुए?",
+     "en": "Where were India's first geothermal wells commissioned in 2026?",
+     "options": [
+      "मणिकर्ण, हिमाचल | Manikaran, Himachal",
+      "राजगीर, बिहार | Rajgir, Bihar",
+      "तपोवन, उत्तराखंड | Tapovan, Uttarakhand",
+      "पुगा घाटी, लद्दाख | Puga Valley, Ladakh"
+     ],
+     "answer": "D",
+     "explain": "शुरुआत 1 मेगावाट के प्रदर्शन संयंत्र से है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "दिसंबर 2026 में यूनेस्को की अमूर्त विरासत सूची में भारत से क्या जुड़ा?",
+     "en": "What was added from India to UNESCO's Intangible Heritage list in December 2026?",
+     "options": [
+      "छऊ नृत्य | Chhau dance",
+      "मेहंदी | Henna",
+      "गरबा | Garba",
+      "दीपावली | Deepavali"
+     ],
+     "answer": "B",
+     "explain": "दीपावली 2025 में और गरबा 2023 में जुड़ा।"
+    }
+   ]
+  },
+  {
+   "id": "paper-05",
+   "title": "Rashmi Loves Ashutosh Test 5",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "आर्य समाज की स्थापना कब हुई?",
+     "en": "When was the Arya Samaj founded?",
+     "options": [
+      "1867",
+      "1875",
+      "1897",
+      "1828"
+     ],
+     "answer": "B",
+     "explain": "दयानंद सरस्वती ने इसे बंबई में बनाया।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "'उलगुलान' किस नेता के आंदोलन से जुड़ा है?",
+     "en": "'Ulgulan' is associated with the movement of which leader?",
+     "options": [
+      "बिरसा मुंडा | Birsa Munda",
+      "सिद्धू मुर्मू | Sidhu Murmu",
+      "जतरा भगत | Jatra Bhagat",
+      "अल्लूरी सीताराम राजू | Alluri Sitarama Raju"
+     ],
+     "answer": "A",
+     "explain": "1899-1900 के मुंडा विद्रोह को 'उलगुलान', यानी महान हलचल, कहा जाता है।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "प्रथम बौद्ध संगीति कहाँ हुई?",
+     "en": "Where was the First Buddhist Council held?",
+     "options": [
+      "पाटलिपुत्र | Pataliputra",
+      "कुंडलवन | Kundalavana",
+      "राजगृह | Rajgriha",
+      "वैशाली | Vaishali"
+     ],
+     "answer": "C",
+     "explain": "यह अजातशत्रु के समय सप्तपर्णी गुफ़ा में हुई।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "मेगस्थनीज किसके दरबार में आया था?",
+     "en": "In whose court did Megasthenes come?",
+     "options": [
+      "बिंदुसार | Bindusara",
+      "अशोक | Ashoka",
+      "चंद्रगुप्त मौर्य | Chandragupta Maurya",
+      "बृहद्रथ | Brihadratha"
+     ],
+     "answer": "C",
+     "explain": "वह सेल्यूकस का दूत था और उसने 'इंडिका' लिखी।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "गांधीजी को चंपारण आने के लिए किसने राज़ी किया?",
+     "en": "Who persuaded Gandhiji to come to Champaran?",
+     "options": [
+      "राजकुमार शुक्ल | Rajkumar Shukla",
+      "राजेंद्र प्रसाद | Rajendra Prasad",
+      "अनुग्रह नारायण सिन्हा | Anugrah Narayan Sinha",
+      "ब्रजकिशोर प्रसाद | Brajkishore Prasad"
+     ],
+     "answer": "A",
+     "explain": "किसान राजकुमार शुक्ल 1916 के लखनऊ अधिवेशन में गांधीजी से मिले और उन्हें चंपारण बुलाया।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "सिंधु सभ्यता का बंदरगाह नगर कौन सा था?",
+     "en": "Which was the port town of the Indus Civilisation?",
+     "options": [
+      "लोथल | Lothal",
+      "कालीबंगा | Kalibangan",
+      "रोपड़ | Ropar",
+      "बनावली | Banawali"
+     ],
+     "answer": "A",
+     "explain": "गुजरात के लोथल में गोदीबाड़ा (डॉकयार्ड) मिला है।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "'पद्मावत' की रचना किसने की?",
+     "en": "Who composed 'Padmavat'?",
+     "options": [
+      "अमीर खुसरो | Amir Khusrau",
+      "मलिक मुहम्मद जायसी | Malik Muhammad Jayasi",
+      "तुलसीदास | Tulsidas",
+      "रहीम | Rahim"
+     ],
+     "answer": "B",
+     "explain": "जायसी ने इसे 1540 के आसपास अवधी में लिखा।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "पूर्वी और पश्चिमी घाट कहाँ मिलते हैं?",
+     "en": "Where do the Eastern and Western Ghats meet?",
+     "options": [
+      "पालनी पहाड़ियाँ | Palani Hills",
+      "सतपुड़ा | Satpura",
+      "अरावली | Aravalli",
+      "नीलगिरि पहाड़ियाँ | Nilgiri Hills"
+     ],
+     "answer": "D",
+     "explain": "नीलगिरि की सबसे ऊँची चोटी दोदाबेट्टा है।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "सर्दियों में तमिलनाडु तट पर वर्षा किससे होती है?",
+     "en": "What brings winter rain to the Tamil Nadu coast?",
+     "options": [
+      "पश्चिमी विक्षोभ | Western disturbances",
+      "दक्षिण-पश्चिम मानसून | South-west monsoon",
+      "आम्र वर्षा | Mango showers",
+      "उत्तर-पूर्वी मानसून | North-east monsoon"
+     ],
+     "answer": "D",
+     "explain": "ये हवाएँ बंगाल की खाड़ी से नमी लेती हैं।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "गंडक नदी गंगा से कहाँ मिलती है?",
+     "en": "Where does the Gandak meet the Ganga?",
+     "options": [
+      "बक्सर के पास | Near Buxar",
+      "कुरसेला के पास | Near Kursela",
+      "भागलपुर के पास | Near Bhagalpur",
+      "सोनपुर-हाजीपुर के पास | Near Sonpur-Hajipur"
+     ],
+     "answer": "D",
+     "explain": "कुरसेला के पास कोसी गंगा से मिलती है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "मौलिक अधिकार संविधान के किस भाग में हैं?",
+     "en": "Which Part of the Constitution contains Fundamental Rights?",
+     "options": [
+      "भाग II | Part II",
+      "भाग IV | Part IV",
+      "भाग III | Part III",
+      "भाग IVA | Part IVA"
+     ],
+     "answer": "C",
+     "explain": "भाग IV में नीति निदेशक तत्व और IVA में मौलिक कर्तव्य हैं।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "पंचायत चुनाव में महिलाओं को 50% आरक्षण देने वाला पहला राज्य कौन सा है?",
+     "en": "Which was the first state to give 50% reservation to women in Panchayats?",
+     "options": [
+      "मध्य प्रदेश | Madhya Pradesh",
+      "केरल | Kerala",
+      "बिहार | Bihar",
+      "राजस्थान | Rajasthan"
+     ],
+     "answer": "C",
+     "explain": "बिहार ने यह 2006 में लागू किया।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "राज्यसभा में राष्ट्रपति कितने सदस्य मनोनीत करते हैं?",
+     "en": "How many members does the President nominate to the Rajya Sabha?",
+     "options": [
+      "12",
+      "2",
+      "14",
+      "10"
+     ],
+     "answer": "A",
+     "explain": "साहित्य, विज्ञान, कला और समाज सेवा के क्षेत्र से।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "RBI जिस दर पर बैंकों को अल्पकालीन कर्ज़ देता है, वह क्या है?",
+     "en": "The rate at which RBI lends short-term funds to banks is:",
+     "options": [
+      "CRR",
+      "SLR",
+      "रिवर्स रेपो रेट | Reverse repo rate",
+      "रेपो रेट | Repo rate"
+     ],
+     "answer": "D",
+     "explain": "रेपो रेट बढ़ने पर कर्ज़ महँगा होता है।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "विश्व बैंक का मुख्यालय कहाँ है?",
+     "en": "Where is the headquarters of the World Bank?",
+     "options": [
+      "पेरिस | Paris",
+      "जिनेवा | Geneva",
+      "न्यूयॉर्क | New York",
+      "वॉशिंगटन डी.सी. | Washington D.C."
+     ],
+     "answer": "D",
+     "explain": "IMF का मुख्यालय भी वॉशिंगटन डी.सी. में है।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "नींबू में कौन सा अम्ल होता है?",
+     "en": "Which acid is present in lemon?",
+     "options": [
+      "साइट्रिक अम्ल | Citric acid",
+      "ऐसीटिक अम्ल | Acetic acid",
+      "लैक्टिक अम्ल | Lactic acid",
+      "टार्टरिक अम्ल | Tartaric acid"
+     ],
+     "answer": "A",
+     "explain": "दही में लैक्टिक, इमली में टार्टरिक और सिरके में ऐसीटिक अम्ल होता है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "घेंघा रोग किसकी कमी से होता है?",
+     "en": "Goitre is caused by deficiency of:",
+     "options": [
+      "जस्ता | Zinc",
+      "कैल्शियम | Calcium",
+      "आयोडीन | Iodine",
+      "लोहा | Iron"
+     ],
+     "answer": "C",
+     "explain": "इससे थायरॉइड ग्रंथि बढ़ जाती है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "सूर्य के सबसे पास का ग्रह कौन सा है?",
+     "en": "Which planet is closest to the Sun?",
+     "options": [
+      "पृथ्वी | Earth",
+      "मंगल | Mars",
+      "बुध | Mercury",
+      "शुक्र | Venus"
+     ],
+     "answer": "C",
+     "explain": "सबसे गर्म ग्रह शुक्र है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "मौसम की घटनाएँ वायुमंडल की किस परत में होती हैं?",
+     "en": "In which layer of the atmosphere does weather occur?",
+     "options": [
+      "आयनमंडल | Ionosphere",
+      "मध्यमंडल | Mesosphere",
+      "क्षोभमंडल | Troposphere",
+      "समतापमंडल | Stratosphere"
+     ],
+     "answer": "C",
+     "explain": "यह सबसे निचली परत है।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "एक ट्रेन 72 किमी/घंटा से चलती है। मीटर प्रति सेकंड में चाल क्या है?",
+     "en": "A train runs at 72 km/h. What is its speed in m/s?",
+     "options": [
+      "36",
+      "18",
+      "20",
+      "25"
+     ],
+     "answer": "C",
+     "explain": "72 × 5/18 = 20।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "सितंबर 2026 में शुरू 'प्रथम अन्नप्राशन योजना' किससे जुड़ी है?",
+     "en": "'Pratham Annaprashan Yojana', launched in September 2026, relates to:",
+     "options": [
+      "गर्भवती महिलाओं का टीकाकरण | Vaccination of pregnant women",
+      "छह माह के बच्चों का ठोस आहार | Solid food for infants at six months",
+      "स्कूल का दोपहर भोजन | School midday meal",
+      "बुज़ुर्गों का राशन | Ration for the elderly"
+     ],
+     "answer": "B",
+     "explain": "यह 29 सितंबर को फुलवारी शरीफ़ से आंगनबाड़ी केंद्रों के लिए शुरू हुई।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "ग्लासगो राष्ट्रमंडल खेल 2026 में भारत को पहला पदक किसने दिलाया?",
+     "en": "Who won India's first medal at the Glasgow Commonwealth Games 2026?",
+     "options": [
+      "नीरज चोपड़ा | Neeraj Chopra",
+      "लक्ष्य सेन | Lakshya Sen",
+      "मीराबाई चानू | Mirabai Chanu",
+      "झंडू कुमार | Jhandu Kumar"
+     ],
+     "answer": "D",
+     "explain": "नालंदा के हरनौत के झंडू ने पैरा पावरलिफ़्टिंग में कांस्य जीता।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "2026 में GI टैग वाला मिथिला मखाना पहली बार समुद्र के रास्ते किस देश भेजा गया?",
+     "en": "To which country was GI-tagged Mithila Makhana first shipped by sea in 2026?",
+     "options": [
+      "ब्रिटेन | UK",
+      "अमेरिका | USA",
+      "जापान | Japan",
+      "ऑस्ट्रेलिया | Australia"
+     ],
+     "answer": "D",
+     "explain": "यह खेप अगस्त 2026 में गई।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार आर्थिक सलाहकार परिषद (नवंबर 2026) में कितने सदस्य हैं?",
+     "en": "How many members are in the Bihar Economic Advisory Council (November 2026)?",
+     "options": [
+      "5",
+      "11",
+      "3",
+      "7"
+     ],
+     "answer": "A",
+     "explain": "इसका गठन नवंबर 2026 में हुआ।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "सितंबर 2026 में प्रक्षेपित EOS-05 उपग्रह की ख़ासियत क्या है?",
+     "en": "What is special about the EOS-05 satellite launched in September 2026?",
+     "options": [
+      "भारत का पहला शुक्र मिशन | India's first Venus mission",
+      "भारत का पहला भू-तुल्यकालिक इमेजिंग उपग्रह | India's first geosynchronous imaging satellite",
+      "भारत का पहला सौर मिशन | India's first solar mission",
+      "भारत का पहला संचार उपग्रह | India's first communication satellite"
+     ],
+     "answer": "B",
+     "explain": "इसे GSLV-F17 से भेजा गया।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "रणजी ट्रॉफ़ी 2025-26 किसने जीती?",
+     "en": "Who won the Ranji Trophy 2025-26?",
+     "options": [
+      "विदर्भ | Vidarbha",
+      "जम्मू-कश्मीर | Jammu and Kashmir",
+      "मुंबई | Mumbai",
+      "कर्नाटक | Karnataka"
+     ],
+     "answer": "B",
+     "explain": "फ़ाइनल में कर्नाटक को हराया।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "2024 का दादासाहेब फाल्के पुरस्कार (घोषणा 2026) किसे मिला?",
+     "en": "Who received the Dadasaheb Phalke Award for 2024 (announced in 2026)?",
+     "options": [
+      "मोहनलाल | Mohanlal",
+      "अनंत नाग | Anant Nag",
+      "रजनीकांत | Rajinikanth",
+      "मिथुन चक्रवर्ती | Mithun Chakraborty"
+     ],
+     "answer": "B",
+     "explain": "वे कन्नड़ अभिनेता हैं। मोहनलाल को 2023 का मिला था।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "31 अक्टूबर 2026 को भारत के वायुसेना प्रमुख कौन बने?",
+     "en": "Who became India's Chief of the Air Staff on 31 October 2026?",
+     "options": [
+      "आशुतोष दीक्षित | Ashutosh Dixit",
+      "नागेश कपूर | Nagesh Kapoor",
+      "वी. आर. चौधरी | V. R. Chaudhari",
+      "ए. पी. सिंह | A. P. Singh"
+     ],
+     "answer": "A",
+     "explain": "वे 29वें वायुसेना प्रमुख हैं, ए. पी. सिंह की जगह आए।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "7वाँ CICA शिखर सम्मेलन (अक्टूबर 2026) कहाँ हुआ?",
+     "en": "Where was the 7th CICA Summit (October 2026) held?",
+     "options": [
+      "अंकारा | Ankara",
+      "अस्ताना | Astana",
+      "बाकू | Baku",
+      "दुशांबे | Dushanbe"
+     ],
+     "answer": "C",
+     "explain": "बाकू अज़रबैजान की राजधानी है।"
+    }
+   ]
+  },
+  {
+   "id": "paper-06",
+   "title": "Rashmi Loves Ashutosh Test 6",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "1905 में बंगाल विभाजन के समय भारत का वायसराय कौन था?",
+     "en": "Who was the Viceroy of India at the time of the Partition of Bengal in 1905?",
+     "options": [
+      "लॉर्ड मिंटो | Lord Minto",
+      "लॉर्ड हार्डिंग | Lord Hardinge",
+      "लॉर्ड चेम्सफ़ोर्ड | Lord Chelmsford",
+      "लॉर्ड कर्ज़न | Lord Curzon"
+     ],
+     "answer": "D",
+     "explain": "विभाजन लॉर्ड कर्ज़न ने किया। इसे 1911 में लॉर्ड हार्डिंग के समय रद्द किया गया।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "'राज्य हड़प नीति' किसने लागू की?",
+     "en": "Who applied the 'Doctrine of Lapse'?",
+     "options": [
+      "लॉर्ड डलहौज़ी | Lord Dalhousie",
+      "लॉर्ड बेंटिंक | Lord Bentinck",
+      "लॉर्ड वेलेज़ली | Lord Wellesley",
+      "लॉर्ड कैनिंग | Lord Canning"
+     ],
+     "answer": "A",
+     "explain": "सतारा (1848) और झाँसी इसके शिकार बने।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "गुरु गोबिंद सिंह का जन्म कहाँ हुआ?",
+     "en": "Where was Guru Gobind Singh born?",
+     "options": [
+      "आनंदपुर साहिब | Anandpur Sahib",
+      "नांदेड़ | Nanded",
+      "अमृतसर | Amritsar",
+      "पटना | Patna"
+     ],
+     "answer": "D",
+     "explain": "जन्म 1666 में हुआ। यहीं तख़्त श्री हरिमंदिर जी पटना साहिब है।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "शिशुनाग वंश के बाद मगध पर किस वंश ने शासन किया?",
+     "en": "Which dynasty ruled Magadha after the Shishunaga dynasty?",
+     "options": [
+      "मौर्य वंश | Maurya dynasty",
+      "नंद वंश | Nanda dynasty",
+      "कण्व वंश | Kanva dynasty",
+      "शुंग वंश | Shunga dynasty"
+     ],
+     "answer": "B",
+     "explain": "नंद वंश के बाद मौर्य वंश आया।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "प्रयाग प्रशस्ति की रचना किसने की?",
+     "en": "Who composed the Prayag Prashasti?",
+     "options": [
+      "रविकीर्ति | Ravikirti",
+      "हरिषेण | Harishena",
+      "कालिदास | Kalidasa",
+      "बाणभट्ट | Banabhatta"
+     ],
+     "answer": "B",
+     "explain": "इसमें समुद्रगुप्त की विजयों का वर्णन है।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "चौथी बौद्ध संगीति किसके शासनकाल में हुई?",
+     "en": "During whose reign was the Fourth Buddhist Council held?",
+     "options": [
+      "कालाशोक | Kalashoka",
+      "अशोक | Ashoka",
+      "अजातशत्रु | Ajatashatru",
+      "कनिष्क | Kanishka"
+     ],
+     "answer": "D",
+     "explain": "यह कश्मीर के कुंडलवन में हुई, अध्यक्ष वसुमित्र थे।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "चौसा का युद्ध (1539) किनके बीच हुआ?",
+     "en": "The Battle of Chausa (1539) was fought between:",
+     "options": [
+      "बाबर और राणा सांगा | Babur and Rana Sanga",
+      "बाबर और महमूद लोदी | Babur and Mahmud Lodi",
+      "शेरशाह और हुमायूँ | Sher Shah and Humayun",
+      "अकबर और हेमू | Akbar and Hemu"
+     ],
+     "answer": "C",
+     "explain": "चौसा बिहार के बक्सर ज़िले में है। जीत शेरशाह की हुई।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "दक्षिण भारत की सबसे ऊँची चोटी कौन सी है?",
+     "en": "Which is the highest peak of South India?",
+     "options": [
+      "गुरु शिखर | Guru Shikhar",
+      "दोदाबेट्टा | Doddabetta",
+      "अनाइमुडी | Anamudi",
+      "महेंद्रगिरि | Mahendragiri"
+     ],
+     "answer": "C",
+     "explain": "यह केरल में है, ऊँचाई 2,695 मीटर।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "हीराकुंड बाँध किस नदी पर है?",
+     "en": "On which river is the Hirakud Dam?",
+     "options": [
+      "दामोदर | Damodar",
+      "सुवर्णरेखा | Subarnarekha",
+      "महानदी | Mahanadi",
+      "गोदावरी | Godavari"
+     ],
+     "answer": "C",
+     "explain": "यह ओडिशा के संबलपुर के पास है।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "बिहार की सीमा किस देश से लगती है?",
+     "en": "With which country does Bihar share a border?",
+     "options": [
+      "भूटान | Bhutan",
+      "चीन | China",
+      "नेपाल | Nepal",
+      "बांग्लादेश | Bangladesh"
+     ],
+     "answer": "C",
+     "explain": "राज्यों में उत्तर प्रदेश, झारखंड और पश्चिम बंगाल पड़ोसी हैं।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "चुनाव आयोग से जुड़ा अनुच्छेद कौन सा है?",
+     "en": "Which Article relates to the Election Commission?",
+     "options": [
+      "अनुच्छेद 324 | Article 324",
+      "अनुच्छेद 148 | Article 148",
+      "अनुच्छेद 280 | Article 280",
+      "अनुच्छेद 76 | Article 76"
+     ],
+     "answer": "A",
+     "explain": "76 महान्यायवादी और 148 CAG से जुड़ा है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "वित्त आयोग किस अनुच्छेद के तहत बनता है?",
+     "en": "Under which Article is the Finance Commission constituted?",
+     "options": [
+      "अनुच्छेद 324 | Article 324",
+      "अनुच्छेद 148 | Article 148",
+      "अनुच्छेद 280 | Article 280",
+      "अनुच्छेद 315 | Article 315"
+     ],
+     "answer": "C",
+     "explain": "इसे राष्ट्रपति हर पाँच साल में बनाते हैं।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "बिहार विधानसभा में कितनी सीटें हैं?",
+     "en": "How many seats are in the Bihar Legislative Assembly?",
+     "options": [
+      "243",
+      "75",
+      "324",
+      "294"
+     ],
+     "answer": "A",
+     "explain": "झारखंड बनने से पहले 324 सीटें थीं। विधान परिषद में 75 हैं।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "'श्वेत क्रांति' किससे जुड़ी है?",
+     "en": "The 'White Revolution' is related to:",
+     "options": [
+      "मछली | Fish",
+      "कपास | Cotton",
+      "दूध | Milk",
+      "अंडा | Eggs"
+     ],
+     "answer": "C",
+     "explain": "वर्गीज कुरियन इससे जुड़े हैं। मछली की 'नीली क्रांति' है।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "चंद्रयान-3 चाँद पर कब उतरा?",
+     "en": "When did Chandrayaan-3 land on the Moon?",
+     "options": [
+      "2 सितंबर 2023 | 2 September 2023",
+      "14 जुलाई 2023 | 14 July 2023",
+      "15 अगस्त 2023 | 15 August 2023",
+      "23 अगस्त 2023 | 23 August 2023"
+     ],
+     "answer": "D",
+     "explain": "14 जुलाई को प्रक्षेपण हुआ था। 23 अगस्त राष्ट्रीय अंतरिक्ष दिवस है।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "गाड़ियों में पीछे देखने के लिए कौन सा दर्पण लगता है?",
+     "en": "Which mirror is used as a rear-view mirror in vehicles?",
+     "options": [
+      "समतल दर्पण | Plane mirror",
+      "अवतल दर्पण | Concave mirror",
+      "उत्तल दर्पण | Convex mirror",
+      "बेलनाकार दर्पण | Cylindrical mirror"
+     ],
+     "answer": "C",
+     "explain": "इसमें बड़ा क्षेत्र सीधा और छोटा दिखता है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "प्रकाश संश्लेषण में कौन सी गैस निकलती है?",
+     "en": "Which gas is released during photosynthesis?",
+     "options": [
+      "हाइड्रोजन | Hydrogen",
+      "ऑक्सीजन | Oxygen",
+      "कार्बन डाइऑक्साइड | Carbon dioxide",
+      "नाइट्रोजन | Nitrogen"
+     ],
+     "answer": "B",
+     "explain": "यह ऑक्सीजन पानी के टूटने से आती है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "संगमरमर किस प्रकार की चट्टान है?",
+     "en": "What type of rock is marble?",
+     "options": [
+      "आग्नेय | Igneous",
+      "अवसादी | Sedimentary",
+      "रूपांतरित | Metamorphic",
+      "ज्वालामुखीय | Volcanic"
+     ],
+     "answer": "C",
+     "explain": "यह चूना पत्थर के रूपांतरण से बनता है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "भारत में बाघ परियोजना कब शुरू हुई?",
+     "en": "When was Project Tiger launched in India?",
+     "options": [
+      "1972",
+      "1973",
+      "1980",
+      "1992"
+     ],
+     "answer": "B",
+     "explain": "हाथी परियोजना 1992 में शुरू हुई।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "1 जनवरी 2023 को रविवार था। 1 जनवरी 2024 को कौन सा दिन था?",
+     "en": "1 January 2023 was a Sunday. What day was 1 January 2024?",
+     "options": [
+      "शनिवार | Saturday",
+      "मंगलवार | Tuesday",
+      "सोमवार | Monday",
+      "रविवार | Sunday"
+     ],
+     "answer": "C",
+     "explain": "2023 सामान्य साल था, इसलिए दिन एक आगे बढ़ा।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "ISRO के EOS-05 मिशन के परियोजना निदेशक इम्तियाज़ अहमद किस ज़िले के हैं?",
+     "en": "Imtiaz Ahmed, project director of ISRO's EOS-05, is from which district?",
+     "options": [
+      "दरभंगा | Darbhanga",
+      "पूर्णिया | Purnia",
+      "सीवान | Siwan",
+      "गया | Gaya"
+     ],
+     "answer": "A",
+     "explain": "EOS-05 का प्रक्षेपण सितंबर 2026 में हुआ।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "BPSC ने 2026 में विकल्प E का क्या मतलब तय किया?",
+     "en": "What does option E mean in BPSC objective papers from 2026?",
+     "options": [
+      "सभी सही | All correct",
+      "इनमें से कोई नहीं | None of these",
+      "एक से अधिक सही | More than one correct",
+      "प्रयास नहीं किया | Not attempted"
+     ],
+     "answer": "D",
+     "explain": "यह मई 2026 की सूचना से लागू हुआ।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "नेशनल एक्सप्रेसवे-9 बिहार के किन शहरों को जोड़ेगा?",
+     "en": "Which Bihar towns will National Expressway-9 connect?",
+     "options": [
+      "रक्सौल और सासाराम | Raxaul and Sasaram",
+      "हाजीपुर और पूर्णिया | Hajipur and Purnia",
+      "बक्सर और भागलपुर | Buxar and Bhagalpur",
+      "पटना और गया | Patna and Gaya"
+     ],
+     "answer": "B",
+     "explain": "यह 250 किमी लंबा और छह लेन का होगा।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "2026 का अर्थशास्त्र का नोबेल किन्हें मिला?",
+     "en": "Who won the Nobel Prize in Economics 2026?",
+     "options": [
+      "अभिजीत बनर्जी और एस्थर डुफ़्लो | Abhijit Banerjee and Esther Duflo",
+      "हेनरी कागान और केन्सो सोआई | Henri Kagan and Kenso Soai",
+      "रॉबर्ट हॉल और माइकल वुडफ़ोर्ड | Robert Hall and Michael Woodford",
+      "डैरन एसमोग्लू और जेम्स रॉबिन्सन | Daron Acemoglu and James Robinson"
+     ],
+     "answer": "C",
+     "explain": "बनर्जी और डुफ़्लो को 2019 में मिला था।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "2026 में किस राज्य का नाम बदलने को मंज़ूरी मिली?",
+     "en": "The renaming of which state was approved in 2026?",
+     "options": [
+      "ओडिशा | Odisha",
+      "असम | Assam",
+      "पश्चिम बंगाल | West Bengal",
+      "केरल | Kerala"
+     ],
+     "answer": "D",
+     "explain": "नया नाम 'केरलम' है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "महिला T20 विश्व कप 2026 किसने जीता?",
+     "en": "Who won the Women's T20 World Cup 2026?",
+     "options": [
+      "न्यूज़ीलैंड | New Zealand",
+      "इंग्लैंड | England",
+      "भारत | India",
+      "ऑस्ट्रेलिया | Australia"
+     ],
+     "answer": "D",
+     "explain": "उपविजेता इंग्लैंड रहा।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "वायुसेना ने HTT-40 विमान को क्या नाम दिया है?",
+     "en": "What name has the IAF given to the HTT-40 aircraft?",
+     "options": [
+      "तेजस | Tejas",
+      "प्रचंड | Prachand",
+      "गरुड़ | Garud",
+      "अंकुर | Ankur"
+     ],
+     "answer": "D",
+     "explain": "यह HAL का बनाया प्रशिक्षण विमान है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "एशियाई खेल 2026 में भारत ने कितने स्वर्ण जीते?",
+     "en": "How many gold medals did India win at the Asian Games 2026?",
+     "options": [
+      "15",
+      "28",
+      "30",
+      "21"
+     ],
+     "answer": "D",
+     "explain": "2022 के खेलों में 28 स्वर्ण थे।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "98वें ऑस्कर (2026) में सर्वश्रेष्ठ फ़िल्म कौन सी रही?",
+     "en": "Which film won Best Picture at the 98th Academy Awards (2026)?",
+     "options": [
+      "अनोरा | Anora",
+      "सिनर्स | Sinners",
+      "हैमनेट | Hamnet",
+      "वन बैटल आफ़्टर अनदर | One Battle After Another"
+     ],
+     "answer": "D",
+     "explain": "निर्देशक पॉल थॉमस एंडरसन हैं।"
+    }
+   ]
+  },
+  {
+   "id": "paper-07",
+   "title": "Rashmi Loves Ashutosh Test 7",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "'धन निष्कासन' का सिद्धांत किसने दिया?",
+     "en": "Who gave the 'Drain of Wealth' theory?",
+     "options": [
+      "गोपाल कृष्ण गोखले | Gopal Krishna Gokhale",
+      "दादाभाई नौरोजी | Dadabhai Naoroji",
+      "बाल गंगाधर तिलक | Bal Gangadhar Tilak",
+      "फ़िरोज़शाह मेहता | Pherozeshah Mehta"
+     ],
+     "answer": "B",
+     "explain": "उनकी किताब 'Poverty and Un-British Rule in India' है।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "'स्वराज मेरा जन्मसिद्ध अधिकार है' किसने कहा?",
+     "en": "Who said 'Swaraj is my birthright'?",
+     "options": [
+      "बाल गंगाधर तिलक | Bal Gangadhar Tilak",
+      "सुभाष चंद्र बोस | Subhas Chandra Bose",
+      "महात्मा गांधी | Mahatma Gandhi",
+      "लाला लाजपत राय | Lala Lajpat Rai"
+     ],
+     "answer": "A",
+     "explain": "तिलक 'केसरी' और 'मराठा' अख़बार निकालते थे।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "कवि विद्यापति किस भाषा के लिए प्रसिद्ध हैं?",
+     "en": "Poet Vidyapati is famous for which language?",
+     "options": [
+      "मगही | Magahi",
+      "मैथिली | Maithili",
+      "अवधी | Awadhi",
+      "भोजपुरी | Bhojpuri"
+     ],
+     "answer": "B",
+     "explain": "उन्हें 'मैथिल कोकिल' कहा जाता है।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "मगध का कौन सा राजा वैशाली के लिच्छवियों से लंबे समय तक लड़ा?",
+     "en": "Which king of Magadha fought a long war against the Licchavis of Vaishali?",
+     "options": [
+      "अजातशत्रु | Ajatashatru",
+      "अशोक | Ashoka",
+      "बिंबिसार | Bimbisara",
+      "धनानंद | Dhanananda"
+     ],
+     "answer": "A",
+     "explain": "उसने रथमूसल और महाशिलाकंटक हथियार इस्तेमाल किए।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "'सत्यमेव जयते' किस उपनिषद से लिया गया है?",
+     "en": "From which Upanishad is 'Satyameva Jayate' taken?",
+     "options": [
+      "ईश उपनिषद | Isha Upanishad",
+      "मुंडक उपनिषद | Mundaka Upanishad",
+      "छांदोग्य उपनिषद | Chandogya Upanishad",
+      "कठ उपनिषद | Katha Upanishad"
+     ],
+     "answer": "B",
+     "explain": "यह भारत के राजचिह्न पर देवनागरी में लिखा है।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "महावीर स्वामी जैन धर्म के कौन से तीर्थंकर थे?",
+     "en": "Which Tirthankara of Jainism was Mahavira?",
+     "options": [
+      "22वें | 22nd",
+      "23वें | 23rd",
+      "24वें | 24th",
+      "पहले | 1st"
+     ],
+     "answer": "C",
+     "explain": "23वें तीर्थंकर पार्श्वनाथ और पहले ऋषभदेव थे।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "अकबर के राजस्व सुधार मुख्य रूप से किससे जुड़े हैं?",
+     "en": "Akbar's revenue reforms are mainly associated with:",
+     "options": [
+      "मान सिंह | Man Singh",
+      "राजा टोडरमल | Raja Todar Mal",
+      "तानसेन | Tansen",
+      "बीरबल | Birbal"
+     ],
+     "answer": "B",
+     "explain": "टोडरमल ने दहसाला व्यवस्था लागू कराई।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "कौन सी नदी अरब सागर में गिरती है?",
+     "en": "Which river flows into the Arabian Sea?",
+     "options": [
+      "गोदावरी | Godavari",
+      "कृष्णा | Krishna",
+      "महानदी | Mahanadi",
+      "नर्मदा | Narmada"
+     ],
+     "answer": "D",
+     "explain": "नर्मदा और तापी भ्रंश घाटी में पश्चिम की ओर बहती हैं।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "क्षेत्रफल में भारत का सबसे बड़ा राज्य कौन सा है?",
+     "en": "Which is the largest state of India by area?",
+     "options": [
+      "मध्य प्रदेश | Madhya Pradesh",
+      "राजस्थान | Rajasthan",
+      "उत्तर प्रदेश | Uttar Pradesh",
+      "महाराष्ट्र | Maharashtra"
+     ],
+     "answer": "B",
+     "explain": "दूसरे स्थान पर मध्य प्रदेश है।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "'शाही लीची' बिहार के किस ज़िले से जुड़ी है?",
+     "en": "'Shahi Litchi' is associated with which district of Bihar?",
+     "options": [
+      "नालंदा | Nalanda",
+      "मुज़फ़्फ़रपुर | Muzaffarpur",
+      "पूर्णिया | Purnia",
+      "भागलपुर | Bhagalpur"
+     ],
+     "answer": "B",
+     "explain": "भागलपुर जर्दालु आम और तसर सिल्क के लिए जाना जाता है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "नीति निदेशक तत्व किस देश के संविधान से लिए गए?",
+     "en": "From which country's constitution are the Directive Principles borrowed?",
+     "options": [
+      "कनाडा | Canada",
+      "ऑस्ट्रेलिया | Australia",
+      "आयरलैंड | Ireland",
+      "अमेरिका | USA"
+     ],
+     "answer": "C",
+     "explain": "मौलिक अधिकारों का विचार अमेरिका से लिया गया।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "राष्ट्रपति अपना इस्तीफ़ा किसे देते हैं?",
+     "en": "To whom does the President submit resignation?",
+     "options": [
+      "मुख्य न्यायाधीश | Chief Justice",
+      "उपराष्ट्रपति | Vice-President",
+      "लोकसभा अध्यक्ष | Speaker of Lok Sabha",
+      "प्रधानमंत्री | Prime Minister"
+     ],
+     "answer": "B",
+     "explain": "यह अनुच्छेद 56 में है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "संविधान संशोधन की प्रक्रिया किस अनुच्छेद में है?",
+     "en": "Which Article gives the procedure to amend the Constitution?",
+     "options": [
+      "अनुच्छेद 324 | Article 324",
+      "अनुच्छेद 370 | Article 370",
+      "अनुच्छेद 368 | Article 368",
+      "अनुच्छेद 280 | Article 280"
+     ],
+     "answer": "C",
+     "explain": "यह भाग XX में है।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "न्यूनतम समर्थन मूल्य (MSP) की सिफ़ारिश कौन करता है?",
+     "en": "Who recommends the Minimum Support Price (MSP)?",
+     "options": [
+      "FCI",
+      "नीति आयोग | NITI Aayog",
+      "NABARD",
+      "CACP"
+     ],
+     "answer": "D",
+     "explain": "मंज़ूरी आर्थिक मामलों की कैबिनेट समिति देती है।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "सामान्य तापमान पर द्रव धातु कौन सी है?",
+     "en": "Which metal is liquid at room temperature?",
+     "options": [
+      "सोडियम | Sodium",
+      "सीसा | Lead",
+      "जस्ता | Zinc",
+      "पारा | Mercury"
+     ],
+     "answer": "D",
+     "explain": "द्रव अधातु ब्रोमीन है।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "हीरा किसका अपररूप है?",
+     "en": "Diamond is an allotrope of:",
+     "options": [
+      "कार्बन | Carbon",
+      "सिलिकॉन | Silicon",
+      "फ़ॉस्फ़ोरस | Phosphorus",
+      "सल्फ़र | Sulphur"
+     ],
+     "answer": "A",
+     "explain": "ग्रेफ़ाइट भी कार्बन का अपररूप है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "कोशिका का 'पावर हाउस' किसे कहते हैं?",
+     "en": "What is called the 'powerhouse' of the cell?",
+     "options": [
+      "केंद्रक | Nucleus",
+      "लाइसोसोम | Lysosome",
+      "माइटोकॉन्ड्रिया | Mitochondria",
+      "राइबोसोम | Ribosome"
+     ],
+     "answer": "C",
+     "explain": "यहाँ ATP के रूप में ऊर्जा बनती है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "चिपको आंदोलन से कौन जुड़े थे?",
+     "en": "Who was associated with the Chipko movement?",
+     "options": [
+      "बाबा आमटे | Baba Amte",
+      "राजेंद्र सिंह | Rajendra Singh",
+      "सुंदरलाल बहुगुणा | Sunderlal Bahuguna",
+      "मेधा पाटकर | Medha Patkar"
+     ],
+     "answer": "C",
+     "explain": "मेधा पाटकर नर्मदा बचाओ आंदोलन से जुड़ी हैं।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "मॉन्ट्रियल प्रोटोकॉल किससे जुड़ा है?",
+     "en": "The Montreal Protocol is related to:",
+     "options": [
+      "आर्द्रभूमि | Wetlands",
+      "ग्रीनहाउस गैसों में कमी | Cutting greenhouse gases",
+      "परमाणु हथियार | Nuclear weapons",
+      "ओज़ोन परत की रक्षा | Protection of the ozone layer"
+     ],
+     "answer": "D",
+     "explain": "क्योटो प्रोटोकॉल ग्रीनहाउस गैसों से जुड़ा है।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "दो संख्याओं का अनुपात 3:5 और योग 64 है। बड़ी संख्या कौन सी है?",
+     "en": "Two numbers are in ratio 3:5 and their sum is 64. What is the larger number?",
+     "options": [
+      "35",
+      "45",
+      "24",
+      "40"
+     ],
+     "answer": "D",
+     "explain": "64 / 8 = 8, और 8 × 5 = 40।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "नवंबर 2026 में प्रधानमंत्री ने गंगा पर किस पुल का उद्घाटन किया?",
+     "en": "Which Ganga bridge did the PM open in November 2026?",
+     "options": [
+      "कच्ची दरगाह-बिदुपुर पुल | Kachhi Dargah-Bidupur bridge",
+      "विक्रमशिला सेतु | Vikramshila Setu",
+      "महात्मा गांधी सेतु | Mahatma Gandhi Setu",
+      "राजेंद्र सेतु | Rajendra Setu"
+     ],
+     "answer": "A",
+     "explain": "इसका नाम नीतीश सेतु है। यह छह लेन का है और पटना को वैशाली से जोड़ता है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "पहले बिहार राज्य खेल (दिसंबर 2026) में चैंपियन कौन सा ज़िला रहा?",
+     "en": "Which district was champion at the first Bihar State Games (December 2026)?",
+     "options": [
+      "नालंदा | Nalanda",
+      "गया | Gaya",
+      "मुज़फ़्फ़रपुर | Muzaffarpur",
+      "पटना | Patna"
+     ],
+     "answer": "D",
+     "explain": "पटना को 176 पदक मिले। खेल पटना और राजगीर में हुए।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "लगभग 700 साल पुराना, वैज्ञानिक रूप से जाँचा गया बरगद बिहार के किस ज़िले में है?",
+     "en": "In which district of Bihar is the scientifically dated, about 700-year-old banyan?",
+     "options": [
+      "वैशाली | Vaishali",
+      "पूर्णिया | Purnia",
+      "मुंगेर | Munger",
+      "सारण | Saran"
+     ],
+     "answer": "C",
+     "explain": "उम्र की जाँच बीरबल साहनी संस्थान ने की।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "प्रेस स्वतंत्रता सूचकांक 2026 में भारत का स्थान क्या है?",
+     "en": "What is India's rank in the World Press Freedom Index 2026?",
+     "options": [
+      "180वाँ | 180th",
+      "151वाँ | 151st",
+      "159वाँ | 159th",
+      "157वाँ | 157th"
+     ],
+     "answer": "D",
+     "explain": "पहले स्थान पर नॉर्वे है, रिपोर्ट RSF जारी करता है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "EPFO की वेतन सीमा 2026 में ₹15,000 से बढ़ाकर कितनी की गई?",
+     "en": "The EPFO wage ceiling was raised in 2026 from ₹15,000 to:",
+     "options": [
+      "₹25,000",
+      "₹18,000",
+      "₹30,000",
+      "₹21,000"
+     ],
+     "answer": "A",
+     "explain": "इससे ज़्यादा कर्मचारी PF के दायरे में आएँगे।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "अक्टूबर 2026 में 'सांकू' किस केंद्र शासित प्रदेश का आठवाँ ज़िला बना?",
+     "en": "'Sankoo' became the eighth district of which Union Territory in October 2026?",
+     "options": [
+      "पुडुचेरी | Puducherry",
+      "जम्मू-कश्मीर | Jammu and Kashmir",
+      "लद्दाख | Ladakh",
+      "चंडीगढ़ | Chandigarh"
+     ],
+     "answer": "C",
+     "explain": "लद्दाख की राजधानी लेह है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "SME ग्रोथ फ़ंड (बजट 2026-27) कितने का है?",
+     "en": "What is the size of the SME Growth Fund (Budget 2026-27)?",
+     "options": [
+      "₹5,000 करोड़ | ₹5,000 crore",
+      "₹40,000 करोड़ | ₹40,000 crore",
+      "₹20,000 करोड़ | ₹20,000 crore",
+      "₹10,000 करोड़ | ₹10,000 crore"
+     ],
+     "answer": "D",
+     "explain": "कैबिनेट ने अक्टूबर 2026 में मंज़ूरी दी।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "जनगणना 2027 की संदर्भ तिथि क्या है?",
+     "en": "What is the reference date for Census 2027?",
+     "options": [
+      "1 मार्च 2027 | 1 March 2027",
+      "1 अप्रैल 2027 | 1 April 2027",
+      "1 जनवरी 2027 | 1 January 2027",
+      "28 फ़रवरी 2027 | 28 February 2027"
+     ],
+     "answer": "A",
+     "explain": "बर्फ़ वाले इलाक़ों के लिए तारीख़ अलग है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "भारत-न्यूज़ीलैंड मुक्त व्यापार समझौता कब लागू हुआ?",
+     "en": "When did the India-New Zealand FTA come into force?",
+     "options": [
+      "1 जनवरी 2026 | 1 January 2026",
+      "15 अगस्त 2026 | 15 August 2026",
+      "27 अप्रैल 2026 | 27 April 2026",
+      "20 अक्टूबर 2026 | 20 October 2026"
+     ],
+     "answer": "D",
+     "explain": "हस्ताक्षर 27 अप्रैल 2026 को हुए थे।"
+    }
+   ]
+  },
+  {
+   "id": "paper-08",
+   "title": "Rashmi Loves Ashutosh Test 8",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "जलियाँवाला बाग हत्याकांड कब हुआ?",
+     "en": "When did the Jallianwala Bagh massacre take place?",
+     "options": [
+      "6 अप्रैल 1919 | 6 April 1919",
+      "13 अप्रैल 1919 | 13 April 1919",
+      "13 अप्रैल 1920 | 13 April 1920",
+      "30 मई 1919 | 30 May 1919"
+     ],
+     "answer": "B",
+     "explain": "13 अप्रैल 1919 को बैसाखी के दिन अमृतसर में जनरल डायर ने गोली चलवाई।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "सहायक संधि प्रणाली को भारत में बड़े पैमाने पर किसने लागू किया?",
+     "en": "Who applied the Subsidiary Alliance system on a large scale in India?",
+     "options": [
+      "लॉर्ड वेलेज़ली | Lord Wellesley",
+      "लॉर्ड कर्ज़न | Lord Curzon",
+      "लॉर्ड रिपन | Lord Ripon",
+      "लॉर्ड लिटन | Lord Lytton"
+     ],
+     "answer": "A",
+     "explain": "लॉर्ड वेलेज़ली (1798-1805)। हैदराबाद के निज़ाम ने 1798 में इसे स्वीकार किया।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "हर्यंक वंश का संस्थापक किसे माना जाता है?",
+     "en": "Who is regarded as the founder of the Haryanka dynasty?",
+     "options": [
+      "अजातशत्रु | Ajatashatru",
+      "महापद्म नंद | Mahapadma Nanda",
+      "शिशुनाग | Shishunaga",
+      "बिंबिसार | Bimbisara"
+     ],
+     "answer": "D",
+     "explain": "बिंबिसार ने अंग को मगध में मिलाया।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "कवि रामधारी सिंह 'दिनकर' का जन्म कहाँ हुआ?",
+     "en": "Where was poet Ramdhari Singh 'Dinkar' born?",
+     "options": [
+      "सिमरिया (बेगूसराय) | Simaria (Begusarai)",
+      "दरभंगा | Darbhanga",
+      "मुज़फ़्फ़रपुर | Muzaffarpur",
+      "ज़ीरादेई (सीवान) | Ziradei (Siwan)"
+     ],
+     "answer": "A",
+     "explain": "'उर्वशी' के लिए उन्हें ज्ञानपीठ पुरस्कार मिला।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "हाथीगुम्फा अभिलेख का संबंध किससे है?",
+     "en": "The Hathigumpha inscription relates to:",
+     "options": [
+      "खारवेल | Kharavela",
+      "समुद्रगुप्त | Samudragupta",
+      "पुलकेशिन द्वितीय | Pulakeshin II",
+      "रुद्रदामन | Rudradaman"
+     ],
+     "answer": "A",
+     "explain": "यह ओडिशा की उदयगिरि पहाड़ी में है, खारवेल कलिंग के राजा थे।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "हड़प्पा की खोज 1921 में किसने की?",
+     "en": "Who excavated Harappa in 1921?",
+     "options": [
+      "राखालदास बनर्जी | R. D. Banerji",
+      "एस. आर. राव | S. R. Rao",
+      "जॉन मार्शल | John Marshall",
+      "दयाराम साहनी | Daya Ram Sahni"
+     ],
+     "answer": "D",
+     "explain": "दयाराम साहनी ने 1921 में हड़प्पा और राखालदास बनर्जी ने 1922 में मोहनजोदड़ो की खुदाई की।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "बाज़ार नियंत्रण नीति किस सुल्तान ने लागू की?",
+     "en": "Which Sultan introduced the market control policy?",
+     "options": [
+      "अलाउद्दीन खिलजी | Alauddin Khilji",
+      "फ़िरोज़ शाह तुगलक | Firoz Shah Tughlaq",
+      "सिकंदर लोदी | Sikandar Lodi",
+      "बलबन | Balban"
+     ],
+     "answer": "A",
+     "explain": "उद्देश्य बड़ी सेना को कम वेतन में चलाना था।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "अरावली की सबसे ऊँची चोटी कौन सी है?",
+     "en": "Which is the highest peak of the Aravallis?",
+     "options": [
+      "धूपगढ़ | Dhupgarh",
+      "गुरु शिखर | Guru Shikhar",
+      "अनाइमुडी | Anamudi",
+      "कलसुबाई | Kalsubai"
+     ],
+     "answer": "B",
+     "explain": "यह माउंट आबू, राजस्थान में है। धूपगढ़ सतपुड़ा की चोटी है।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "भागीरथी और अलकनंदा कहाँ मिलती हैं?",
+     "en": "Where do the Bhagirathi and Alaknanda meet?",
+     "options": [
+      "विष्णुप्रयाग | Vishnuprayag",
+      "देवप्रयाग | Devprayag",
+      "रुद्रप्रयाग | Rudraprayag",
+      "कर्णप्रयाग | Karnaprayag"
+     ],
+     "answer": "B",
+     "explain": "इसके बाद नदी का नाम गंगा हो जाता है।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "'बिहार का शोक' किस नदी को कहा जाता है?",
+     "en": "Which river is called the 'Sorrow of Bihar'?",
+     "options": [
+      "कोसी | Kosi",
+      "गंडक | Gandak",
+      "बागमती | Bagmati",
+      "सोन | Son"
+     ],
+     "answer": "A",
+     "explain": "कोसी बार-बार रास्ता बदलती है और बाढ़ लाती है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "राष्ट्रपति पर महाभियोग की प्रक्रिया किस अनुच्छेद में है?",
+     "en": "Which Article gives the procedure for impeachment of the President?",
+     "options": [
+      "अनुच्छेद 123 | Article 123",
+      "अनुच्छेद 52 | Article 52",
+      "अनुच्छेद 72 | Article 72",
+      "अनुच्छेद 61 | Article 61"
+     ],
+     "answer": "D",
+     "explain": "अनुच्छेद 72 क्षमादान और 123 अध्यादेश से जुड़ा है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "पंचायतों को संवैधानिक दर्जा किस संशोधन से मिला?",
+     "en": "Which amendment gave constitutional status to Panchayats?",
+     "options": [
+      "74वाँ | 74th",
+      "72वाँ | 72nd",
+      "73वाँ | 73rd",
+      "61वाँ | 61st"
+     ],
+     "answer": "C",
+     "explain": "74वाँ संशोधन नगरपालिकाओं के लिए है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "GST किस संविधान संशोधन से लागू हुआ?",
+     "en": "Which Constitutional Amendment introduced GST?",
+     "options": [
+      "100वाँ | 100th",
+      "102वाँ | 102nd",
+      "101वाँ | 101st",
+      "103वाँ | 103rd"
+     ],
+     "answer": "C",
+     "explain": "GST 1 जुलाई 2017 से लागू हुआ।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "'सात निश्चय' योजना किस राज्य की है?",
+     "en": "'Saat Nischay' is a programme of which state?",
+     "options": [
+      "बिहार | Bihar",
+      "मध्य प्रदेश | Madhya Pradesh",
+      "उत्तर प्रदेश | Uttar Pradesh",
+      "झारखंड | Jharkhand"
+     ],
+     "answer": "A",
+     "explain": "हर घर नल का जल इसी का हिस्सा है। शुरुआत 2015 में हुई।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "प्लास्टर ऑफ़ पेरिस किससे बनता है?",
+     "en": "Plaster of Paris is made from:",
+     "options": [
+      "जिप्सम | Gypsum",
+      "बॉक्साइट | Bauxite",
+      "संगमरमर | Marble",
+      "चूना पत्थर | Limestone"
+     ],
+     "answer": "A",
+     "explain": "जिप्सम को लगभग 100-120°C पर गर्म करके बनाया जाता है।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "ध्वनि की चाल सबसे ज़्यादा किसमें होती है?",
+     "en": "In which medium does sound travel fastest?",
+     "options": [
+      "हवा | Air",
+      "निर्वात | Vacuum",
+      "इस्पात | Steel",
+      "पानी | Water"
+     ],
+     "answer": "C",
+     "explain": "निर्वात में ध्वनि चल ही नहीं सकती।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "सर्वदाता रक्त समूह कौन सा है?",
+     "en": "Which blood group is the universal donor?",
+     "options": [
+      "A पॉज़िटिव | A positive",
+      "B नेगेटिव | B negative",
+      "O नेगेटिव | O negative",
+      "AB पॉज़िटिव | AB positive"
+     ],
+     "answer": "C",
+     "explain": "AB पॉज़िटिव सर्वग्राही है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "भोपाल गैस त्रासदी में कौन सी गैस निकली थी?",
+     "en": "Which gas leaked in the Bhopal gas tragedy?",
+     "options": [
+      "अमोनिया | Ammonia",
+      "कार्बन मोनोऑक्साइड | Carbon monoxide",
+      "मिथाइल आइसोसाइनेट | Methyl isocyanate",
+      "क्लोरीन | Chlorine"
+     ],
+     "answer": "C",
+     "explain": "यह दिसंबर 1984 में यूनियन कार्बाइड कारखाने से निकली।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "पारिस्थितिकी तंत्र में हरे पौधे क्या कहलाते हैं?",
+     "en": "What are green plants called in an ecosystem?",
+     "options": [
+      "उपभोक्ता | Consumers",
+      "अपघटक | Decomposers",
+      "परभक्षी | Predators",
+      "उत्पादक | Producers"
+     ],
+     "answer": "D",
+     "explain": "कवक और जीवाणु अपघटक हैं।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "3 बजे घड़ी की सुइयों के बीच कितने डिग्री का कोण होता है?",
+     "en": "What is the angle between the hands of a clock at 3 o'clock?",
+     "options": [
+      "75°",
+      "120°",
+      "60°",
+      "90°"
+     ],
+     "answer": "D",
+     "explain": "हर घंटे का कोण 30° है, 3 × 30 = 90।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार में पहला परमाणु बिजलीघर कहाँ प्रस्तावित है?",
+     "en": "Where is Bihar's first nuclear power plant proposed?",
+     "options": [
+      "बाढ़, पटना | Barh, Patna",
+      "शंभुगंज, बाँका | Shambhuganj, Banka",
+      "पीरपैंती, भागलपुर | Pirpainti, Bhagalpur",
+      "चौसा, बक्सर | Chausa, Buxar"
+     ],
+     "answer": "B",
+     "explain": "700 मेगावाट की दो इकाइयाँ प्रस्तावित हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "'पत्थरकट्टी' शिल्प को 2026 में GI टैग मिला। यह किस ज़िले से है?",
+     "en": "'Patharkatti' stone craft got a GI tag in 2026. Which district is it from?",
+     "options": [
+      "मुंगेर | Munger",
+      "नवादा | Nawada",
+      "रोहतास | Rohtas",
+      "गया | Gaya"
+     ],
+     "answer": "D",
+     "explain": "यह पत्थर तराशने की कला है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "सितंबर 2026 में पटना हाई कोर्ट के मुख्य न्यायाधीश कौन बने?",
+     "en": "Who became Chief Justice of the Patna High Court in September 2026?",
+     "options": [
+      "न्यायमूर्ति सुधीर सिंह | Justice Sudhir Singh",
+      "न्यायमूर्ति मीनाक्षी मदन राय | Justice Meenakshi Madan Rai",
+      "न्यायमूर्ति हरीश कुमार | Justice Harish Kumar",
+      "न्यायमूर्ति वी. कामेश्वर राव | Justice V. Kameswar Rao"
+     ],
+     "answer": "D",
+     "explain": "वे 49वें मुख्य न्यायाधीश हैं, शपथ 13 सितंबर को हुई।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "केंद्रीय बजट 2026-27 में सरकार का कुल पूँजीगत व्यय लगभग कितना है?",
+     "en": "What is the approximate public capital expenditure in Union Budget 2026-27?",
+     "options": [
+      "₹10 लाख करोड़ | ₹10 lakh crore",
+      "₹12.2 लाख करोड़ | ₹12.2 lakh crore",
+      "₹15 लाख करोड़ | ₹15 lakh crore",
+      "₹11.2 लाख करोड़ | ₹11.2 lakh crore"
+     ],
+     "answer": "B",
+     "explain": "कुल व्यय ₹53.5 लाख करोड़ है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "ऑस्ट्रेलियन ओपन 2026 का पुरुष एकल किसने जीता?",
+     "en": "Who won the men's singles at the Australian Open 2026?",
+     "options": [
+      "नोवाक जोकोविच | Novak Djokovic",
+      "यानिक सिनर | Jannik Sinner",
+      "कार्लोस अल्कारेज़ | Carlos Alcaraz",
+      "डेनियल मेदवेदेव | Daniil Medvedev"
+     ],
+     "answer": "C",
+     "explain": "महिला एकल एलेना रिबाकिना ने जीता।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "वैश्विक नवाचार सूचकांक 2025 में भारत का स्थान क्या था?",
+     "en": "What was India's rank in the Global Innovation Index 2025?",
+     "options": [
+      "38वाँ | 38th",
+      "39वाँ | 39th",
+      "48वाँ | 48th",
+      "40वाँ | 40th"
+     ],
+     "answer": "A",
+     "explain": "पहला स्थान स्विट्ज़रलैंड का था, इसे WIPO जारी करता है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "विश्व चक्रीय अर्थव्यवस्था मंच 2026 भारत में कहाँ हुआ?",
+     "en": "Where in India was the World Circular Economy Forum 2026 held?",
+     "options": [
+      "गांधीनगर | Gandhinagar",
+      "पणजी | Panaji",
+      "बेंगलुरु | Bengaluru",
+      "नवी मुंबई | Navi Mumbai"
+     ],
+     "answer": "A",
+     "explain": "यह दक्षिण एशिया में पहली बार हुआ।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "दिसंबर 2026 में भारत के अगले विदेश सचिव कौन चुने गए?",
+     "en": "Who was named India's next Foreign Secretary in December 2026?",
+     "options": [
+      "पवन कपूर | Pavan Kapoor",
+      "विक्रम मिसरी | Vikram Misri",
+      "विनय क्वात्रा | Vinay Kwatra",
+      "हर्षवर्धन श्रृंगला | Harsh Vardhan Shringla"
+     ],
+     "answer": "A",
+     "explain": "वे विक्रम मिसरी की जगह लेंगे।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "बजट 2026-27 में घोषित नया माल गलियारा किन जगहों को जोड़ेगा?",
+     "en": "The new freight corridor announced in Budget 2026-27 will connect:",
+     "options": [
+      "दादरी और JN पोर्ट | Dadri and JN Port",
+      "लुधियाना और सोननगर | Ludhiana and Sonnagar",
+      "दानकुनी और सूरत | Dankuni and Surat",
+      "चेन्नई और विशाखापत्तनम | Chennai and Visakhapatnam"
+     ],
+     "answer": "C",
+     "explain": "यह पूर्व से पश्चिम को जोड़ेगा।"
+    }
+   ]
+  },
+  {
+   "id": "paper-09",
+   "title": "Rashmi Loves Ashutosh Test 9",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "'सत्यशोधक समाज' किसने बनाया?",
+     "en": "Who founded the 'Satyashodhak Samaj'?",
+     "options": [
+      "नारायण गुरु | Narayana Guru",
+      "ज्योतिबा फुले | Jyotiba Phule",
+      "एम. जी. रानाडे | M. G. Ranade",
+      "बी. आर. अंबेडकर | B. R. Ambedkar"
+     ],
+     "answer": "B",
+     "explain": "स्थापना 1873 में पुणे में हुई।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "1855-56 के संथाल विद्रोह का नेतृत्व किसने किया?",
+     "en": "Who led the Santhal Rebellion of 1855-56?",
+     "options": [
+      "बिरसा मुंडा | Birsa Munda",
+      "सिद्धू और कान्हू | Sidhu and Kanhu",
+      "तिलका मांझी | Tilka Manjhi",
+      "बुद्धू भगत | Budhu Bhagat"
+     ],
+     "answer": "B",
+     "explain": "सिद्धू और कान्हू मुर्मू ने भोगनाडीह गाँव से 'हूल' शुरू किया।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "बिहार विद्यापीठ का उद्घाटन 1921 में किसने किया?",
+     "en": "Who inaugurated Bihar Vidyapith in 1921?",
+     "options": [
+      "मज़हरुल हक़ | Mazharul Haque",
+      "जवाहरलाल नेहरू | Jawaharlal Nehru",
+      "महात्मा गांधी | Mahatma Gandhi",
+      "मोतीलाल नेहरू | Motilal Nehru"
+     ],
+     "answer": "C",
+     "explain": "असहयोग आंदोलन के दौरान 6 फ़रवरी 1921 को गांधीजी ने उद्घाटन किया। मज़हरुल हक़ इसके पहले कुलाधिपति बने।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "पटना में 1857 के विद्रोह के नेता कौन थे?",
+     "en": "Who led the 1857 revolt in Patna?",
+     "options": [
+      "कुंवर सिंह | Kunwar Singh",
+      "निशान सिंह | Nishan Singh",
+      "पीर अली | Pir Ali",
+      "अमर सिंह | Amar Singh"
+     ],
+     "answer": "C",
+     "explain": "पीर अली पुस्तक विक्रेता थे। उन्हें जुलाई 1857 में फाँसी दी गई।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "गौतम बुद्ध ने पहला उपदेश कहाँ दिया?",
+     "en": "Where did Gautama Buddha give his first sermon?",
+     "options": [
+      "कुशीनगर | Kushinagar",
+      "सारनाथ | Sarnath",
+      "लुंबिनी | Lumbini",
+      "बोधगया | Bodh Gaya"
+     ],
+     "answer": "B",
+     "explain": "इस घटना को 'धर्मचक्रप्रवर्तन' कहते हैं।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "'भारत का नेपोलियन' किस गुप्त शासक को कहा जाता है?",
+     "en": "Which Gupta ruler is called the 'Napoleon of India'?",
+     "options": [
+      "स्कंदगुप्त | Skandagupta",
+      "कुमारगुप्त | Kumaragupta",
+      "समुद्रगुप्त | Samudragupta",
+      "चंद्रगुप्त प्रथम | Chandragupta I"
+     ],
+     "answer": "C",
+     "explain": "यह नाम इतिहासकार वी. ए. स्मिथ ने दिया।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "पानीपत के पहले युद्ध (1526) में बाबर ने किसे हराया?",
+     "en": "Whom did Babur defeat in the First Battle of Panipat (1526)?",
+     "options": [
+      "महमूद लोदी | Mahmud Lodi",
+      "इब्राहिम लोदी | Ibrahim Lodi",
+      "हेमू | Hemu",
+      "राणा सांगा | Rana Sanga"
+     ],
+     "answer": "B",
+     "explain": "राणा सांगा को उसने 1527 में खानवा में हराया।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "भारत का सबसे लंबा राष्ट्रीय जलमार्ग NW-1 किस नदी पर है?",
+     "en": "On which river is National Waterway 1?",
+     "options": [
+      "गोदावरी | Godavari",
+      "यमुना | Yamuna",
+      "गंगा | Ganga",
+      "ब्रह्मपुत्र | Brahmaputra"
+     ],
+     "answer": "C",
+     "explain": "यह प्रयागराज से हल्दिया तक है और पटना से गुज़रता है।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "भारत के सबसे बड़े क्षेत्र में कौन सी मिट्टी पाई जाती है?",
+     "en": "Which soil covers the largest area in India?",
+     "options": [
+      "जलोढ़ मिट्टी | Alluvial soil",
+      "लैटेराइट मिट्टी | Laterite soil",
+      "काली मिट्टी | Black soil",
+      "लाल मिट्टी | Red soil"
+     ],
+     "answer": "A",
+     "explain": "उत्तर के मैदान इसी मिट्टी से बने हैं।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "क्षेत्रफल में बिहार का सबसे बड़ा ज़िला कौन सा है?",
+     "en": "Which is the largest district of Bihar by area?",
+     "options": [
+      "पश्चिम चंपारण | West Champaran",
+      "पूर्वी चंपारण | East Champaran",
+      "रोहतास | Rohtas",
+      "गया | Gaya"
+     ],
+     "answer": "A",
+     "explain": "सबसे छोटा ज़िला शिवहर है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "भारत का नियंत्रक एवं महालेखा परीक्षक किस अनुच्छेद से जुड़ा है?",
+     "en": "Which Article relates to the Comptroller and Auditor General of India?",
+     "options": [
+      "अनुच्छेद 148 | Article 148",
+      "अनुच्छेद 280 | Article 280",
+      "अनुच्छेद 76 | Article 76",
+      "अनुच्छेद 315 | Article 315"
+     ],
+     "answer": "A",
+     "explain": "अनुच्छेद 315 लोक सेवा आयोगों से जुड़ा है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "राज्यपाल की नियुक्ति कौन करता है?",
+     "en": "Who appoints the Governor of a state?",
+     "options": [
+      "मुख्यमंत्री | Chief Minister",
+      "मुख्य न्यायाधीश | Chief Justice",
+      "राष्ट्रपति | President",
+      "प्रधानमंत्री | Prime Minister"
+     ],
+     "answer": "C",
+     "explain": "यह अनुच्छेद 155 में है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "लोकसभा का सामान्य कार्यकाल कितने वर्ष का है?",
+     "en": "What is the normal term of the Lok Sabha?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "4"
+     ],
+     "answer": "A",
+     "explain": "राज्यसभा स्थायी सदन है, उसके सदस्यों का कार्यकाल 6 साल है।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "कौन सा प्रत्यक्ष कर है?",
+     "en": "Which is a direct tax?",
+     "options": [
+      "उत्पाद शुल्क | Excise duty",
+      "आयकर | Income tax",
+      "सीमा शुल्क | Customs duty",
+      "GST"
+     ],
+     "answer": "B",
+     "explain": "प्रत्यक्ष कर का बोझ दूसरे पर नहीं डाला जा सकता।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "वायुमंडलीय दाब किससे मापते हैं?",
+     "en": "Which instrument measures atmospheric pressure?",
+     "options": [
+      "हाइग्रोमीटर | Hygrometer",
+      "बैरोमीटर | Barometer",
+      "थर्मामीटर | Thermometer",
+      "एनीमोमीटर | Anemometer"
+     ],
+     "answer": "B",
+     "explain": "हाइग्रोमीटर नमी और एनीमोमीटर हवा की गति मापता है।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "बल का SI मात्रक क्या है?",
+     "en": "What is the SI unit of force?",
+     "options": [
+      "न्यूटन | Newton",
+      "जूल | Joule",
+      "वाट | Watt",
+      "पास्कल | Pascal"
+     ],
+     "answer": "A",
+     "explain": "जूल कार्य का, वाट शक्ति का और पास्कल दाब का मात्रक है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "दलहनी पौधों की जड़ों में नाइट्रोजन कौन स्थिर करता है?",
+     "en": "Which organism fixes nitrogen in the roots of legumes?",
+     "options": [
+      "राइज़ोबियम | Rhizobium",
+      "यीस्ट | Yeast",
+      "ई. कोलाई | E. coli",
+      "लैक्टोबैसिलस | Lactobacillus"
+     ],
+     "answer": "A",
+     "explain": "लैक्टोबैसिलस दूध से दही बनाता है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "क्षेत्रफल में दुनिया का सबसे बड़ा देश कौन सा है?",
+     "en": "Which is the largest country by area?",
+     "options": [
+      "अमेरिका | USA",
+      "कनाडा | Canada",
+      "चीन | China",
+      "रूस | Russia"
+     ],
+     "answer": "D",
+     "explain": "भारत सातवें स्थान पर है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "अटाकामा मरुस्थल कहाँ है?",
+     "en": "Where is the Atacama Desert?",
+     "options": [
+      "चिली | Chile",
+      "ऑस्ट्रेलिया | Australia",
+      "नामीबिया | Namibia",
+      "मंगोलिया | Mongolia"
+     ],
+     "answer": "A",
+     "explain": "यह दुनिया के सबसे सूखे इलाक़ों में है।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "रवि उत्तर की ओर चला, फिर दाएँ मुड़ा, फिर दाएँ मुड़ा। अब उसका मुँह किस ओर है?",
+     "en": "Ravi walked north, turned right, then turned right again. Which direction is he facing?",
+     "options": [
+      "उत्तर | North",
+      "पूर्व | East",
+      "दक्षिण | South",
+      "पश्चिम | West"
+     ],
+     "answer": "C",
+     "explain": "उत्तर से दाएँ पूर्व, फिर दाएँ दक्षिण।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "2026 में बिहार मंत्रिपरिषद की अधिकतम सीमा कितनी है?",
+     "en": "What is the maximum size of Bihar's council of ministers?",
+     "options": [
+      "35",
+      "36",
+      "32",
+      "40"
+     ],
+     "answer": "B",
+     "explain": "यह 243 सीटों का 15% है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "विष्णुपद मंदिर परिसर परियोजना कहाँ की है?",
+     "en": "Where is the Vishnupad temple complex project?",
+     "options": [
+      "सोनपुर | Sonepur",
+      "सीतामढ़ी | Sitamarhi",
+      "गयाजी | Gayaji",
+      "राजगीर | Rajgir"
+     ],
+     "answer": "C",
+     "explain": "सितंबर 2026 में ₹2,520 करोड़ मंज़ूर हुए।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "दूसरी जल निकाय गणना में बिहार के किस ज़िले में सबसे ज़्यादा झीलें बचीं?",
+     "en": "In the Second Water Bodies Census, which Bihar district has the most lakes left?",
+     "options": [
+      "कटिहार | Katihar",
+      "बेगूसराय | Begusarai",
+      "दरभंगा | Darbhanga",
+      "बक्सर | Buxar"
+     ],
+     "answer": "D",
+     "explain": "बक्सर में 48। राज्य में झीलें 2,693 से घटकर 258 रह गईं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "सैन्य अभ्यास 'युद्ध अभ्यास' भारत किस देश के साथ करता है?",
+     "en": "With which country does India hold exercise 'Yudh Abhyas'?",
+     "options": [
+      "रूस | Russia",
+      "जापान | Japan",
+      "अमेरिका | USA",
+      "फ़्रांस | France"
+     ],
+     "answer": "C",
+     "explain": "फ़्रांस के साथ नौसैनिक अभ्यास 'वरुण' होता है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "एशियाई खेलों में भारत के लिए पहला MMA पदक किसने जीता?",
+     "en": "Who won India's first MMA medal at the Asian Games?",
+     "options": [
+      "ऋतु फोगाट | Ritu Phogat",
+      "पूजा तोमर | Puja Tomar",
+      "सुचिका तारियाल | Suchika Tariyal",
+      "निकहत ज़रीन | Nikhat Zareen"
+     ],
+     "answer": "C",
+     "explain": "उन्हें 2026 में कांस्य मिला।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "पहला V4+भारत विदेश मंत्री सम्मेलन (सितंबर 2026) कहाँ हुआ?",
+     "en": "Where was the first V4+India Foreign Ministers' Meeting (September 2026) held?",
+     "options": [
+      "प्राग | Prague",
+      "न्यूयॉर्क | New York",
+      "वारसॉ | Warsaw",
+      "नई दिल्ली | New Delhi"
+     ],
+     "answer": "B",
+     "explain": "V4 में पोलैंड, चेकिया, स्लोवाकिया और हंगरी हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "IPL 2026 किस टीम ने जीता?",
+     "en": "Which team won IPL 2026?",
+     "options": [
+      "रॉयल चैलेंजर्स बेंगलुरु | Royal Challengers Bengaluru",
+      "मुंबई इंडियंस | Mumbai Indians",
+      "गुजरात टाइटंस | Gujarat Titans",
+      "चेन्नई सुपर किंग्स | Chennai Super Kings"
+     ],
+     "answer": "A",
+     "explain": "उपविजेता गुजरात टाइटंस रही।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "नवंबर 2026 में 23वाँ आसियान-भारत शिखर सम्मेलन कहाँ हुआ?",
+     "en": "Where was the 23rd ASEAN-India Summit held in November 2026?",
+     "options": [
+      "जकार्ता | Jakarta",
+      "कुआलालंपुर | Kuala Lumpur",
+      "बैंकॉक | Bangkok",
+      "मनीला | Manila"
+     ],
+     "answer": "D",
+     "explain": "2026 में आसियान की अध्यक्षता फ़िलीपींस के पास थी।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "भारत के मुख्य न्यायाधीश (दिसंबर 2026) कौन हैं?",
+     "en": "Who is the Chief Justice of India (December 2026)?",
+     "options": [
+      "न्यायमूर्ति सूर्यकांत | Justice Surya Kant",
+      "न्यायमूर्ति संजीव खन्ना | Justice Sanjiv Khanna",
+      "न्यायमूर्ति विक्रम नाथ | Justice Vikram Nath",
+      "न्यायमूर्ति बी. आर. गवई | Justice B. R. Gavai"
+     ],
+     "answer": "A",
+     "explain": "वे 53वें मुख्य न्यायाधीश हैं।"
+    }
+   ]
+  },
+  {
+   "id": "paper-10",
+   "title": "Rashmi Loves Ashutosh Test 10",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "रॉलेट एक्ट किस वर्ष आया?",
+     "en": "In which year was the Rowlatt Act passed?",
+     "options": [
+      "1921",
+      "1919",
+      "1915",
+      "1909"
+     ],
+     "answer": "B",
+     "explain": "इसे 'न वकील, न अपील, न दलील' वाला कानून कहा गया।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "भारत के अंतिम ब्रिटिश वायसराय कौन थे?",
+     "en": "Who was the last British Viceroy of India?",
+     "options": [
+      "लॉर्ड लिनलिथगो | Lord Linlithgow",
+      "लॉर्ड माउंटबेटन | Lord Mountbatten",
+      "सी. राजगोपालाचारी | C. Rajagopalachari",
+      "लॉर्ड वेवेल | Lord Wavell"
+     ],
+     "answer": "B",
+     "explain": "राजगोपालाचारी स्वतंत्र भारत के अंतिम गवर्नर जनरल थे।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "बराबर की गुफ़ाएँ अशोक ने किस संप्रदाय को दान दीं?",
+     "en": "To which sect did Ashoka donate the Barabar caves?",
+     "options": [
+      "बौद्ध | Buddhist",
+      "जैन | Jain",
+      "शैव | Shaiva",
+      "आजीवक | Ajivika"
+     ],
+     "answer": "D",
+     "explain": "ये गुफ़ाएँ जहानाबाद ज़िले में हैं।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "भारत के पहले राष्ट्रपति राजेंद्र प्रसाद का जन्म कहाँ हुआ?",
+     "en": "Where was Rajendra Prasad, India's first President, born?",
+     "options": [
+      "सिमरिया | Simaria",
+      "सिताब दियारा | Sitab Diara",
+      "ज़ीरादेई | Ziradei",
+      "जगदीशपुर | Jagdishpur"
+     ],
+     "answer": "C",
+     "explain": "ज़ीरादेई सीवान ज़िले में है। सिताब दियारा जेपी का जन्मस्थान है।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "'अर्थशास्त्र' के लेखक कौन हैं?",
+     "en": "Who is the author of 'Arthashastra'?",
+     "options": [
+      "पाणिनि | Panini",
+      "विशाखदत्त | Vishakhadatta",
+      "मेगस्थनीज | Megasthenes",
+      "कौटिल्य | Kautilya"
+     ],
+     "answer": "D",
+     "explain": "कौटिल्य चंद्रगुप्त मौर्य के प्रधानमंत्री थे।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "अशोक ने कलिंग युद्ध का वर्णन किस शिलालेख में किया है?",
+     "en": "In which Rock Edict does Ashoka describe the Kalinga war?",
+     "options": [
+      "13वें शिलालेख | 13th Rock Edict",
+      "10वें शिलालेख | 10th Rock Edict",
+      "पहले शिलालेख | 1st Rock Edict",
+      "5वें शिलालेख | 5th Rock Edict"
+     ],
+     "answer": "A",
+     "explain": "13वें वृहद् शिलालेख में युद्ध और अशोक के पश्चाताप का वर्णन है।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "'दीन-ए-इलाही' किसने शुरू किया?",
+     "en": "Who started 'Din-i-Ilahi'?",
+     "options": [
+      "हुमायूँ | Humayun",
+      "अकबर | Akbar",
+      "दारा शिकोह | Dara Shikoh",
+      "जहाँगीर | Jahangir"
+     ],
+     "answer": "B",
+     "explain": "अकबर ने इसे 1582 में शुरू किया।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "कर्क रेखा भारत के कितने राज्यों से गुज़रती है?",
+     "en": "Through how many Indian states does the Tropic of Cancer pass?",
+     "options": [
+      "9",
+      "8",
+      "7",
+      "6"
+     ],
+     "answer": "B",
+     "explain": "गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम। बिहार इसमें नहीं है।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "काली मिट्टी किस फ़सल के लिए सबसे उपयुक्त है?",
+     "en": "Black soil is best suited for which crop?",
+     "options": [
+      "धान | Paddy",
+      "जूट | Jute",
+      "चाय | Tea",
+      "कपास | Cotton"
+     ],
+     "answer": "D",
+     "explain": "इसे रेगुर मिट्टी भी कहते हैं।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "बिहार में ज़िलों की संख्या कितनी है?",
+     "en": "How many districts are there in Bihar?",
+     "options": [
+      "36",
+      "40",
+      "37",
+      "38"
+     ],
+     "answer": "D",
+     "explain": "ये 9 प्रमंडलों में बँटे हैं।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "पंचायती राज सबसे पहले किस राज्य में लागू हुआ?",
+     "en": "In which state was Panchayati Raj first introduced?",
+     "options": [
+      "राजस्थान | Rajasthan",
+      "गुजरात | Gujarat",
+      "आंध्र प्रदेश | Andhra Pradesh",
+      "बिहार | Bihar"
+     ],
+     "answer": "A",
+     "explain": "2 अक्टूबर 1959 को नागौर में।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "त्रिस्तरीय पंचायती राज की सिफ़ारिश किस समिति ने की?",
+     "en": "Which committee recommended the three-tier Panchayati Raj?",
+     "options": [
+      "बलवंत राय मेहता समिति | Balwant Rai Mehta Committee",
+      "एल. एम. सिंघवी समिति | L. M. Singhvi Committee",
+      "जी. वी. के. राव समिति | G. V. K. Rao Committee",
+      "अशोक मेहता समिति | Ashok Mehta Committee"
+     ],
+     "answer": "A",
+     "explain": "1957 में। अशोक मेहता समिति ने दो स्तर सुझाए थे।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "संसद की संयुक्त बैठक की अध्यक्षता कौन करता है?",
+     "en": "Who presides over a joint sitting of Parliament?",
+     "options": [
+      "लोकसभा अध्यक्ष | Speaker of Lok Sabha",
+      "उपराष्ट्रपति | Vice-President",
+      "प्रधानमंत्री | Prime Minister",
+      "राष्ट्रपति | President"
+     ],
+     "answer": "A",
+     "explain": "बैठक राष्ट्रपति बुलाते हैं (अनुच्छेद 108), अध्यक्षता लोकसभा अध्यक्ष करते हैं।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "नीति आयोग कब बना?",
+     "en": "When was NITI Aayog formed?",
+     "options": [
+      "15 अगस्त 2014 | 15 August 2014",
+      "26 जनवरी 2016 | 26 January 2016",
+      "1 अप्रैल 2015 | 1 April 2015",
+      "1 जनवरी 2015 | 1 January 2015"
+     ],
+     "answer": "D",
+     "explain": "इसने योजना आयोग की जगह ली।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "'हँसाने वाली गैस' कौन सी है?",
+     "en": "Which is 'laughing gas'?",
+     "options": [
+      "कार्बन मोनोऑक्साइड | Carbon monoxide",
+      "नाइट्रस ऑक्साइड | Nitrous oxide",
+      "सल्फ़र डाइऑक्साइड | Sulphur dioxide",
+      "नाइट्रिक ऑक्साइड | Nitric oxide"
+     ],
+     "answer": "B",
+     "explain": "इसका सूत्र N₂O है।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "लोहे पर ज़ंग लगने के लिए क्या ज़रूरी है?",
+     "en": "What is needed for iron to rust?",
+     "options": [
+      "नाइट्रोजन और नमी | Nitrogen and moisture",
+      "ऑक्सीजन और नमी | Oxygen and moisture",
+      "केवल ऑक्सीजन | Only oxygen",
+      "केवल नमी | Only moisture"
+     ],
+     "answer": "B",
+     "explain": "जस्ते की परत चढ़ाने (गैल्वनीकरण) से ज़ंग रुकता है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "ख़ून का थक्का जमने के लिए कौन सा विटामिन ज़रूरी है?",
+     "en": "Which vitamin is needed for blood clotting?",
+     "options": [
+      "विटामिन A | Vitamin A",
+      "विटामिन K | Vitamin K",
+      "विटामिन E | Vitamin E",
+      "विटामिन C | Vitamin C"
+     ],
+     "answer": "B",
+     "explain": "इसका रासायनिक नाम फ़िलोक्विनोन है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "ओज़ोन परत मुख्य रूप से कहाँ है?",
+     "en": "Where is the ozone layer mainly found?",
+     "options": [
+      "बहिर्मंडल | Exosphere",
+      "मध्यमंडल | Mesosphere",
+      "समतापमंडल | Stratosphere",
+      "क्षोभमंडल | Troposphere"
+     ],
+     "answer": "C",
+     "explain": "यह सूर्य की पराबैंगनी किरणों को रोकती है।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "12 और 18 का लघुत्तम समापवर्त्य (LCM) क्या है?",
+     "en": "What is the LCM of 12 and 18?",
+     "options": [
+      "216",
+      "6",
+      "72",
+      "36"
+     ],
+     "answer": "D",
+     "explain": "इनका HCF 6 है।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "150 मीटर लंबी ट्रेन 54 किमी/घंटा से एक खंभे को कितने सेकंड में पार करेगी?",
+     "en": "How many seconds will a 150 m long train at 54 km/h take to cross a pole?",
+     "options": [
+      "10",
+      "15",
+      "12",
+      "8"
+     ],
+     "answer": "A",
+     "explain": "54 किमी/घंटा = 15 मी/से, और 150 / 15 = 10।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "पीरपैंती ताप बिजली परियोजना किस ज़िले में है, जिसकी क्षमता 2026 में दोगुनी की गई?",
+     "en": "In which district is the Pirpainti thermal project, whose capacity was doubled in 2026?",
+     "options": [
+      "बाँका | Banka",
+      "कटिहार | Katihar",
+      "बक्सर | Buxar",
+      "भागलपुर | Bhagalpur"
+     ],
+     "answer": "D",
+     "explain": "क्षमता 2,400 से 4,800 मेगावाट की गई।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार सरकार की ई-कैबिनेट की पहली बैठक कब हुई?",
+     "en": "When was Bihar's first e-Cabinet meeting held?",
+     "options": [
+      "25 नवंबर 2026 | 25 November 2026",
+      "7 मई 2026 | 7 May 2026",
+      "15 अगस्त 2026 | 15 August 2026",
+      "2 अक्टूबर 2026 | 2 October 2026"
+     ],
+     "answer": "A",
+     "explain": "ऐसा करने वाला बिहार 12वाँ राज्य है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "स्वच्छ वायु सर्वेक्षण 2026 में 10 लाख से बड़े शहरों में पटना का स्थान क्या था?",
+     "en": "What was Patna's rank among cities above 10 lakh in Swachh Vayu Sarvekshan 2026?",
+     "options": [
+      "16वाँ | 16th",
+      "10वाँ | 10th",
+      "27वाँ | 27th",
+      "5वाँ | 5th"
+     ],
+     "answer": "A",
+     "explain": "2025 में पटना 27वें स्थान पर था।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "'प्रलय' क्या है?",
+     "en": "What is 'Pralay'?",
+     "options": [
+      "लड़ाकू विमान | Fighter aircraft",
+      "पनडुब्बी | Submarine",
+      "अर्ध-बैलिस्टिक मिसाइल | Quasi-ballistic missile",
+      "युद्धपोत | Warship"
+     ],
+     "answer": "C",
+     "explain": "DRDO ने नवंबर 2026 में ओडिशा तट के पास इसका परीक्षण किया।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "2026 का नोबेल शांति पुरस्कार किसे मिला?",
+     "en": "Who won the Nobel Peace Prize 2026?",
+     "options": [
+      "ग्रेटा थुनबर्ग | Greta Thunberg",
+      "नरगिस मोहम्मदी | Narges Mohammadi",
+      "मारिया कोरिना मचाडो | Maria Corina Machado",
+      "नवी पिल्लै | Navi Pillay"
+     ],
+     "answer": "D",
+     "explain": "नवी पिल्लै दक्षिण अफ़्रीका की न्यायविद हैं। मचाडो को 2025 में मिला था।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "स्वच्छ वायु सर्वेक्षण 2026 में 10 लाख से बड़े शहरों में पहला स्थान किसे मिला?",
+     "en": "Which city ranked first among cities above 10 lakh in Swachh Vayu Sarvekshan 2026?",
+     "options": [
+      "लखनऊ | Lucknow",
+      "इंदौर | Indore",
+      "सूरत | Surat",
+      "जबलपुर | Jabalpur"
+     ],
+     "answer": "A",
+     "explain": "पटना 16वें स्थान पर रहा।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "अक्टूबर 2026 में ब्राज़ील का राष्ट्रपति चुनाव किसने जीता?",
+     "en": "Who won Brazil's presidential election in October 2026?",
+     "options": [
+      "जायर बोल्सोनारो | Jair Bolsonaro",
+      "लूला दा सिल्वा | Lula da Silva",
+      "डिल्मा रूसेफ़ | Dilma Rousseff",
+      "जेवियर मिलेई | Javier Milei"
+     ],
+     "answer": "B",
+     "explain": "यह उनका चौथा कार्यकाल होगा।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "20वें एशियाई खेल 2026 कहाँ हुए?",
+     "en": "Where were the 20th Asian Games 2026 held?",
+     "options": [
+      "दोहा, क़तर | Doha, Qatar",
+      "आइची-नागोया, जापान | Aichi-Nagoya, Japan",
+      "जकार्ता, इंडोनेशिया | Jakarta, Indonesia",
+      "हांगझोउ, चीन | Hangzhou, China"
+     ],
+     "answer": "B",
+     "explain": "अगले एशियाई खेल 2030 में दोहा में होंगे।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "8वें केंद्रीय वेतन आयोग की अध्यक्ष कौन हैं?",
+     "en": "Who chairs the 8th Central Pay Commission?",
+     "options": [
+      "अरविंद पनगढ़िया | Arvind Panagariya",
+      "न्यायमूर्ति रंजना प्रकाश देसाई | Justice Ranjana Prakash Desai",
+      "न्यायमूर्ति ए. के. माथुर | Justice A. K. Mathur",
+      "न्यायमूर्ति बी. वी. नागरत्ना | Justice B. V. Nagarathna"
+     ],
+     "answer": "B",
+     "explain": "ए. के. माथुर 7वें वेतन आयोग के अध्यक्ष थे।"
+    }
+   ]
+  },
+  {
+   "id": "paper-11",
+   "title": "Rashmi Loves Ashutosh Test 11",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "साइमन कमीशन भारत कब आया?",
+     "en": "When did the Simon Commission arrive in India?",
+     "options": [
+      "1927",
+      "1928",
+      "1930",
+      "1919"
+     ],
+     "answer": "B",
+     "explain": "कमीशन 1927 में बना और फ़रवरी 1928 में आया। इसमें कोई भारतीय नहीं था।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "प्लासी का युद्ध कब हुआ?",
+     "en": "When was the Battle of Plassey fought?",
+     "options": [
+      "1764",
+      "1748",
+      "1761",
+      "1757"
+     ],
+     "answer": "D",
+     "explain": "23 जून 1757 को क्लाइव ने सिराजुद्दौला को हराया।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "पाटलिपुत्र को मगध की राजधानी किसने बनाया?",
+     "en": "Who made Pataliputra the capital of Magadha?",
+     "options": [
+      "बिंबिसार | Bimbisara",
+      "उदायिन | Udayin",
+      "कालाशोक | Kalashoka",
+      "चंद्रगुप्त मौर्य | Chandragupta Maurya"
+     ],
+     "answer": "B",
+     "explain": "उदायिन अजातशत्रु का पुत्र था।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "1929 में बिहार प्रांतीय किसान सभा की स्थापना किसने की?",
+     "en": "Who founded the Bihar Provincial Kisan Sabha in 1929?",
+     "options": [
+      "राहुल सांकृत्यायन | Rahul Sankrityayan",
+      "कार्यानंद शर्मा | Karyanand Sharma",
+      "श्रीकृष्ण सिंह | Shri Krishna Singh",
+      "स्वामी सहजानंद सरस्वती | Swami Sahajanand Saraswati"
+     ],
+     "answer": "D",
+     "explain": "स्वामी सहजानंद सरस्वती 1936 में बनी अखिल भारतीय किसान सभा के पहले अध्यक्ष भी रहे।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "शक संवत कब शुरू हुआ?",
+     "en": "When did the Shaka era begin?",
+     "options": [
+      "606 ई. | 606 CE",
+      "58 ई.पू. | 58 BCE",
+      "78 ई. | 78 CE",
+      "319 ई. | 319 CE"
+     ],
+     "answer": "C",
+     "explain": "58 ई.पू. से विक्रम संवत और 319 ई. से गुप्त संवत शुरू होता है।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "'हर्षचरित' किसने लिखा?",
+     "en": "Who wrote 'Harshacharita'?",
+     "options": [
+      "भास | Bhasa",
+      "हर्षवर्धन | Harshavardhana",
+      "बाणभट्ट | Banabhatta",
+      "कालिदास | Kalidasa"
+     ],
+     "answer": "C",
+     "explain": "बाणभट्ट हर्ष के दरबारी कवि थे। उन्होंने 'कादंबरी' भी लिखी।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "इब्न बतूता किसके शासनकाल में भारत आया?",
+     "en": "During whose reign did Ibn Battuta come to India?",
+     "options": [
+      "इल्तुतमिश | Iltutmish",
+      "बलबन | Balban",
+      "मुहम्मद बिन तुगलक | Muhammad bin Tughlaq",
+      "अकबर | Akbar"
+     ],
+     "answer": "C",
+     "explain": "मोरक्को के इस यात्री ने 'रेहला' लिखी।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "काज़ीरंगा राष्ट्रीय उद्यान किसके लिए प्रसिद्ध है?",
+     "en": "Kaziranga National Park is famous for:",
+     "options": [
+      "जंगली गधा | Wild ass",
+      "एक सींग वाला गैंडा | One-horned rhinoceros",
+      "एशियाई शेर | Asiatic lion",
+      "हंगुल | Hangul"
+     ],
+     "answer": "B",
+     "explain": "यह असम में है। एशियाई शेर गिर में मिलते हैं।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "भीमबाँध अभयारण्य किस ज़िले में है?",
+     "en": "In which district is Bhimbandh Sanctuary?",
+     "options": [
+      "मुंगेर | Munger",
+      "बाँका | Banka",
+      "नवादा | Nawada",
+      "गया | Gaya"
+     ],
+     "answer": "A",
+     "explain": "यह गर्म जल के झरनों के लिए भी जाना जाता है।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "क्षेत्रफल में बिहार का सबसे छोटा ज़िला कौन सा है?",
+     "en": "Which is the smallest district of Bihar by area?",
+     "options": [
+      "शेखपुरा | Sheikhpura",
+      "जहानाबाद | Jehanabad",
+      "शिवहर | Sheohar",
+      "अरवल | Arwal"
+     ],
+     "answer": "C",
+     "explain": "शिवहर 1994 में सीतामढ़ी से अलग हुआ।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "हाई कोर्ट किस अनुच्छेद के तहत रिट जारी करता है?",
+     "en": "Under which Article do High Courts issue writs?",
+     "options": [
+      "अनुच्छेद 226 | Article 226",
+      "अनुच्छेद 143 | Article 143",
+      "अनुच्छेद 136 | Article 136",
+      "अनुच्छेद 32 | Article 32"
+     ],
+     "answer": "A",
+     "explain": "अनुच्छेद 32 के तहत सुप्रीम कोर्ट रिट जारी करता है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "दल-बदल विरोधी कानून किस अनुसूची में है?",
+     "en": "In which Schedule is the anti-defection law?",
+     "options": [
+      "10वीं | 10th",
+      "7वीं | 7th",
+      "9वीं | 9th",
+      "8वीं | 8th"
+     ],
+     "answer": "A",
+     "explain": "यह 1985 के 52वें संशोधन से जोड़ी गई।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "राष्ट्रीय आपातकाल किस अनुच्छेद के तहत लगता है?",
+     "en": "Under which Article is National Emergency proclaimed?",
+     "options": [
+      "अनुच्छेद 352 | Article 352",
+      "अनुच्छेद 356 | Article 356",
+      "अनुच्छेद 360 | Article 360",
+      "अनुच्छेद 368 | Article 368"
+     ],
+     "answer": "A",
+     "explain": "356 राष्ट्रपति शासन और 360 वित्तीय आपातकाल के लिए है।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "भारत में हरित क्रांति के जनक कौन माने जाते हैं?",
+     "en": "Who is regarded as the father of the Green Revolution in India?",
+     "options": [
+      "वर्गीज कुरियन | Verghese Kurien",
+      "सी. सुब्रमण्यम | C. Subramaniam",
+      "नॉर्मन बोरलॉग | Norman Borlaug",
+      "एम. एस. स्वामीनाथन | M. S. Swaminathan"
+     ],
+     "answer": "D",
+     "explain": "दुनिया में हरित क्रांति के जनक नॉर्मन बोरलॉग हैं।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "पीतल किसका मिश्रण है?",
+     "en": "Brass is an alloy of:",
+     "options": [
+      "ताँबा और टिन | Copper and tin",
+      "लोहा और कार्बन | Iron and carbon",
+      "सीसा और टिन | Lead and tin",
+      "ताँबा और जस्ता | Copper and zinc"
+     ],
+     "answer": "D",
+     "explain": "ताँबा और टिन से काँसा बनता है।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "बिजली के बल्ब का फ़िलामेंट किसका बनता है?",
+     "en": "What is the filament of an electric bulb made of?",
+     "options": [
+      "ताँबा | Copper",
+      "नाइक्रोम | Nichrome",
+      "टंगस्टन | Tungsten",
+      "ऐल्युमिनियम | Aluminium"
+     ],
+     "answer": "C",
+     "explain": "टंगस्टन का गलनांक बहुत ऊँचा होता है। नाइक्रोम हीटर में लगता है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "मलेरिया किससे फैलता है?",
+     "en": "Malaria is spread by:",
+     "options": [
+      "एडीज़ मच्छर | Aedes mosquito",
+      "मादा एनोफ़िलीज़ मच्छर | Female Anopheles mosquito",
+      "घरेलू मक्खी | Housefly",
+      "क्यूलेक्स मच्छर | Culex mosquito"
+     ],
+     "answer": "B",
+     "explain": "कारण प्लाज़्मोडियम परजीवी है। डेंगू एडीज़ से फैलता है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "वायुमंडल में सबसे ज़्यादा कौन सी गैस है?",
+     "en": "Which gas is most abundant in the atmosphere?",
+     "options": [
+      "नाइट्रोजन | Nitrogen",
+      "ऑक्सीजन | Oxygen",
+      "आर्गन | Argon",
+      "कार्बन डाइऑक्साइड | Carbon dioxide"
+     ],
+     "answer": "A",
+     "explain": "नाइट्रोजन लगभग 78% और ऑक्सीजन लगभग 21% है।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "किसी संख्या का 25% यदि 50 है, तो वह संख्या क्या है?",
+     "en": "If 25% of a number is 50, what is the number?",
+     "options": [
+      "150",
+      "200",
+      "100",
+      "250"
+     ],
+     "answer": "B",
+     "explain": "50 × 100 / 25 = 200।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "₹2000 पर 5% सालाना दर से 3 साल का साधारण ब्याज कितना होगा?",
+     "en": "What is the simple interest on ₹2000 at 5% per year for 3 years?",
+     "options": [
+      "₹300",
+      "₹200",
+      "₹315",
+      "₹350"
+     ],
+     "answer": "A",
+     "explain": "2000 × 5 × 3 / 100 = 300।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "2 अक्टूबर 2026 को जीविका (JEEViKA) के कितने साल पूरे हुए?",
+     "en": "How many years did JEEViKA complete on 2 October 2026?",
+     "options": [
+      "10",
+      "25",
+      "15",
+      "20"
+     ],
+     "answer": "D",
+     "explain": "यह बिहार की ग्रामीण आजीविका परियोजना है, शुरुआत 2006 में हुई।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "2026 में बांकीपुर विधानसभा उपचुनाव किसने जीता?",
+     "en": "Who won the Bankipur assembly bypoll in 2026?",
+     "options": [
+      "नितिन नवीन | Nitin Nabin",
+      "रामवचन राय | Ramvachan Rai",
+      "प्रशांत किशोर | Prashant Kishor",
+      "सम्राट चौधरी | Samrat Choudhary"
+     ],
+     "answer": "C",
+     "explain": "वे जन सुराज से हैं। नतीजा 3 अगस्त को आया।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "72वें राष्ट्रीय फ़िल्म पुरस्कार में संजय मिश्रा को किस फ़िल्म के लिए सर्वश्रेष्ठ सहायक अभिनेता चुना गया?",
+     "en": "For which film did Sanjay Mishra win Best Supporting Actor at the 72nd National Film Awards?",
+     "options": [
+      "भक्षक | Bhakshak",
+      "काकोरी | Kakori",
+      "वध | Vadh",
+      "आँखों देखी | Ankhon Dekhi"
+     ],
+     "answer": "A",
+     "explain": "'काकोरी' का निर्देशन गोपालगंज के कमलेश मिश्र ने किया।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "12 दिसंबर 2026 को इज़राइल के प्रधानमंत्री कौन बने?",
+     "en": "Who became Prime Minister of Israel on 12 December 2026?",
+     "options": [
+      "बेनी गैंट्ज़ | Benny Gantz",
+      "बेंजामिन नेतन्याहू | Benjamin Netanyahu",
+      "गादी आइज़नकोट | Gadi Eisenkot",
+      "यायर लापिद | Yair Lapid"
+     ],
+     "answer": "C",
+     "explain": "उन्होंने नेतन्याहू की जगह ली।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "सुप्रीम कोर्ट में न्यायाधीशों की संख्या 34 से बढ़ाकर कितनी की गई?",
+     "en": "The strength of the Supreme Court was raised from 34 to:",
+     "options": [
+      "40",
+      "38",
+      "42",
+      "36"
+     ],
+     "answer": "B",
+     "explain": "यह बदलाव 2026 में हुआ, संख्या में मुख्य न्यायाधीश भी शामिल हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "132वाँ संविधान संशोधन विधेयक 2026 किससे जुड़ा है?",
+     "en": "The Constitution (132nd Amendment) Bill, 2026 relates to:",
+     "options": [
+      "महिलाओं का 33% आरक्षण | 33% reservation for women",
+      "GST में बदलाव | Changes in GST",
+      "न्यायिक नियुक्ति | Judicial appointments",
+      "एक देश एक चुनाव | One nation one election"
+     ],
+     "answer": "A",
+     "explain": "संसद ने इसे दिसंबर 2026 में पारित किया।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "26वाँ SCO शिखर सम्मेलन (2026) कहाँ हुआ?",
+     "en": "Where was the 26th SCO Summit (2026) held?",
+     "options": [
+      "अस्ताना | Astana",
+      "बिश्केक | Bishkek",
+      "तियानजिन | Tianjin",
+      "ताशकंद | Tashkent"
+     ],
+     "answer": "B",
+     "explain": "बिश्केक किर्गिस्तान की राजधानी है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "2026 का चिकित्सा का नोबेल किस खोज के लिए मिला?",
+     "en": "The Nobel Prize in Medicine 2026 was given for:",
+     "options": [
+      "microRNA",
+      "ऑप्टोजेनेटिक्स | Optogenetics",
+      "mRNA टीका | mRNA vaccines",
+      "इंसुलिन | Insulin"
+     ],
+     "answer": "B",
+     "explain": "विजेता कार्ल डाइसेरोथ, पीटर हेगमैन और जॉर्ज नागेल हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "वैश्विक भुखमरी सूचकांक 2026 में भारत का स्थान क्या है?",
+     "en": "What is India's rank in the Global Hunger Index 2026?",
+     "options": [
+      "100वाँ | 100th",
+      "102वाँ | 102nd",
+      "105वाँ | 105th",
+      "111वाँ | 111th"
+     ],
+     "answer": "A",
+     "explain": "122 देशों में, स्कोर 24.1।"
+    }
+   ]
+  },
+  {
+   "id": "paper-12",
+   "title": "Rashmi Loves Ashutosh Test 12",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "असहयोग आंदोलन किस घटना के बाद वापस लिया गया?",
+     "en": "The Non-Cooperation Movement was withdrawn after which incident?",
+     "options": [
+      "चौरी चौरा कांड | Chauri Chaura incident",
+      "काकोरी कांड | Kakori incident",
+      "जलियाँवाला बाग | Jallianwala Bagh",
+      "साइमन कमीशन | Simon Commission"
+     ],
+     "answer": "A",
+     "explain": "फ़रवरी 1922 में चौरी चौरा (गोरखपुर) में थाना जलाए जाने के बाद गांधीजी ने आंदोलन रोक दिया।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "गांधीजी दक्षिण अफ़्रीका से भारत कब लौटे?",
+     "en": "When did Gandhiji return to India from South Africa?",
+     "options": [
+      "1917",
+      "1914",
+      "1919",
+      "1915"
+     ],
+     "answer": "D",
+     "explain": "9 जनवरी 1915 को। इसी दिन प्रवासी भारतीय दिवस मनाते हैं।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "बिहार और उड़ीसा बंगाल से अलग होकर नया प्रांत कब बना?",
+     "en": "When did Bihar and Orissa become a province separate from Bengal?",
+     "options": [
+      "1905",
+      "1912",
+      "1919",
+      "1936"
+     ],
+     "answer": "B",
+     "explain": "22 मार्च 1912 को, इसीलिए 22 मार्च को बिहार दिवस मनाया जाता है। 1936 में उड़ीसा अलग प्रांत बना।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "संविधान सभा के अस्थायी अध्यक्ष कौन थे?",
+     "en": "Who was the temporary (interim) President of the Constituent Assembly?",
+     "options": [
+      "डॉ. राजेंद्र प्रसाद | Dr. Rajendra Prasad",
+      "डॉ. बी. आर. अंबेडकर | Dr. B. R. Ambedkar",
+      "बी. एन. राव | B. N. Rau",
+      "डॉ. सच्चिदानंद सिन्हा | Dr. Sachchidananda Sinha"
+     ],
+     "answer": "D",
+     "explain": "9 दिसंबर 1946 को डॉ. सच्चिदानंद सिन्हा अस्थायी अध्यक्ष बने। 11 दिसंबर को डॉ. राजेंद्र प्रसाद स्थायी अध्यक्ष चुने गए।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "अंतिम मौर्य शासक बृहद्रथ की हत्या किसने की?",
+     "en": "Who killed the last Mauryan ruler Brihadratha?",
+     "options": [
+      "पुष्यमित्र शुंग | Pushyamitra Shunga",
+      "महापद्म नंद | Mahapadma Nanda",
+      "खारवेल | Kharavela",
+      "वासुदेव कण्व | Vasudeva Kanva"
+     ],
+     "answer": "A",
+     "explain": "सेनापति पुष्यमित्र ने शुंग वंश की स्थापना की।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "नालंदा और विक्रमशिला को नष्ट करने का संबंध किससे जोड़ा जाता है?",
+     "en": "The destruction of Nalanda and Vikramshila is attributed to:",
+     "options": [
+      "बख़्तियार खिलजी | Bakhtiyar Khilji",
+      "महमूद ग़ज़नवी | Mahmud of Ghazni",
+      "अलाउद्दीन खिलजी | Alauddin Khilji",
+      "तैमूर | Timur"
+     ],
+     "answer": "A",
+     "explain": "यह 12वीं सदी के अंत के आसपास हुआ।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "दिल्ली में गुलाम वंश की स्थापना किसने की?",
+     "en": "Who founded the Slave dynasty in Delhi?",
+     "options": [
+      "कुतुबुद्दीन ऐबक | Qutbuddin Aibak",
+      "मुहम्मद गोरी | Muhammad Ghori",
+      "इल्तुतमिश | Iltutmish",
+      "बलबन | Balban"
+     ],
+     "answer": "A",
+     "explain": "ऐबक 1206 में शासक बना।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "भारतीय मानक समय किस देशांतर पर आधारित है?",
+     "en": "Indian Standard Time is based on which longitude?",
+     "options": [
+      "80°30' पूर्व | 80°30' E",
+      "85°30' पूर्व | 85°30' E",
+      "82°30' पूर्व | 82°30' E",
+      "75°30' पूर्व | 75°30' E"
+     ],
+     "answer": "C",
+     "explain": "यह ग्रीनविच समय से साढ़े पाँच घंटे आगे है।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "बिहार का तेल शोधक कारखाना कहाँ है?",
+     "en": "Where is Bihar's oil refinery located?",
+     "options": [
+      "डालमियानगर | Dalmianagar",
+      "कहलगाँव | Kahalgaon",
+      "बरौनी | Barauni",
+      "बाढ़ | Barh"
+     ],
+     "answer": "C",
+     "explain": "बरौनी बेगूसराय ज़िले में है। बाढ़ और कहलगाँव में ताप बिजलीघर हैं।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "बिहार की सबसे ऊँची चोटी सोमेश्वर किस ज़िले में है?",
+     "en": "In which district is Someshwar, the highest peak of Bihar?",
+     "options": [
+      "रोहतास | Rohtas",
+      "पश्चिम चंपारण | West Champaran",
+      "जमुई | Jamui",
+      "गया | Gaya"
+     ],
+     "answer": "B",
+     "explain": "सोमेश्वर श्रेणी शिवालिक का हिस्सा है और नेपाल सीमा पर है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "'मूल ढाँचे' का सिद्धांत किस मामले से आया?",
+     "en": "From which case did the 'Basic Structure' doctrine emerge?",
+     "options": [
+      "गोलकनाथ | Golaknath",
+      "मिनर्वा मिल्स | Minerva Mills",
+      "मेनका गांधी | Maneka Gandhi",
+      "केशवानंद भारती | Kesavananda Bharati"
+     ],
+     "answer": "D",
+     "explain": "फ़ैसला 1973 में आया।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "शिक्षा संविधान की किस सूची में है?",
+     "en": "In which list of the Constitution is education?",
+     "options": [
+      "समवर्ती सूची | Concurrent List",
+      "संघ सूची | Union List",
+      "अवशिष्ट विषय | Residuary subjects",
+      "राज्य सूची | State List"
+     ],
+     "answer": "A",
+     "explain": "42वें संशोधन ने इसे राज्य सूची से समवर्ती सूची में डाला।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "संविधान की 11वीं अनुसूची में कितने विषय हैं?",
+     "en": "How many subjects are in the 11th Schedule?",
+     "options": [
+      "22",
+      "97",
+      "18",
+      "29"
+     ],
+     "answer": "D",
+     "explain": "ये पंचायतों के विषय हैं। 12वीं अनुसूची में 18 विषय हैं।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "पहली पंचवर्षीय योजना का मुख्य ज़ोर किस पर था?",
+     "en": "What was the main focus of the First Five Year Plan?",
+     "options": [
+      "सेवा क्षेत्र | Service sector",
+      "कृषि | Agriculture",
+      "भारी उद्योग | Heavy industry",
+      "गरीबी हटाना | Poverty removal"
+     ],
+     "answer": "B",
+     "explain": "अवधि 1951 से 1956 थी।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "परमाणु के नाभिक में क्या होता है?",
+     "en": "What does the nucleus of an atom contain?",
+     "options": [
+      "केवल इलेक्ट्रॉन | Only electrons",
+      "प्रोटॉन और न्यूट्रॉन | Protons and neutrons",
+      "न्यूट्रॉन और इलेक्ट्रॉन | Neutrons and electrons",
+      "प्रोटॉन और इलेक्ट्रॉन | Protons and electrons"
+     ],
+     "answer": "B",
+     "explain": "इलेक्ट्रॉन नाभिक के बाहर घूमते हैं।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "गोबर गैस का मुख्य घटक क्या है?",
+     "en": "What is the main component of gobar gas?",
+     "options": [
+      "प्रोपेन | Propane",
+      "मीथेन | Methane",
+      "ब्यूटेन | Butane",
+      "ईथेन | Ethane"
+     ],
+     "answer": "B",
+     "explain": "LPG में मुख्य रूप से ब्यूटेन और प्रोपेन होते हैं।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "DNA की द्विकुंडली संरचना किसने बताई?",
+     "en": "Who described the double helix structure of DNA?",
+     "options": [
+      "वाटसन और क्रिक | Watson and Crick",
+      "हरगोविंद खुराना | Har Gobind Khorana",
+      "मेंडल | Mendel",
+      "डार्विन | Darwin"
+     ],
+     "answer": "A",
+     "explain": "1953 में बताई, 1962 में नोबेल मिला।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "वन्यजीव संरक्षण अधिनियम किस वर्ष का है?",
+     "en": "In which year was the Wildlife (Protection) Act passed?",
+     "options": [
+      "1972",
+      "1980",
+      "1991",
+      "1986"
+     ],
+     "answer": "A",
+     "explain": "1980 वन संरक्षण और 1986 पर्यावरण संरक्षण अधिनियम का साल है।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "श्रेणी पूरी करो: 2, 6, 12, 20, 30, ?",
+     "en": "Complete the series: 2, 6, 12, 20, 30, ?",
+     "options": [
+      "38",
+      "44",
+      "40",
+      "42"
+     ],
+     "answer": "D",
+     "explain": "अंतर 4, 6, 8, 10 हैं, अगला अंतर 12 होगा।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "एक आयत की लंबाई 12 सेमी और चौड़ाई 5 सेमी है। उसका विकर्ण कितना है?",
+     "en": "A rectangle is 12 cm long and 5 cm wide. What is its diagonal?",
+     "options": [
+      "13 सेमी | 13 cm",
+      "17 सेमी | 17 cm",
+      "60 सेमी | 60 cm",
+      "15 सेमी | 15 cm"
+     ],
+     "answer": "A",
+     "explain": "√(144 + 25) = 13।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "जून 2026 में GI टैग पाने वाली 'बावन बूटी' साड़ी किस ज़िले की है?",
+     "en": "'Bawan Buti' saree, which got a GI tag in June 2026, belongs to which district?",
+     "options": [
+      "भोजपुर | Bhojpur",
+      "भागलपुर | Bhagalpur",
+      "नालंदा | Nalanda",
+      "गया | Gaya"
+     ],
+     "answer": "C",
+     "explain": "साथ में पत्थरकट्टी शिल्प (गया) और पिड़िया चित्रकला (भोजपुर) को भी GI टैग मिला।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "132वें संविधान संशोधन विधेयक का अनुमोदन करने वाला पहला राज्य कौन सा है?",
+     "en": "Which was the first state to ratify the 132nd Constitution Amendment Bill?",
+     "options": [
+      "असम | Assam",
+      "उत्तर प्रदेश | Uttar Pradesh",
+      "गुजरात | Gujarat",
+      "बिहार | Bihar"
+     ],
+     "answer": "D",
+     "explain": "बिहार ने 7 दिसंबर 2026 को अनुमोदन किया।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "अप्रैल 2026 में बिहार के मुख्यमंत्री को शपथ किस राज्यपाल ने दिलाई?",
+     "en": "Which Governor administered the oath to Bihar's Chief Minister in April 2026?",
+     "options": [
+      "सैयद अता हसनैन | Syed Ata Hasnain",
+      "आरिफ़ मोहम्मद ख़ान | Arif Mohammed Khan",
+      "राजेंद्र आर्लेकर | Rajendra Arlekar",
+      "फागू चौहान | Phagu Chauhan"
+     ],
+     "answer": "A",
+     "explain": "शपथ पटना के लोक भवन में हुई।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "18वाँ ब्रिक्स शिखर सम्मेलन (2026) कहाँ हुआ?",
+     "en": "Where was the 18th BRICS Summit (2026) held?",
+     "options": [
+      "नई दिल्ली | New Delhi",
+      "बीजिंग | Beijing",
+      "रियो डी जनेरियो | Rio de Janeiro",
+      "कज़ान | Kazan"
+     ],
+     "answer": "A",
+     "explain": "यह 12-13 सितंबर को हुआ। अगला 2027 में चीन में होगा।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "2026 में किस राज्य के समान नागरिक संहिता (UCC) कानून को राष्ट्रपति की मंज़ूरी मिली?",
+     "en": "Which state's UCC Act received presidential assent in September 2026?",
+     "options": [
+      "असम | Assam",
+      "मध्य प्रदेश | Madhya Pradesh",
+      "गुजरात | Gujarat",
+      "राजस्थान | Rajasthan"
+     ],
+     "answer": "C",
+     "explain": "उत्तराखंड UCC लागू करने वाला पहला राज्य था।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "2030 के एशियाई खेल कहाँ होंगे?",
+     "en": "Where will the 2030 Asian Games be held?",
+     "options": [
+      "रियाद | Riyadh",
+      "बीजिंग | Beijing",
+      "नागोया | Nagoya",
+      "दोहा | Doha"
+     ],
+     "answer": "D",
+     "explain": "दोहा ने 2006 में भी मेज़बानी की थी।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "ICC पुरुष T20 विश्व कप 2026 के मेज़बान कौन थे?",
+     "en": "Who hosted the ICC Men's T20 World Cup 2026?",
+     "options": [
+      "अमेरिका और वेस्टइंडीज़ | USA and West Indies",
+      "ऑस्ट्रेलिया | Australia",
+      "भारत और श्रीलंका | India and Sri Lanka",
+      "भारत और बांग्लादेश | India and Bangladesh"
+     ],
+     "answer": "C",
+     "explain": "2024 में मेज़बान अमेरिका और वेस्टइंडीज़ थे।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "फ़ीफ़ा विश्व कप 2026 किसने जीता?",
+     "en": "Who won the FIFA World Cup 2026?",
+     "options": [
+      "ब्राज़ील | Brazil",
+      "स्पेन | Spain",
+      "फ़्रांस | France",
+      "अर्जेंटीना | Argentina"
+     ],
+     "answer": "B",
+     "explain": "स्पेन ने फ़ाइनल में अर्जेंटीना को 1-0 से हराया।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "2026 का भौतिकी का नोबेल किसे मिला?",
+     "en": "Who won the Nobel Prize in Physics 2026?",
+     "options": [
+      "किप थॉर्न | Kip Thorne",
+      "जेफ़्री हिंटन | Geoffrey Hinton",
+      "जॉन क्लार्क | John Clarke",
+      "फ्रांसिस हाल्ज़ेन | Francis Halzen"
+     ],
+     "answer": "D",
+     "explain": "यह IceCube और न्यूट्रिनो खगोल विज्ञान के लिए मिला।"
+    }
+   ]
+  },
+  {
+   "id": "paper-13",
+   "title": "Rashmi Loves Ashutosh Test 13",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "फ़ॉरवर्ड ब्लॉक की स्थापना किसने की?",
+     "en": "Who founded the Forward Bloc?",
+     "options": [
+      "सुभाष चंद्र बोस | Subhas Chandra Bose",
+      "एम. एन. राय | M. N. Roy",
+      "रासबिहारी बोस | Rash Behari Bose",
+      "जयप्रकाश नारायण | Jayaprakash Narayan"
+     ],
+     "answer": "A",
+     "explain": "स्थापना 1939 में हुई।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "बंगाल में स्थायी बंदोबस्त (1793) किसने लागू किया?",
+     "en": "Who introduced the Permanent Settlement in Bengal (1793)?",
+     "options": [
+      "वॉरेन हेस्टिंग्स | Warren Hastings",
+      "लॉर्ड कॉर्नवालिस | Lord Cornwallis",
+      "लॉर्ड वेलेज़ली | Lord Wellesley",
+      "लॉर्ड डलहौज़ी | Lord Dalhousie"
+     ],
+     "answer": "B",
+     "explain": "1793 में लॉर्ड कॉर्नवालिस ने इसे लागू किया। इसमें ज़मींदारों का लगान हमेशा के लिए तय कर दिया गया।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "चंपारण सत्याग्रह (1917) मुख्य रूप से किससे संबंधित था?",
+     "en": "The Champaran Satyagraha (1917) was mainly related to:",
+     "options": [
+      "नमक कर | Salt tax",
+      "मिल मज़दूरों का वेतन | Wages of mill workers",
+      "चौकीदारी कर | Chaukidari tax",
+      "नील की खेती (तिनकठिया) | Indigo cultivation (Tinkathia)"
+     ],
+     "answer": "D",
+     "explain": "तिनकठिया प्रथा में किसानों को ज़मीन के 3/20 हिस्से पर नील उगाना पड़ता था।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "नालंदा विश्वविद्यालय की स्थापना किस गुप्त शासक ने की?",
+     "en": "Which Gupta ruler founded Nalanda University?",
+     "options": [
+      "समुद्रगुप्त | Samudragupta",
+      "कुमारगुप्त प्रथम | Kumaragupta I",
+      "चंद्रगुप्त द्वितीय | Chandragupta II",
+      "स्कंदगुप्त | Skandagupta"
+     ],
+     "answer": "B",
+     "explain": "स्थापना पाँचवीं सदी में हुई।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "अशोक के समय तीसरी बौद्ध संगीति कहाँ हुई?",
+     "en": "Where was the Third Buddhist Council held during Ashoka's reign?",
+     "options": [
+      "पाटलिपुत्र | Pataliputra",
+      "राजगृह | Rajgriha",
+      "वैशाली | Vaishali",
+      "कश्मीर | Kashmir"
+     ],
+     "answer": "A",
+     "explain": "अध्यक्ष मोग्गलिपुत्त तिस्स थे।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "सांकेतिक मुद्रा किसने चलाई?",
+     "en": "Who introduced token currency?",
+     "options": [
+      "गयासुद्दीन तुगलक | Ghiyasuddin Tughlaq",
+      "इब्राहिम लोदी | Ibrahim Lodi",
+      "मुहम्मद बिन तुगलक | Muhammad bin Tughlaq",
+      "अलाउद्दीन खिलजी | Alauddin Khilji"
+     ],
+     "answer": "C",
+     "explain": "उसने राजधानी भी दिल्ली से दौलताबाद बदली थी।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "शिवाजी का राज्याभिषेक कहाँ हुआ?",
+     "en": "Where was Shivaji crowned?",
+     "options": [
+      "पुणे | Pune",
+      "रायगढ़ | Raigad",
+      "पुरंदर | Purandar",
+      "सतारा | Satara"
+     ],
+     "answer": "B",
+     "explain": "राज्याभिषेक 1674 में हुआ और उन्होंने छत्रपति की उपाधि ली।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "भाखड़ा नांगल बाँध किस नदी पर है?",
+     "en": "On which river is the Bhakra Nangal Dam?",
+     "options": [
+      "सतलुज | Sutlej",
+      "ब्यास | Beas",
+      "रावी | Ravi",
+      "चिनाब | Chenab"
+     ],
+     "answer": "A",
+     "explain": "भाखड़ा बाँध हिमाचल प्रदेश में है।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "काँवर झील पक्षी अभयारण्य किस ज़िले में है?",
+     "en": "In which district is Kanwar Lake Bird Sanctuary?",
+     "options": [
+      "वैशाली | Vaishali",
+      "दरभंगा | Darbhanga",
+      "कटिहार | Katihar",
+      "बेगूसराय | Begusarai"
+     ],
+     "answer": "D",
+     "explain": "यह 2020 में बिहार का पहला रामसर स्थल बना।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "गया शहर किस नदी के किनारे है?",
+     "en": "Gaya is situated on the bank of which river?",
+     "options": [
+      "फल्गु | Falgu",
+      "सोन | Son",
+      "कर्मनाशा | Karmanasa",
+      "पुनपुन | Punpun"
+     ],
+     "answer": "A",
+     "explain": "फल्गु को निरंजना भी कहते हैं और यहाँ पिंडदान होता है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "लोक लेखा समिति किसकी रिपोर्ट की जाँच करती है?",
+     "en": "The Public Accounts Committee examines the reports of:",
+     "options": [
+      "चुनाव आयोग | Election Commission",
+      "वित्त आयोग | Finance Commission",
+      "CAG",
+      "नीति आयोग | NITI Aayog"
+     ],
+     "answer": "C",
+     "explain": "इसमें 22 सदस्य होते हैं, 15 लोकसभा और 7 राज्यसभा से।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "मौलिक कर्तव्य किस समिति की सिफ़ारिश पर जोड़े गए?",
+     "en": "On which committee's recommendation were Fundamental Duties added?",
+     "options": [
+      "स्वर्ण सिंह समिति | Swaran Singh Committee",
+      "राजमन्नार समिति | Rajamannar Committee",
+      "बलवंत राय मेहता समिति | Balwant Rai Mehta Committee",
+      "सरकारिया आयोग | Sarkaria Commission"
+     ],
+     "answer": "A",
+     "explain": "शुरू में 10 कर्तव्य थे, अब 11 हैं।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "संविधान सभा की पहली बैठक कब हुई?",
+     "en": "When was the first meeting of the Constituent Assembly?",
+     "options": [
+      "11 दिसंबर 1946 | 11 December 1946",
+      "9 दिसंबर 1946 | 9 December 1946",
+      "22 जनवरी 1947 | 22 January 1947",
+      "13 दिसंबर 1946 | 13 December 1946"
+     ],
+     "answer": "B",
+     "explain": "13 दिसंबर को नेहरू ने उद्देश्य प्रस्ताव रखा, जो 22 जनवरी 1947 को पारित हुआ।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "भारत में शेयर बाज़ार का नियामक कौन है?",
+     "en": "Who regulates the stock market in India?",
+     "options": [
+      "SEBI",
+      "IRDAI",
+      "NABARD",
+      "RBI"
+     ],
+     "answer": "A",
+     "explain": "SEBI को 1992 में वैधानिक दर्जा मिला।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "विद्युत धारा का मात्रक क्या है?",
+     "en": "What is the unit of electric current?",
+     "options": [
+      "कूलॉम | Coulomb",
+      "ओम | Ohm",
+      "वोल्ट | Volt",
+      "ऐम्पियर | Ampere"
+     ],
+     "answer": "D",
+     "explain": "वोल्ट विभवांतर और ओम प्रतिरोध का मात्रक है।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "परमाणु रिएक्टर में भारी पानी का क्या काम है?",
+     "en": "What is the role of heavy water in a nuclear reactor?",
+     "options": [
+      "मंदक | Moderator",
+      "परिरक्षक | Shield",
+      "विस्फोटक | Explosive",
+      "ईंधन | Fuel"
+     ],
+     "answer": "A",
+     "explain": "यह न्यूट्रॉन की गति धीमी करता है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "विटामिन C की कमी से कौन सा रोग होता है?",
+     "en": "Which disease is caused by deficiency of Vitamin C?",
+     "options": [
+      "स्कर्वी | Scurvy",
+      "रिकेट्स | Rickets",
+      "रतौंधी | Night blindness",
+      "बेरीबेरी | Beriberi"
+     ],
+     "answer": "A",
+     "explain": "रिकेट्स D की, बेरीबेरी B1 की और रतौंधी A की कमी से होती है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "भूकंप की तीव्रता (परिमाण) किससे मापते हैं?",
+     "en": "Which scale measures the magnitude of an earthquake?",
+     "options": [
+      "ब्यूफ़ोर्ट पैमाना | Beaufort scale",
+      "रिक्टर पैमाना | Richter scale",
+      "सैफ़िर-सिम्पसन पैमाना | Saffir-Simpson scale",
+      "मोह पैमाना | Mohs scale"
+     ],
+     "answer": "B",
+     "explain": "मोह पैमाना खनिज की कठोरता के लिए है।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "₹500 में ख़रीदी चीज़ ₹600 में बेची। लाभ कितने प्रतिशत है?",
+     "en": "An item bought for ₹500 is sold for ₹600. What is the profit percent?",
+     "options": [
+      "20%",
+      "10%",
+      "25%",
+      "16.67%"
+     ],
+     "answer": "A",
+     "explain": "लाभ ₹100, और 100/500 × 100 = 20%।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "यदि MANGO को NBOHP लिखें, तो APPLE को क्या लिखेंगे?",
+     "en": "If MANGO is written as NBOHP, how is APPLE written?",
+     "options": [
+      "ZOOKD",
+      "BPPMF",
+      "BQQNF",
+      "BQQMF"
+     ],
+     "answer": "D",
+     "explain": "हर अक्षर एक आगे बढ़ा है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "2026 में बिहार के उपमुख्यमंत्री कौन बने?",
+     "en": "Who became Deputy Chief Ministers of Bihar in 2026?",
+     "options": [
+      "प्रशांत किशोर और रामवचन राय | Prashant Kishor and Ramvachan Rai",
+      "विजय कुमार चौधरी और बिजेंद्र प्रसाद यादव | Vijay Kumar Choudhary and Bijendra Prasad Yadav",
+      "सम्राट चौधरी और विजय सिन्हा | Samrat Choudhary and Vijay Sinha",
+      "अशोक चौधरी और संजय झा | Ashok Choudhary and Sanjay Jha"
+     ],
+     "answer": "B",
+     "explain": "दोनों JD(U) के हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "दलीप ट्रॉफ़ी 2026 किस टीम ने जीती?",
+     "en": "Which team won the Duleep Trophy 2026?",
+     "options": [
+      "पूर्वी क्षेत्र | East Zone",
+      "दक्षिण क्षेत्र | South Zone",
+      "मध्य क्षेत्र | Central Zone",
+      "पश्चिम क्षेत्र | West Zone"
+     ],
+     "answer": "A",
+     "explain": "कप्तान ईशान किशन थे, जीत 13 साल बाद मिली।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार की ग्रीन हाइड्रोजन नीति 2026 का सालाना क्षमता लक्ष्य कितना है?",
+     "en": "What annual capacity does Bihar's Green Hydrogen Policy 2026 target?",
+     "options": [
+      "1 लाख टन | 1 lakh tonnes",
+      "50 हज़ार टन | 50 thousand tonnes",
+      "10 लाख टन | 10 lakh tonnes",
+      "5 लाख टन | 5 lakh tonnes"
+     ],
+     "answer": "A",
+     "explain": "लक्ष्य पाँच साल में पाना है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "इंटरनेशनल बुकर पुरस्कार 2026 किस किताब को मिला?",
+     "en": "Which book won the International Booker Prize 2026?",
+     "options": [
+      "ताइवान ट्रैवलॉग | Taiwan Travelogue",
+      "टाइम शेल्टर | Time Shelter",
+      "हार्ट लैंप | Heart Lamp",
+      "कैरोस | Kairos"
+     ],
+     "answer": "A",
+     "explain": "लेखिका यांग शुआंग-ज़ी हैं। 'हार्ट लैंप' को 2025 में मिला था।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "98वें ऑस्कर में सर्वश्रेष्ठ अभिनेता कौन रहे?",
+     "en": "Who won Best Actor at the 98th Academy Awards?",
+     "options": [
+      "एड्रियन ब्रॉडी | Adrien Brody",
+      "लियोनार्डो डिकैप्रियो | Leonardo DiCaprio",
+      "माइकल बी. जॉर्डन | Michael B. Jordan",
+      "टिमोथी शालामे | Timothee Chalamet"
+     ],
+     "answer": "C",
+     "explain": "फ़िल्म 'सिनर्स' के लिए।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "60वाँ ज्ञानपीठ पुरस्कार किसे मिला?",
+     "en": "Who received the 60th Jnanpith Award?",
+     "options": [
+      "दामोदर माउज़ो | Damodar Mauzo",
+      "विनोद कुमार शुक्ल | Vinod Kumar Shukla",
+      "गुलज़ार | Gulzar",
+      "आर. वैरामुत्तु | R. Vairamuthu"
+     ],
+     "answer": "D",
+     "explain": "वे तमिल कवि और गीतकार हैं। विनोद कुमार शुक्ल को 59वाँ मिला था।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "मानव विकास रिपोर्ट 2025 में भारत का स्थान क्या था?",
+     "en": "What was India's rank in the Human Development Report 2025?",
+     "options": [
+      "134वाँ | 134th",
+      "122वाँ | 122nd",
+      "132वाँ | 132nd",
+      "130वाँ | 130th"
+     ],
+     "answer": "D",
+     "explain": "यह रिपोर्ट UNDP जारी करता है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "2026 में किस अभिनेता को मरणोपरांत पद्म विभूषण मिला?",
+     "en": "Which actor received the Padma Vibhushan posthumously in 2026?",
+     "options": [
+      "असरानी | Asrani",
+      "मनोज कुमार | Manoj Kumar",
+      "सतीश शाह | Satish Shah",
+      "धर्मेंद्र | Dharmendra"
+     ],
+     "answer": "D",
+     "explain": "वी. एस. अच्युतानंदन को भी मरणोपरांत मिला।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "'नोमैडिक एलिफ़ेंट' अभ्यास भारत किस देश के साथ करता है?",
+     "en": "With which country does India hold exercise 'Nomadic Elephant'?",
+     "options": [
+      "मलेशिया | Malaysia",
+      "श्रीलंका | Sri Lanka",
+      "मंगोलिया | Mongolia",
+      "कज़ाकिस्तान | Kazakhstan"
+     ],
+     "answer": "C",
+     "explain": "कज़ाकिस्तान के साथ 'काज़िंद' और श्रीलंका के साथ 'स्लिनेक्स' होता है।"
+    }
+   ]
+  },
+  {
+   "id": "paper-14",
+   "title": "Rashmi Loves Ashutosh Test 14",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "कांग्रेस का विभाजन (नरम दल और गरम दल) कहाँ हुआ?",
+     "en": "At which session did the Congress split into Moderates and Extremists?",
+     "options": [
+      "सूरत, 1907 | Surat, 1907",
+      "लखनऊ, 1916 | Lucknow, 1916",
+      "कलकत्ता, 1906 | Calcutta, 1906",
+      "लाहौर, 1929 | Lahore, 1929"
+     ],
+     "answer": "A",
+     "explain": "दोनों दल 1916 में लखनऊ में फिर मिले।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "गांधीजी ने दांडी यात्रा कहाँ से शुरू की?",
+     "en": "From where did Gandhiji begin the Dandi March?",
+     "options": [
+      "वर्धा | Wardha",
+      "साबरमती आश्रम | Sabarmati Ashram",
+      "पोरबंदर | Porbandar",
+      "बारदोली | Bardoli"
+     ],
+     "answer": "B",
+     "explain": "12 मार्च 1930 को साबरमती आश्रम से 78 साथियों के साथ। 6 अप्रैल को दांडी में नमक क़ानून तोड़ा गया।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "1908 में मुज़फ़्फ़रपुर बम कांड में कौन शामिल थे?",
+     "en": "Who were involved in the Muzaffarpur bombing of 1908?",
+     "options": [
+      "खुदीराम बोस और प्रफुल्ल चाकी | Khudiram Bose and Prafulla Chaki",
+      "बटुकेश्वर दत्त और यतीन दास | Batukeshwar Dutt and Jatin Das",
+      "बैकुंठ शुक्ल और चंद्रमा सिंह | Baikunth Shukla and Chandrama Singh",
+      "भगत सिंह और राजगुरु | Bhagat Singh and Rajguru"
+     ],
+     "answer": "A",
+     "explain": "निशाना जज किंग्सफ़ोर्ड थे। खुदीराम को अगस्त 1908 में फाँसी हुई।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "जेपी ने 'संपूर्ण क्रांति' का आह्वान कब किया?",
+     "en": "When did JP call for 'Total Revolution'?",
+     "options": [
+      "1977",
+      "1980",
+      "1971",
+      "1974"
+     ],
+     "answer": "D",
+     "explain": "5 जून 1974 को पटना के गांधी मैदान में।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "आर्यभट्ट की प्रसिद्ध रचना कौन सी है?",
+     "en": "Which is the famous work of Aryabhata?",
+     "options": [
+      "लीलावती | Lilavati",
+      "बृहत्संहिता | Brihat Samhita",
+      "आर्यभटीय | Aryabhatiya",
+      "ब्रह्मस्फुटसिद्धांत | Brahmasphutasiddhanta"
+     ],
+     "answer": "C",
+     "explain": "बृहत्संहिता वराहमिहिर की, लीलावती भास्कराचार्य द्वितीय की है।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "दिल्ली की गद्दी पर बैठने वाली पहली मुस्लिम महिला शासक कौन थी?",
+     "en": "Who was the first Muslim woman ruler of Delhi?",
+     "options": [
+      "नूरजहाँ | Nur Jahan",
+      "चाँद बीबी | Chand Bibi",
+      "रज़िया सुल्तान | Razia Sultan",
+      "मुमताज़ महल | Mumtaz Mahal"
+     ],
+     "answer": "C",
+     "explain": "रज़िया इल्तुतमिश की बेटी थी, शासन 1236 से 1240 तक।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "तराइन का दूसरा युद्ध कब हुआ?",
+     "en": "When was the Second Battle of Tarain fought?",
+     "options": [
+      "1191",
+      "1192",
+      "1194",
+      "1206"
+     ],
+     "answer": "B",
+     "explain": "1192 में मुहम्मद गोरी ने पृथ्वीराज चौहान को हराया।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "तिब्बत में ब्रह्मपुत्र को क्या कहते हैं?",
+     "en": "What is the Brahmaputra called in Tibet?",
+     "options": [
+      "जमुना | Jamuna",
+      "सांगपो | Tsangpo",
+      "दिहांग | Dihang",
+      "मेघना | Meghna"
+     ],
+     "answer": "B",
+     "explain": "अरुणाचल में दिहांग और बांग्लादेश में जमुना कहते हैं।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "बिहार का कौन सा शहर 'सिल्क सिटी' कहलाता है?",
+     "en": "Which city of Bihar is called the 'Silk City'?",
+     "options": [
+      "मुंगेर | Munger",
+      "गया | Gaya",
+      "दरभंगा | Darbhanga",
+      "भागलपुर | Bhagalpur"
+     ],
+     "answer": "D",
+     "explain": "यहाँ का तसर सिल्क प्रसिद्ध है।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "बिहार से झारखंड कब अलग हुआ?",
+     "en": "When was Jharkhand separated from Bihar?",
+     "options": [
+      "1 नवंबर 2000 | 1 November 2000",
+      "15 नवंबर 2000 | 15 November 2000",
+      "9 नवंबर 2000 | 9 November 2000",
+      "22 मार्च 2000 | 22 March 2000"
+     ],
+     "answer": "B",
+     "explain": "15 नवंबर बिरसा मुंडा की जयंती है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "संविधान में 'राज्यों का संघ' किस अनुच्छेद में है?",
+     "en": "Which Article calls India a 'Union of States'?",
+     "options": [
+      "अनुच्छेद 1 | Article 1",
+      "अनुच्छेद 5 | Article 5",
+      "अनुच्छेद 3 | Article 3",
+      "अनुच्छेद 12 | Article 12"
+     ],
+     "answer": "A",
+     "explain": "अनुच्छेद 3 नए राज्यों के निर्माण से जुड़ा है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "संविधान की 8वीं अनुसूची में कितनी भाषाएँ हैं?",
+     "en": "How many languages are in the 8th Schedule?",
+     "options": [
+      "14",
+      "22",
+      "18",
+      "24"
+     ],
+     "answer": "B",
+     "explain": "शुरू में 14 थीं। मैथिली 92वें संशोधन (2003) से जुड़ी।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "'गरीबी हटाओ' का नारा किस पंचवर्षीय योजना से जुड़ा है?",
+     "en": "'Garibi Hatao' is associated with which Five Year Plan?",
+     "options": [
+      "दूसरी | Second",
+      "पाँचवीं | Fifth",
+      "तीसरी | Third",
+      "सातवीं | Seventh"
+     ],
+     "answer": "B",
+     "explain": "पाँचवीं योजना 1974 से 1979 तक थी।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "मानव विकास सूचकांक (HDI) कौन जारी करता है?",
+     "en": "Who releases the Human Development Index (HDI)?",
+     "options": [
+      "UNDP",
+      "WHO",
+      "IMF",
+      "विश्व बैंक | World Bank"
+     ],
+     "answer": "A",
+     "explain": "इसमें स्वास्थ्य, शिक्षा और आय शामिल हैं।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "आकाश नीला क्यों दिखता है?",
+     "en": "Why does the sky appear blue?",
+     "options": [
+      "विवर्तन से | Diffraction",
+      "प्रकाश के प्रकीर्णन से | Scattering of light",
+      "परावर्तन से | Reflection",
+      "अपवर्तन से | Refraction"
+     ],
+     "answer": "B",
+     "explain": "नीले रंग की तरंगदैर्ध्य छोटी होती है, इसलिए वह ज़्यादा बिखरता है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "कालाज़ार किसके काटने से फैलता है?",
+     "en": "Kala-azar is spread by the bite of:",
+     "options": [
+      "बालू मक्खी | Sandfly",
+      "टिक | Tick",
+      "पिस्सू | Flea",
+      "एनोफ़िलीज़ मच्छर | Anopheles mosquito"
+     ],
+     "answer": "A",
+     "explain": "कारण लीशमैनिया परजीवी है। बिहार में यह लंबे समय तक समस्या रहा।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "इंसुलिन कहाँ बनता है?",
+     "en": "Where is insulin produced?",
+     "options": [
+      "अग्न्याशय | Pancreas",
+      "यकृत | Liver",
+      "थायरॉइड | Thyroid",
+      "वृक्क | Kidney"
+     ],
+     "answer": "A",
+     "explain": "यह लैंगरहैंस द्वीपों की बीटा कोशिकाओं में बनता है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
+     "en": "When is World Environment Day observed?",
+     "options": [
+      "22 मार्च | 22 March",
+      "5 जून | 5 June",
+      "22 अप्रैल | 22 April",
+      "16 सितंबर | 16 September"
+     ],
+     "answer": "B",
+     "explain": "22 अप्रैल पृथ्वी दिवस, 22 मार्च जल दिवस और 16 सितंबर ओज़ोन दिवस है।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "₹800 का 15% कितना होगा?",
+     "en": "What is 15% of ₹800?",
+     "options": [
+      "₹100",
+      "₹120",
+      "₹150",
+      "₹180"
+     ],
+     "answer": "B",
+     "explain": "800 × 15 / 100 = 120।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "श्रेणी पूरी करो: 1, 4, 9, 16, 25, ?",
+     "en": "Complete the series: 1, 4, 9, 16, 25, ?",
+     "options": [
+      "36",
+      "30",
+      "49",
+      "35"
+     ],
+     "answer": "A",
+     "explain": "ये 1 से 5 के वर्ग हैं, अगला 6² = 36।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "भारत की पहली जलप्रपात गणना किस राज्य ने की?",
+     "en": "Which state conducted India's first waterfall census?",
+     "options": [
+      "केरल | Kerala",
+      "झारखंड | Jharkhand",
+      "मेघालय | Meghalaya",
+      "बिहार | Bihar"
+     ],
+     "answer": "D",
+     "explain": "53 प्राकृतिक झरने मिले, जिनमें 29 रोहतास में हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "सोनपुर में प्रस्तावित ग्रीनफ़ील्ड हवाई अड्डा किस ज़िले में है?",
+     "en": "In which district is the greenfield airport proposed at Sonepur?",
+     "options": [
+      "वैशाली | Vaishali",
+      "पटना | Patna",
+      "सीवान | Siwan",
+      "सारण | Saran"
+     ],
+     "answer": "D",
+     "explain": "दूसरा ग्रीनफ़ील्ड हवाई अड्डा अजगैबीनाथ धाम (भागलपुर) में है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार के सातवें राज्य वित्त आयोग के अध्यक्ष कौन हैं?",
+     "en": "Who chairs Bihar's 7th State Finance Commission?",
+     "options": [
+      "अरविंद पनगढ़िया | Arvind Panagariya",
+      "एस. डी. संजय | S. D. Sanjay",
+      "अशोक कुमार चौधरी | Ashok Kumar Choudhary",
+      "विनय कुमार | Vinay Kumar"
+     ],
+     "answer": "C",
+     "explain": "आयोग ने 22 सितंबर 2026 को अंतरिम रिपोर्ट दी।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "बुकर पुरस्कार 2026 किसे मिला?",
+     "en": "Who won the Booker Prize 2026?",
+     "options": [
+      "डेविड सलाय | David Szalay",
+      "एम. जॉन हैरिसन | M. John Harrison",
+      "पॉल लिंच | Paul Lynch",
+      "सामंथा हार्वे | Samantha Harvey"
+     ],
+     "answer": "B",
+     "explain": "किताब 'द एंड ऑफ़ एवरीथिंग' के लिए।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "दिसंबर 2026 में गुकेश को हराकर विश्व शतरंज चैंपियन कौन बना?",
+     "en": "Who became world chess champion in December 2026 by beating Gukesh?",
+     "options": [
+      "आर. प्रज्ञानानंद | R. Praggnanandhaa",
+      "जावोखिर सिंदारोव | Javokhir Sindarov",
+      "मैग्नस कार्लसन | Magnus Carlsen",
+      "डिंग लिरेन | Ding Liren"
+     ],
+     "answer": "B",
+     "explain": "वे उज़्बेकिस्तान के हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "19वाँ ब्रिक्स शिखर सम्मेलन 2027 में किस देश में होगा?",
+     "en": "Which country will host the 19th BRICS Summit in 2027?",
+     "options": [
+      "दक्षिण अफ़्रीका | South Africa",
+      "रूस | Russia",
+      "ब्राज़ील | Brazil",
+      "चीन | China"
+     ],
+     "answer": "D",
+     "explain": "18वाँ सम्मेलन भारत में हुआ।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "G20 शिखर सम्मेलन 2026 कहाँ हुआ?",
+     "en": "Where was the G20 Summit 2026 held?",
+     "options": [
+      "मियामी | Miami",
+      "नई दिल्ली | New Delhi",
+      "लंदन | London",
+      "जोहान्सबर्ग | Johannesburg"
+     ],
+     "answer": "A",
+     "explain": "2025 में यह जोहान्सबर्ग में हुआ था।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "16वें वित्त आयोग ने केंद्रीय करों में राज्यों का हिस्सा कितना रखा?",
+     "en": "What share of central taxes did the 16th Finance Commission keep for states?",
+     "options": [
+      "41%",
+      "50%",
+      "32%",
+      "42%"
+     ],
+     "answer": "A",
+     "explain": "15वें वित्त आयोग ने भी 41% रखा था।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "विश्व प्रसन्नता रिपोर्ट 2026 में पहला स्थान किसका है?",
+     "en": "Which country is first in the World Happiness Report 2026?",
+     "options": [
+      "नॉर्वे | Norway",
+      "फ़िनलैंड | Finland",
+      "डेनमार्क | Denmark",
+      "आइसलैंड | Iceland"
+     ],
+     "answer": "B",
+     "explain": "भारत 147 देशों में 116वें स्थान पर है।"
+    }
+   ]
+  },
+  {
+   "id": "paper-15",
+   "title": "Rashmi Loves Ashutosh Test 15",
+   "minutes": 29,
+   "negative": "1/3",
+   "questions": [
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "भारतीय राष्ट्रीय कांग्रेस के प्रथम अध्यक्ष कौन थे?",
+     "en": "Who was the first President of the Indian National Congress?",
+     "options": [
+      "दादाभाई नौरोजी | Dadabhai Naoroji",
+      "ए. ओ. ह्यूम | A. O. Hume",
+      "व्योमेश चंद्र बनर्जी | W. C. Bonnerjee",
+      "बदरुद्दीन तैयबजी | Badruddin Tyabji"
+     ],
+     "answer": "C",
+     "explain": "1885 के बंबई अधिवेशन के अध्यक्ष व्योमेश चंद्र बनर्जी थे। दादाभाई नौरोजी 1886 में अध्यक्ष बने।"
+    },
+    {
+     "subject": "आधुनिक भारत",
+     "hi": "सती प्रथा पर रोक किस गवर्नर जनरल ने लगाई?",
+     "en": "Which Governor-General banned Sati?",
+     "options": [
+      "लॉर्ड डलहौज़ी | Lord Dalhousie",
+      "लॉर्ड हेस्टिंग्स | Lord Hastings",
+      "लॉर्ड कॉर्नवालिस | Lord Cornwallis",
+      "लॉर्ड विलियम बेंटिंक | Lord William Bentinck"
+     ],
+     "answer": "D",
+     "explain": "1829 में। इसमें राजा राममोहन राय की बड़ी भूमिका थी।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "मधुबनी चित्रकला किस क्षेत्र की है?",
+     "en": "Madhubani painting belongs to which region?",
+     "options": [
+      "मिथिला | Mithila",
+      "भोजपुर | Bhojpur",
+      "मगध | Magadh",
+      "अंग | Ang"
+     ],
+     "answer": "A",
+     "explain": "अंग क्षेत्र (भागलपुर) की कला मंजूषा है।"
+    },
+    {
+     "subject": "बिहार का इतिहास",
+     "hi": "1942 के आंदोलन में 'आज़ाद दस्ता' का गठन किसने किया?",
+     "en": "Who formed the 'Azad Dasta' during the 1942 movement?",
+     "options": [
+      "जयप्रकाश नारायण | Jayaprakash Narayan",
+      "जगजीवन राम | Jagjivan Ram",
+      "सुभाष चंद्र बोस | Subhas Chandra Bose",
+      "योगेंद्र शुक्ल | Yogendra Shukla"
+     ],
+     "answer": "A",
+     "explain": "हज़ारीबाग जेल से भागने के बाद जयप्रकाश नारायण ने नेपाल की तराई में आज़ाद दस्ता बनाया।"
+    },
+    {
+     "subject": "प्राचीन भारत",
+     "hi": "फ़ाह्यान किसके शासनकाल में भारत आया?",
+     "en": "During whose reign did Fa-Hien visit India?",
+     "options": [
+      "हर्षवर्धन | Harshavardhana",
+      "समुद्रगुप्त | Samudragupta",
+      "चंद्रगुप्त द्वितीय | Chandragupta II",
+      "कनिष्क | Kanishka"
+     ],
+     "answer": "C",
+     "explain": "ह्वेनसांग हर्षवर्धन के समय आया था।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "'आइन-ए-अकबरी' के लेखक कौन थे?",
+     "en": "Who wrote 'Ain-i-Akbari'?",
+     "options": [
+      "अब्दुल रहीम खानखाना | Abdul Rahim Khan-i-Khanan",
+      "फ़ैज़ी | Faizi",
+      "बदायूँनी | Badauni",
+      "अबुल फ़ज़ल | Abul Fazl"
+     ],
+     "answer": "D",
+     "explain": "यह 'अकबरनामा' का तीसरा भाग है।"
+    },
+    {
+     "subject": "मध्यकालीन भारत",
+     "hi": "हल्दीघाटी का युद्ध कब हुआ?",
+     "en": "When was the Battle of Haldighati fought?",
+     "options": [
+      "1605",
+      "1568",
+      "1556",
+      "1576"
+     ],
+     "answer": "D",
+     "explain": "यह अकबर की सेना और महाराणा प्रताप के बीच हुआ।"
+    },
+    {
+     "subject": "भारत का भूगोल",
+     "hi": "झूम खेती मुख्य रूप से कहाँ होती है?",
+     "en": "Where is Jhum cultivation mainly practised?",
+     "options": [
+      "पंजाब | Punjab",
+      "पूर्वोत्तर भारत | North-east India",
+      "गुजरात | Gujarat",
+      "केरल का तट | Kerala coast"
+     ],
+     "answer": "B",
+     "explain": "इसमें जंगल काटकर और जलाकर कुछ साल खेती की जाती है।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "मखाना का सबसे ज़्यादा उत्पादन किस राज्य में होता है?",
+     "en": "Which state produces the most makhana (fox nut)?",
+     "options": [
+      "बिहार | Bihar",
+      "पश्चिम बंगाल | West Bengal",
+      "असम | Assam",
+      "ओडिशा | Odisha"
+     ],
+     "answer": "A",
+     "explain": "मिथिला मखाना को 2022 में GI टैग मिला।"
+    },
+    {
+     "subject": "बिहार का भूगोल",
+     "hi": "सोन नदी कहाँ से निकलती है?",
+     "en": "Where does the Son river originate?",
+     "options": [
+      "अमरकंटक | Amarkantak",
+      "नेपाल हिमालय | Nepal Himalaya",
+      "कैमूर पहाड़ी | Kaimur Hills",
+      "छोटानागपुर पठार | Chotanagpur Plateau"
+     ],
+     "answer": "A",
+     "explain": "यह दक्षिण से आकर पटना के पास गंगा में मिलती है।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "सुप्रीम कोर्ट के न्यायाधीश किस उम्र में सेवानिवृत्त होते हैं?",
+     "en": "At what age do Supreme Court judges retire?",
+     "options": [
+      "60",
+      "70",
+      "62",
+      "65"
+     ],
+     "answer": "D",
+     "explain": "हाई कोर्ट के न्यायाधीश 62 साल में सेवानिवृत्त होते हैं।"
+    },
+    {
+     "subject": "राजव्यवस्था",
+     "hi": "संविधान सभा ने संविधान कब अपनाया?",
+     "en": "When did the Constituent Assembly adopt the Constitution?",
+     "options": [
+      "9 दिसंबर 1946 | 9 December 1946",
+      "26 नवंबर 1949 | 26 November 1949",
+      "15 अगस्त 1947 | 15 August 1947",
+      "26 जनवरी 1950 | 26 January 1950"
+     ],
+     "answer": "B",
+     "explain": "26 नवंबर को संविधान दिवस मनाया जाता है।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "महँगाई बढ़ने पर किसे फ़ायदा होता है?",
+     "en": "Who gains when inflation rises?",
+     "options": [
+      "पेंशनभोगी | Pensioners",
+      "कर्ज़दार | Debtors",
+      "बचत करने वाले | Savers",
+      "कर्ज़ देने वाले | Creditors"
+     ],
+     "answer": "B",
+     "explain": "कर्ज़दार कम मूल्य वाले पैसे से कर्ज़ चुकाता है।"
+    },
+    {
+     "subject": "अर्थव्यवस्था",
+     "hi": "सरकार का कुल खर्च और उधार छोड़कर कुल आय का अंतर क्या कहलाता है?",
+     "en": "The gap between total expenditure and total receipts excluding borrowings is:",
+     "options": [
+      "राजस्व घाटा | Revenue deficit",
+      "प्राथमिक घाटा | Primary deficit",
+      "व्यापार घाटा | Trade deficit",
+      "राजकोषीय घाटा | Fiscal deficit"
+     ],
+     "answer": "D",
+     "explain": "राजकोषीय घाटे से ब्याज भुगतान घटाने पर प्राथमिक घाटा मिलता है।"
+    },
+    {
+     "subject": "भौतिकी और रसायन",
+     "hi": "खाने का सोडा रासायनिक रूप से क्या है?",
+     "en": "What is baking soda chemically?",
+     "options": [
+      "सोडियम बाइकार्बोनेट | Sodium bicarbonate",
+      "सोडियम कार्बोनेट | Sodium carbonate",
+      "सोडियम क्लोराइड | Sodium chloride",
+      "सोडियम हाइड्रॉक्साइड | Sodium hydroxide"
+     ],
+     "answer": "A",
+     "explain": "सोडियम कार्बोनेट कपड़े धोने का सोडा है।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "पेनिसिलिन की खोज किसने की?",
+     "en": "Who discovered penicillin?",
+     "options": [
+      "रॉबर्ट कॉख | Robert Koch",
+      "अलेक्ज़ेंडर फ़्लेमिंग | Alexander Fleming",
+      "लुई पाश्चर | Louis Pasteur",
+      "एडवर्ड जेनर | Edward Jenner"
+     ],
+     "answer": "B",
+     "explain": "खोज 1928 में हुई। जेनर ने चेचक का टीका बनाया।"
+    },
+    {
+     "subject": "जीव विज्ञान",
+     "hi": "लाल रक्त कणिकाएँ कहाँ बनती हैं?",
+     "en": "Where are red blood cells formed?",
+     "options": [
+      "यकृत | Liver",
+      "अस्थि मज्जा | Bone marrow",
+      "फेफड़े | Lungs",
+      "हृदय | Heart"
+     ],
+     "answer": "B",
+     "explain": "इनका जीवनकाल लगभग 120 दिन होता है।"
+    },
+    {
+     "subject": "विश्व भूगोल और पर्यावरण",
+     "hi": "क्षेत्रफल में दुनिया का सबसे बड़ा महासागर कौन सा है?",
+     "en": "Which is the largest ocean in the world?",
+     "options": [
+      "प्रशांत | Pacific",
+      "आर्कटिक | Arctic",
+      "अटलांटिक | Atlantic",
+      "हिंद | Indian"
+     ],
+     "answer": "A",
+     "explain": "मारियाना गर्त भी प्रशांत महासागर में है।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "यदि CAT = 24 है (A=1, B=2...), तो DOG = ?",
+     "en": "If CAT = 24 (A=1, B=2...), then DOG = ?",
+     "options": [
+      "26",
+      "27",
+      "28",
+      "24"
+     ],
+     "answer": "A",
+     "explain": "D=4, O=15, G=7, योग 26।"
+    },
+    {
+     "subject": "गणित और तर्कशक्ति",
+     "hi": "किसी तस्वीर को देखकर सीता बोली, 'यह मेरे पिता की इकलौती बेटी का बेटा है।' वह लड़का सीता का क्या है?",
+     "en": "Pointing to a photo, Sita said, 'He is the son of the only daughter of my father.' How is the boy related to Sita?",
+     "options": [
+      "भाई | Brother",
+      "बेटा | Son",
+      "पिता | Father",
+      "भतीजा | Nephew"
+     ],
+     "answer": "B",
+     "explain": "पिता की इकलौती बेटी सीता खुद है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "JEE Advanced 2026 में देश में पहला स्थान पाने वाले शुभम कुमार कहाँ के हैं?",
+     "en": "Shubham Kumar, who topped JEE Advanced 2026, is from:",
+     "options": [
+      "गया | Gaya",
+      "दरभंगा | Darbhanga",
+      "पटना | Patna",
+      "समस्तीपुर | Samastipur"
+     ],
+     "answer": "A",
+     "explain": "उन्हें 360 में 330 अंक मिले।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "बिहार बजट 2026-27 में सबसे ज़्यादा हिस्सा किस क्षेत्र को मिला?",
+     "en": "Which sector got the largest share in Bihar's Budget 2026-27?",
+     "options": [
+      "स्वास्थ्य | Health",
+      "ऊर्जा | Energy",
+      "शिक्षा, खेल, कला और संस्कृति | Education, sports, arts and culture",
+      "सड़क | Roads"
+     ],
+     "answer": "C",
+     "explain": "लगभग ₹70,141 करोड़, यानी 21.7%।"
+    },
+    {
+     "subject": "करंट अफेयर्स: बिहार",
+     "hi": "रामधारी सिंह दिनकर विश्वविद्यालय कहाँ बनाया जा रहा है?",
+     "en": "Where is Ramdhari Singh Dinkar University being set up?",
+     "options": [
+      "बेगूसराय | Begusarai",
+      "समस्तीपुर | Samastipur",
+      "भागलपुर | Bhagalpur",
+      "मुज़फ़्फ़रपुर | Muzaffarpur"
+     ],
+     "answer": "A",
+     "explain": "दिनकर का जन्म बेगूसराय के सिमरिया में हुआ था।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "फ़ीफ़ा विश्व कप 2026 के मेज़बान कौन थे?",
+     "en": "Who hosted the FIFA World Cup 2026?",
+     "options": [
+      "अमेरिका, कनाडा और मेक्सिको | USA, Canada and Mexico",
+      "क़तर | Qatar",
+      "स्पेन, पुर्तगाल और मोरक्को | Spain, Portugal and Morocco",
+      "सऊदी अरब | Saudi Arabia"
+     ],
+     "answer": "A",
+     "explain": "पहली बार तीन देशों ने मेज़बानी की।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "एबेल पुरस्कार 2026 किसे मिला?",
+     "en": "Who won the Abel Prize 2026?",
+     "options": [
+      "मिशेल तालाग्रां | Michel Talagrand",
+      "टेरेंस ताओ | Terence Tao",
+      "गेर्ड फ़ाल्टिंग्स | Gerd Faltings",
+      "मसाकी काशिवारा | Masaki Kashiwara"
+     ],
+     "answer": "C",
+     "explain": "यह गणित का पुरस्कार है, वे जर्मनी के हैं।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "ऑस्कर के लिए 2026 में भारत की आधिकारिक प्रविष्टि कौन सी फ़िल्म है?",
+     "en": "Which film is India's official entry for the 99th Academy Awards?",
+     "options": [
+      "लापता लेडीज़ | Laapataa Ladies",
+      "काकोरी | Kakori",
+      "होमबाउंड | Homebound",
+      "गोंधळ | Gondhal"
+     ],
+     "answer": "D",
+     "explain": "यह मराठी फ़िल्म है, निर्देशक संतोष डावखर।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "पूर्वी समर्पित माल गलियारा कहाँ से कहाँ तक है?",
+     "en": "The Eastern Dedicated Freight Corridor runs between:",
+     "options": [
+      "लुधियाना और सोननगर | Ludhiana and Sonnagar",
+      "दादरी और JN पोर्ट | Dadri and JN Port",
+      "अमृतसर और गया | Amritsar and Gaya",
+      "दिल्ली और हावड़ा | Delhi and Howrah"
+     ],
+     "answer": "A",
+     "explain": "यह 1,337 किमी लंबा है। सोननगर बिहार के औरंगाबाद में है।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "राष्ट्रमंडल खेल 2026 कहाँ हुए?",
+     "en": "Where were the Commonwealth Games 2026 held?",
+     "options": [
+      "अहमदाबाद | Ahmedabad",
+      "विक्टोरिया | Victoria",
+      "ग्लासगो | Glasgow",
+      "बर्मिंघम | Birmingham"
+     ],
+     "answer": "C",
+     "explain": "भारत 39 पदक लेकर चौथे स्थान पर रहा।"
+    },
+    {
+     "subject": "करंट अफेयर्स: देश-दुनिया",
+     "hi": "वैश्विक आतंकवाद सूचकांक 2026 में सबसे प्रभावित देश कौन सा है?",
+     "en": "Which country is most affected in the Global Terrorism Index 2026?",
+     "options": [
+      "सीरिया | Syria",
+      "बुर्किना फ़ासो | Burkina Faso",
+      "पाकिस्तान | Pakistan",
+      "अफ़ग़ानिस्तान | Afghanistan"
+     ],
+     "answer": "C",
+     "explain": "भारत 13वें स्थान पर है।"
+    }
+   ]
+  }
+ ],
+ "study": [
+  {
+   "topic": "प्राचीन भारत",
+   "points": [
+    "सिंधु सभ्यता: हड़प्पा (दयाराम साहनी, 1921), मोहनजोदड़ो (राखालदास बनर्जी, 1922), लोथल में बंदरगाह, कालीबंगा में जुते खेत के निशान।",
+    "वेद चार हैं: ऋग्वेद सबसे पुराना, सामवेद संगीत से, यजुर्वेद यज्ञ से और अथर्ववेद रोग-उपचार से जुड़ा है।",
+    "बुद्ध: जन्म लुंबिनी, ज्ञान बोधगया, पहला उपदेश सारनाथ, महापरिनिर्वाण कुशीनगर।",
+    "बौद्ध संगीति: राजगृह (अजातशत्रु), वैशाली (कालाशोक), पाटलिपुत्र (अशोक), कुंडलवन (कनिष्क)।",
+    "वंशों का क्रम: हर्यंक, शिशुनाग, नंद, मौर्य, शुंग, कण्व।",
+    "अशोक: कलिंग युद्ध 261 ई.पू., वर्णन 13वें शिलालेख में। लिपि 1837 में जेम्स प्रिंसेप ने पढ़ी।",
+    "संवत: विक्रम 58 ई.पू., शक 78 ई., गुप्त 319 ई.।",
+    "गुप्त काल: समुद्रगुप्त की विजयें प्रयाग प्रशस्ति में, लेखक हरिषेण। फ़ाह्यान चंद्रगुप्त द्वितीय के समय आया।",
+    "हर्षवर्धन: ह्वेनसांग इसी समय आया। हर्ष को पुलकेशिन द्वितीय ने नर्मदा पर रोका।"
+   ]
+  },
+  {
+   "topic": "मध्यकालीन भारत",
+   "points": [
+    "दिल्ली सल्तनत का क्रम: गुलाम, खिलजी, तुगलक, सैयद, लोदी।",
+    "तराइन: 1191 में पृथ्वीराज जीते, 1192 में मुहम्मद गोरी।",
+    "अलाउद्दीन खिलजी: बाज़ार नियंत्रण। मुहम्मद बिन तुगलक: सांकेतिक मुद्रा और राजधानी बदलना।",
+    "पानीपत के युद्ध: 1526 (बाबर-इब्राहिम लोदी), 1556 (अकबर-हेमू), 1761 (अब्दाली-मराठा)।",
+    "शेरशाह: चौसा 1539, कन्नौज 1540, चाँदी का रुपया, ग्रैंड ट्रंक रोड, मकबरा सासाराम में।",
+    "अकबर: दीन-ए-इलाही 1582, टोडरमल का दहसाला, हल्दीघाटी 1576।",
+    "विजयनगर 1336 (हरिहर और बुक्का), बहमनी 1347 (हसन गंगू)।",
+    "शिवाजी: राज्याभिषेक 1674 रायगढ़, मंत्रिपरिषद अष्टप्रधान।"
+   ]
+  },
+  {
+   "topic": "आधुनिक भारत",
+   "points": [
+    "युद्ध: प्लासी 1757, वांडीवाश 1760, बक्सर 1764।",
+    "लगान व्यवस्था: स्थायी बंदोबस्त (कॉर्नवालिस, 1793), रैयतवाड़ी (मुनरो), महालवाड़ी (मैकेंज़ी)।",
+    "सुधार: ब्रह्म समाज 1828, सत्यशोधक समाज 1873, आर्य समाज 1875, रामकृष्ण मिशन 1897।",
+    "कांग्रेस अधिवेशन: बंबई 1885, सूरत 1907 (फूट), लखनऊ 1916 (मेल), लाहौर 1929 (पूर्ण स्वराज), कराची 1931।",
+    "गांधीजी: भारत वापसी 1915, चंपारण 1917, खेड़ा और अहमदाबाद 1918, असहयोग 1920, दांडी 1930, भारत छोड़ो 1942।",
+    "1919: रॉलेट एक्ट और 13 अप्रैल को जलियाँवाला बाग।",
+    "क्रांतिकारी: काकोरी 1925, असेंबली बम 1929, चटगाँव 1930।",
+    "आख़िरी दौर: क्रिप्स मिशन 1942, कैबिनेट मिशन 1946, माउंटबेटन योजना 3 जून 1947।"
+   ]
+  },
+  {
+   "topic": "बिहार का इतिहास",
+   "points": [
+    "मगध की राजधानी पहले राजगृह (गिरिव्रज), फिर उदायिन के समय पाटलिपुत्र।",
+    "विश्वविद्यालय: नालंदा (कुमारगुप्त प्रथम), विक्रमशिला (धर्मपाल), ओदंतपुरी (गोपाल)।",
+    "जैन धर्म: महावीर का जन्म कुंडग्राम, निर्वाण पावापुरी।",
+    "1857: पटना में पीर अली, जगदीशपुर में कुंवर सिंह, बाद में अमर सिंह।",
+    "1912 में बंगाल से अलग, 1936 में उड़ीसा अलग, 2000 में झारखंड अलग।",
+    "कांग्रेस अधिवेशन: बाँकीपुर 1912, गया 1922, रामगढ़ 1940।",
+    "चंपारण 1917: राजकुमार शुक्ल ने बुलाया, मुद्दा तिनकठिया नील खेती।",
+    "किसान सभा 1929: स्वामी सहजानंद। आज़ाद दस्ता 1942: जयप्रकाश नारायण।",
+    "संपूर्ण क्रांति: 5 जून 1974, गांधी मैदान।"
+   ]
+  },
+  {
+   "topic": "भारत का भूगोल",
+   "points": [
+    "कर्क रेखा 8 राज्यों से गुज़रती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा, मिज़ोरम।",
+    "पश्चिम की ओर बहने वाली नदियाँ: नर्मदा, तापी, साबरमती, माही, लूनी।",
+    "बाँध: भाखड़ा (सतलुज), हीराकुंड (महानदी), टिहरी (भागीरथी), सरदार सरोवर (नर्मदा), नागार्जुन सागर (कृष्णा)।",
+    "मिट्टी: जलोढ़ (धान-गेहूँ), काली (कपास), लाल, लैटेराइट (चाय, कॉफ़ी, काजू)।",
+    "दर्रे: नाथू ला (सिक्किम), शिपकी ला (हिमाचल), लिपुलेख (उत्तराखंड), ज़ोजिला (लद्दाख-कश्मीर)।",
+    "चोटियाँ: अनाइमुडी (दक्षिण भारत), गुरु शिखर (अरावली), धूपगढ़ (सतपुड़ा)।",
+    "उद्यान: काज़ीरंगा (गैंडा), गिर (शेर), कान्हा (बाघ), दाचीगाम (हंगुल)।"
+   ]
+  },
+  {
+   "topic": "बिहार का भूगोल",
+   "points": [
+    "38 ज़िले और 9 प्रमंडल। सबसे बड़ा पश्चिम चंपारण, सबसे छोटा शिवहर।",
+    "उत्तर से आने वाली नदियाँ: घाघरा, गंडक, बूढ़ी गंडक, बागमती, कमला, कोसी, महानंदा।",
+    "दक्षिण से आने वाली नदियाँ: कर्मनाशा, सोन, पुनपुन, फल्गु, किऊल।",
+    "अभयारण्य: वाल्मीकि (पश्चिम चंपारण), भीमबाँध (मुंगेर), कैमूर, राजगीर, विक्रमशिला डॉल्फ़िन (भागलपुर)।",
+    "काँवर झील (बेगूसराय) बिहार का पहला रामसर स्थल, 2020।",
+    "2011 जनगणना: घनत्व 1106, साक्षरता 61.8%, लिंगानुपात 918।",
+    "GI टैग: मिथिला मखाना, शाही लीची, जर्दालु आम, कतरनी चावल, मगही पान, सिलाव खाजा।"
+   ]
+  },
+  {
+   "topic": "राजव्यवस्था",
+   "points": [
+    "संविधान सभा: पहली बैठक 9 दिसंबर 1946, अपनाया 26 नवंबर 1949, लागू 26 जनवरी 1950।",
+    "भाग: नागरिकता II, मौलिक अधिकार III, नीति निदेशक IV, मौलिक कर्तव्य IVA।",
+    "अनुच्छेद: 14 समानता, 17 अस्पृश्यता, 19 स्वतंत्रता, 21 जीवन, 21A शिक्षा, 32 उपचार।",
+    "राष्ट्रपति: चुनाव 54, महाभियोग 61, क्षमादान 72, अध्यादेश 123।",
+    "आपातकाल: राष्ट्रीय 352, राज्य 356, वित्तीय 360। संशोधन 368।",
+    "संस्थाएँ: CAG 148, वित्त आयोग 280, लोक सेवा आयोग 315, चुनाव आयोग 324।",
+    "बड़े संशोधन: 42वाँ (1976), 44वाँ (1978), 52वाँ दल-बदल, 61वाँ वोट की उम्र, 73वाँ पंचायत, 74वाँ नगरपालिका, 86वाँ शिक्षा, 101वाँ GST।",
+    "बिहार: विधानसभा 243, विधान परिषद 75, लोकसभा 40, राज्यसभा 16।"
+   ]
+  },
+  {
+   "topic": "अर्थव्यवस्था",
+   "points": [
+    "RBI: स्थापना 1935, राष्ट्रीयकरण 1949। बैंक राष्ट्रीयकरण: 14 (1969) और 6 (1980)।",
+    "योजनाएँ: पहली कृषि, दूसरी भारी उद्योग (महालनोबिस), पाँचवीं गरीबी हटाओ।",
+    "नीति आयोग 1 जनवरी 2015 से, योजना आयोग की जगह।",
+    "रेपो: RBI बैंकों को कर्ज़ देता है। रिवर्स रेपो: बैंक RBI के पास पैसा रखते हैं।",
+    "राजकोषीय घाटा = कुल खर्च − उधार छोड़कर कुल आय। प्राथमिक घाटा = राजकोषीय घाटा − ब्याज।",
+    "NDP = GDP − मूल्यह्रास। GNP = GDP + विदेश से शुद्ध आय।",
+    "क्रांतियाँ: हरित (अनाज), श्वेत (दूध), नीली (मछली), पीली (तिलहन)।",
+    "रिपोर्ट: HDI (UNDP), विश्व आर्थिक परिदृश्य (IMF), वैश्विक जोखिम (WEF)।"
+   ]
+  },
+  {
+   "topic": "भौतिकी और रसायन",
+   "points": [
+    "मात्रक: बल न्यूटन, कार्य जूल, शक्ति वाट, दाब पास्कल, धारा ऐम्पियर, प्रतिरोध ओम।",
+    "लेंस: निकट दृष्टि में अवतल, दूर दृष्टि में उत्तल। गाड़ी का शीशा उत्तल, दाढ़ी बनाने का अवतल।",
+    "ध्वनि ठोस में सबसे तेज़, गैस में सबसे धीमी, निर्वात में नहीं चलती।",
+    "मिश्रधातु: पीतल (ताँबा + जस्ता), काँसा (ताँबा + टिन), सोल्डर (सीसा + टिन)।",
+    "अम्ल: नींबू साइट्रिक, दही लैक्टिक, इमली टार्टरिक, सिरका ऐसीटिक, चींटी का डंक फ़ॉर्मिक।",
+    "सोडा: खाने का NaHCO₃, धोने का Na₂CO₃·10H₂O।",
+    "परमाणु रिएक्टर: भारी पानी मंदक, कैडमियम या बोरॉन की छड़ नियंत्रक।",
+    "मापक यंत्र: बैरोमीटर दाब, हाइग्रोमीटर नमी, एनीमोमीटर हवा की गति।"
+   ]
+  },
+  {
+   "topic": "जीव विज्ञान",
+   "points": [
+    "विटामिन की कमी: A रतौंधी, B1 बेरीबेरी, C स्कर्वी, D रिकेट्स, K ख़ून का न जमना।",
+    "कोशिका: माइटोकॉन्ड्रिया ऊर्जा, राइबोसोम प्रोटीन, लाइसोसोम आत्मघाती थैली।",
+    "रक्त: O नेगेटिव सर्वदाता, AB पॉज़िटिव सर्वग्राही। लाल कणिकाएँ लगभग 120 दिन जीती हैं।",
+    "रोग और वाहक: मलेरिया मादा एनोफ़िलीज़, डेंगू एडीज़, कालाज़ार बालू मक्खी, फ़ाइलेरिया क्यूलेक्स।",
+    "जीवाणु से: टीबी, हैज़ा, टाइफ़ॉइड। विषाणु से: पोलियो, डेंगू, रेबीज़, एड्स।",
+    "पौधे: ज़ाइलम पानी ले जाता है, फ़्लोएम भोजन। क्लोरोफ़िल में मैग्नीशियम होता है।",
+    "खोज: पेनिसिलिन फ़्लेमिंग, चेचक का टीका जेनर, DNA संरचना वाटसन और क्रिक।"
+   ]
+  },
+  {
+   "topic": "विश्व भूगोल और पर्यावरण",
+   "points": [
+    "वायुमंडल की परतें नीचे से: क्षोभ, समताप (ओज़ोन), मध्य, आयन, बाह्य मंडल।",
+    "नहरें: पनामा (अटलांटिक-प्रशांत), स्वेज़ (भूमध्य-लाल सागर)।",
+    "समझौते: रामसर 1971 आर्द्रभूमि, मॉन्ट्रियल 1987 ओज़ोन, रियो 1992, क्योटो 1997, पेरिस 2015।",
+    "दिवस: जल 22 मार्च, पृथ्वी 22 अप्रैल, जैव विविधता 22 मई, पर्यावरण 5 जून, ओज़ोन 16 सितंबर।",
+    "कानून: वन्यजीव 1972, जल 1974, वन 1980, पर्यावरण 1986, जैव विविधता 2002, NGT 2010।",
+    "परियोजनाएँ: बाघ 1973, हाथी 1992।",
+    "चट्टानें: आग्नेय (ग्रेनाइट, बेसाल्ट), अवसादी (चूना पत्थर), रूपांतरित (संगमरमर, स्लेट)।"
+   ]
+  },
+  {
+   "topic": "गणित और तर्कशक्ति",
+   "points": [
+    "चाल: किमी/घंटा को 5/18 से गुणा करो तो मीटर/सेकंड मिलता है।",
+    "साधारण ब्याज = मूलधन × दर × समय / 100।",
+    "लाभ % = लाभ / क्रय मूल्य × 100।",
+    "काम: A दिन और B दिन लगें तो साथ में AB / (A + B) दिन।",
+    "पहली n संख्याओं का योग = n(n + 1) / 2, औसत = (n + 1) / 2।",
+    "घड़ी: कोण = |30 × घंटा − 5.5 × मिनट|।",
+    "पंक्ति: दाएँ से स्थान = कुल − बाएँ से स्थान + 1।",
+    "कैलेंडर: सामान्य साल में दिन 1 आगे बढ़ता है, लीप साल में 2।"
+   ]
+  },
+  {
+   "topic": "करंट अफेयर्स: बिहार",
+   "points": [
+    "सरकार: मुख्यमंत्री सम्राट चौधरी (15 अप्रैल 2026 से), उपमुख्यमंत्री विजय कुमार चौधरी और बिजेंद्र प्रसाद यादव, राज्यपाल सैयद अता हसनैन।",
+    "बजट 2026-27: लगभग ₹3.47 लाख करोड़, सबसे ज़्यादा शिक्षा पर, राजकोषीय घाटा GSDP का 3%।",
+    "पहली बार: नदी जोड़ बेलवा लिंक, म्यूनिसिपल बॉन्ड (पटना), महिला विश्वविद्यालय, राज्य खेल, महिला DGP प्रभार (प्रीता वर्मा)।",
+    "GI टैग 2026: बावन बूटी साड़ी (नालंदा), पत्थरकट्टी शिल्प (गया), पिड़िया चित्रकला (भोजपुर)।",
+    "पुल और सड़क: नीतीश सेतु (कच्ची दरगाह-बिदुपुर), NE-9 हाजीपुर से पूर्णिया 250 किमी।",
+    "बिजली: चौसा (बक्सर) 1,320 मेगावाट, पीरपैंती (भागलपुर) 4,800 मेगावाट, परमाणु प्रस्ताव शंभुगंज (बाँका)।",
+    "पानी: सोन समझौते में बिहार 5.75 MAF, झारखंड 2 MAF। सोन-फल्गु लिंक मंज़ूर।",
+    "पर्यावरण: 53 झरने (29 रोहतास में), झीलें 2,693 से घटकर 258, मुंगेर में 700 साल पुराना बरगद।",
+    "परीक्षा: 72वीं BPSC प्रीलिम्स अभी 17 जनवरी 2027 को तय है। तारीख़ BPSC की साइट पर देखती रहो।"
+   ]
+  },
+  {
+   "topic": "करंट अफेयर्स: देश-दुनिया",
+   "points": [
+    "नोबेल 2026: शांति नवी पिल्लै, साहित्य ऐन कार्सन, भौतिकी फ्रांसिस हाल्ज़ेन, रसायन कागान और सोआई, चिकित्सा डाइसेरोथ, हेगमैन और नागेल, अर्थशास्त्र हॉल और वुडफ़ोर्ड।",
+    "सम्मान: फाल्के अनंत नाग, 60वाँ ज्ञानपीठ आर. वैरामुत्तु, बुकर एम. जॉन हैरिसन, एबेल गेर्ड फ़ाल्टिंग्स।",
+    "खेल: फ़ीफ़ा स्पेन, पुरुष T20 भारत, महिला T20 ऑस्ट्रेलिया, IPL और WPL दोनों बेंगलुरु, रणजी जम्मू-कश्मीर।",
+    "भारत के पदक: एशियाई खेल 85 (21 स्वर्ण), राष्ट्रमंडल 39 (13 स्वर्ण), एशियाई पैरा 114 (30 स्वर्ण)।",
+    "सम्मेलन 2026: ब्रिक्स नई दिल्ली, SCO बिश्केक, G20 मियामी, आसियान मनीला, CICA बाकू।",
+    "नए पद: वायुसेना प्रमुख आशुतोष दीक्षित, DRDO जगन्नाथ नायक, अगले विदेश सचिव पवन कपूर, CJI सूर्यकांत।",
+    "बजट 2026-27: व्यय ₹53.5 लाख करोड़, राजकोषीय घाटा 4.3%, पूँजीगत व्यय ₹12.2 लाख करोड़, राज्यों का कर हिस्सा 41%।",
+    "अंतरिक्ष और रक्षा: EOS-05 (GSLV-F17), NVS-03 (GSLV-F18), प्रलय मिसाइल, HTT-40 का नाम अंकुर।",
+    "भारत की रैंक: भुखमरी 2026 में 100, प्रसन्नता 2026 में 116, प्रेस 2026 में 157, HDI 2025 में 130, नवाचार 2025 में 38।"
+   ]
+  }
+ ]
+}

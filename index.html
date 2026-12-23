@@ -1,214 +1,244 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="hi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>मरीन ड्राइव पे साथ-साथ</title>
-<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Hind:wght@400;600&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rashmi Loves Ashutosh Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
 <style>
-:root{--gold:#ffcf6b;--me:#4fd8c8;--her:#ff78aa;--ink:#f7efe2}
+:root{color-scheme:light;--paper:#fff;--desk:#e9edf5;--rose:#c2255c;--tint:#fde8f0;--line:#f0a9c3;--ink:#17204a;--soft:#56608a;--ok:#1b7a4b;--oktint:#e3f4ea}
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;overflow:hidden;background:#0a1428;color:var(--ink);font:16px/1.45 Hind,system-ui,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
-#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
-button{font:inherit;color:inherit;cursor:pointer}
-.hide{display:none!important}
-#hud{position:fixed;top:0;left:0;right:0;padding:calc(10px + env(safe-area-inset-top)) 12px 0;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:6px}
-#st{background:rgba(8,16,34,.78);border:1px solid #2c3a5c;border-radius:999px;padding:6px 16px;font-weight:600;font-size:15px;text-align:center;max-width:94vw}
-#bar{position:relative;width:min(320px,80vw);height:22px}
-#bar .ln{position:absolute;left:0;right:0;top:10px;height:3px;background:rgba(255,207,107,.35);border-radius:3px}
-#bar .d{position:absolute;top:4px;width:14px;height:14px;border-radius:50%;border:2px solid #fff;transform:translateX(-50%)}
-#bar small{position:absolute;top:-2px;font-size:11px;color:#c9d2e6}
-#dm{background:var(--me)}#dh{background:var(--her)}
-#hint{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom));left:0;right:0;display:flex;justify-content:space-between;padding:0 16px;font-size:13px;color:#c9d2e6;pointer-events:none;opacity:.85}
-#joy{position:fixed;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);pointer-events:none}
-#knob{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:rgba(255,207,107,.85)}
-.ov{position:fixed;inset:0;background:rgba(4,10,22,.8);display:grid;place-items:center;padding:20px;z-index:5;touch-action:auto}
-.box{background:#101a30;border:1px solid #2c3a5c;border-radius:22px;padding:24px 22px;max-width:420px;width:100%;text-align:center}
-.box h2{font:400 30px/1.15 "Tiro Devanagari Hindi",serif;color:var(--gold);margin:0 0 10px}
-.box p{margin:0 0 16px;font-size:17px;white-space:pre-line}
-.box button{min-height:52px;border-radius:14px;border:0;padding:0 18px;font-size:17px;font-weight:600;width:100%;margin-top:8px}
-#pA{background:var(--me);color:#06201d}#pR{background:var(--her);color:#2a0716}#cBtn{background:var(--gold);color:#221705}
-#cSign{color:#a7b1c6;font-size:15px;margin-top:-6px}
-#load{position:fixed;inset:0;display:grid;place-items:center;font-size:18px;color:var(--gold)}
+[hidden]{display:none!important}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 17px/1.55 Mukta,"Noto Sans Devanagari",sans-serif}
+h1,h2,h3,p{margin:0}
+h1{font-size:30px;line-height:1.2;font-weight:800;text-wrap:balance}
+h2{font-size:21px;line-height:1.3;font-weight:800}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.btn{background:var(--ink);color:#fff;border:0;padding:11px 22px;font-weight:600;border-radius:4px;min-height:46px}
+.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn:disabled{opacity:.5;cursor:default}
+.link{background:none;border:0;padding:8px 0;color:var(--rose);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.soft{color:var(--soft)}
+.sheet{background:var(--paper);border:1.5px solid var(--rose)}
+/* black timing marks printed on the edge of an OMR sheet */
+.marks{padding-left:34px;background:repeating-linear-gradient(var(--ink) 0 7px,transparent 7px 28px) 10px 18px/12px calc(100% - 36px) no-repeat var(--paper)}
+/* login */
+#login{min-height:100dvh;display:grid;place-items:center;padding:20px 16px}
+#login .sheet{width:100%;max-width:440px;padding-top:28px;padding-bottom:28px;padding-right:24px}
+#login form{display:grid;gap:16px;margin-top:22px}
+label span{display:block;font-weight:600;margin-bottom:4px}
+input{width:100%;height:48px;padding:0 12px;border:1.5px solid var(--line);border-radius:0;background:#fff}
+input:focus{border-color:var(--ink)}
+.err{color:var(--rose);font-weight:600}
+/* frame */
+header{background:var(--paper);border-bottom:1.5px solid var(--rose)}
+header>div,main{max-width:1120px;margin:auto;padding:0 16px}
+header>div{display:flex;justify-content:space-between;align-items:center;min-height:58px;gap:12px}
+header b{font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+nav{display:flex;align-self:stretch;gap:20px}nav button{background:none;border:0;border-bottom:4px solid transparent;border-top:4px solid transparent;padding:0 4px;font-weight:600;color:var(--soft)}
+nav [aria-current]{color:var(--ink);border-bottom-color:var(--rose)}.okt{color:var(--ok);font-weight:600}
+ul{margin:0 0 16px;padding-left:20px;display:grid;gap:9px}li::marker{color:var(--rose)}
+main{padding-top:28px;padding-bottom:110px}
+.stack{display:grid;gap:22px}
+.pad{padding:22px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.row.sp{justify-content:space-between}
+.notice{background:var(--tint);border-left:5px solid var(--rose);padding:12px 16px;overflow-wrap:anywhere}
+.notice.good{background:var(--oktint);border-color:var(--ok)}
+/* bubbles */
+.bub{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--rose);color:var(--rose);font:600 14px/1 Mukta,sans-serif;background:#fff;padding:0}
+.on>.bub,.bub.on{background:var(--ink);border-color:var(--ink);color:var(--ink)}
+.good>.bub,.bub.good{background:var(--ok);border-color:var(--ok);color:#fff}
+.bad>.bub,.bub.bad{background:var(--rose);border-color:var(--rose);color:#fff}
+/* test */
+.test{display:grid;grid-template-columns:minmax(0,1fr) 288px;gap:24px;align-items:start}
+.q{padding:22px;border-bottom:1px solid var(--line);scroll-margin-top:70px}
+.q:last-child{border:0}
+.q .hi{font:400 21px/1.5 "Tiro Devanagari Hindi",serif}
+.q .en{color:var(--soft);margin-top:2px}
+.q .top{display:grid;grid-template-columns:34px 1fr}
+.q .no{font-weight:800;font-size:19px;color:var(--rose);line-height:1.7}
+.opts{display:grid;gap:4px;margin:12px 0 0 24px}
+.opt{display:flex;gap:12px;align-items:center;text-align:left;background:none;border:0;padding:8px 10px;width:100%;min-height:48px;border-radius:4px}
+button.opt:hover{background:var(--tint)}
+.opt.on{background:#e8ebf6}.opt.good{background:var(--oktint)}.opt.bad{background:var(--tint)}
+.opt small{display:block;color:var(--soft);font-size:15px;line-height:1.3}
+.opt .tag{margin-left:auto;font-weight:600;font-size:15px;white-space:nowrap}
+.exp{margin:12px 0 0 34px;padding-left:14px;border-left:3px solid var(--ok)}
+.omr{position:sticky;top:16px;max-height:calc(100dvh - 32px);display:flex;flex-direction:column}
+.omr .grid{overflow:auto;padding:10px 12px 10px 0;flex:1}
+.omr .r{display:grid;grid-template-columns:34px repeat(5,30px);gap:7px;align-items:center;padding:4px 0}
+.omr .r:nth-child(5n){border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:4px}
+.omr .r>a{font-weight:600;color:var(--ink);text-align:right;padding-right:6px;text-decoration:none}
+.omr .foot{padding:12px 12px 16px 0;border-top:1.5px solid var(--rose);display:grid;gap:10px}
+.clock{font-size:30px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.clock.low{color:var(--rose)}
+.bar{display:none}
+@media(max-width:860px){
+ .test{grid-template-columns:minmax(0,1fr)}
+ .omr{position:fixed;inset:auto 0 66px;max-height:70dvh;z-index:5;display:none;border-width:1.5px 0 0;box-shadow:0 -12px 40px #17204a40}
+ .omr.open{display:flex}.omr .foot{display:none}.omr .grid{margin:auto;padding-bottom:20px}
+ .bar{display:flex;position:fixed;inset:auto 0 0;background:var(--paper);border-top:1.5px solid var(--rose);padding:9px 16px;height:66px;align-items:center;justify-content:space-between;gap:10px;z-index:6}
+ .bar .clock{font-size:23px;min-width:66px}.bar .btn{padding:8px 13px}
+ .q{padding:20px 14px}.opts{margin-left:0}.pad{padding:18px 16px}.exp{margin-left:0}
+}
+/* results */
+.score{font-size:64px;font-weight:800;line-height:1}
+.score small{font-size:24px;color:var(--soft)}
+.mini{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 8px;max-width:370px}
+.paper{display:grid;grid-template-columns:30px 1fr auto;gap:12px;align-items:center;min-height:52px;border-top:1px solid var(--line);padding:6px 0}
+.paper .on2{background:var(--ink);border-color:var(--ink);color:#fff}
+.lock{color:var(--soft)}.lock .bub{border-color:var(--line);color:var(--soft)}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:13px 0;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary b{white-space:nowrap}
+dialog{border:1.5px solid var(--rose);padding:24px;max-width:420px;width:calc(100% - 32px);color:inherit}
+dialog::backdrop{background:#17204a99}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.bub{transition:background .12s}}
 </style>
 </head>
 <body>
-<div id="load">मरीन ड्राइव लोड हो रहा है…</div>
-<canvas id="c"></canvas>
-<div id="hud">
-  <div id="st">साथी से जुड़ रहे हैं…</div>
-  <div id="bar"><div class="ln"></div><small style="left:0">नरीमन पॉइंट</small><small style="right:0">चौपाटी</small><div class="d" id="dh" style="left:0"></div><div class="d" id="dm" style="left:0"></div></div>
-</div>
-<div id="hint"><span>← बाएँ तरफ़ उंगली रखकर चलो</span><span>दाएँ तरफ़ खींचकर घूमो →</span></div>
-<div id="joy" class="hide"><div id="knob"></div></div>
-
-<div id="pick" class="ov">
-  <div class="box">
-    <h2>तुम कौन हो?</h2>
-    <p>अपना नाम चुनो, फिर दोनों साथ घूमेंगे</p>
-    <button id="pA" type="button">मैं आशुतोष हूँ</button>
-    <button id="pR" type="button">मैं रश्मि हूँ</button>
-  </div>
-</div>
-<div id="card" class="ov hide">
-  <div class="box">
-    <h2 id="cT"></h2>
-    <p id="cB"></p>
-    <p id="cSign" class="hide">— आशुतोष</p>
-    <button id="cBtn" type="button">आगे चलें</button>
-  </div>
-</div>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/mqtt@5.10.1/dist/mqtt.min.js"></script>
+<div id="app"></div>
+<dialog id="dlg"></dialog>
 <script>
-{
-const $=i=>document.getElementById(i);
-if(!window.THREE){$('load').textContent='3D लोड नहीं हुआ — इंटरनेट चेक करके पेज दोबारा खोलो';throw 0}
-const NAME={ashu:'आशुतोष',risu:'रश्मि'};
-const POEM='रूठी हो तुम तो, दिन भी अधूरा लगता है,\nतुम्हारी हँसी बिना, हर रंग फीका लगता है।\nमाफ़ कर दो रश्मि, अब और न सताऊँगा,\nएक मुस्कान दे दो, बस उसी पे जी जाऊँगा।';
-const END=-495;
-const CP=[
- {x:3,z:-120,n:'कटिंग चाय',t:'पहली चाय साथ में',m:'दो कटिंग चाय, एक तुम्हारी, एक मेरी।\nगरम है, फूँक मार के पीना।'},
- {x:-3.5,z:-250,n:'समंदर किनारे',t:'थोड़ा बैठते हैं',m:'ये लहरें गिनो,\nमैं तब तक तुम्हें देखता हूँ।'},
- {x:3,z:-370,n:'भुट्टे वाला',t:'नींबू-मिर्च वाला भुट्टा',m:'आधा तुम्हारा, आधा मेरा।\nपर बड़ा वाला हिस्सा तुम ही लेना।'},
- {x:0,z:-492,n:'गिरगाँव चौपाटी',t:'हम पहुँच गए',m:POEM,end:1}
-];
+"use strict";
+const QUESTIONS="questions.json", L="ABCDE";
 
-// ---------- renderer / scene ----------
-const cv=$('c');
-const R=new THREE.WebGLRenderer({canvas:cv,antialias:true});
-R.setPixelRatio(Math.min(devicePixelRatio,1.75));
-R.outputEncoding=THREE.sRGBEncoding;
-const S=new THREE.Scene();
-S.background=new THREE.Color(0x0b1730);
-S.fog=new THREE.Fog(0x0b1730,35,230);
-const cam=new THREE.PerspectiveCamera(60,1,.1,900);
-function resize(){R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()}
-addEventListener('resize',resize);resize();
+/* ---------- छोटे helper ---------- */
+const $=s=>document.querySelector(s), app=$("#app"), dlg=$("#dlg");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const mem={get(k,d=null){try{return JSON.parse(localStorage.getItem("rt_"+k))??d}catch{return d}},
+ set(k,v){try{v===null?localStorage.removeItem("rt_"+k):localStorage.setItem("rt_"+k,JSON.stringify(v))}catch{}}};
+const num=n=>String(Math.round(n*100)/100);
+const mmss=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
+const opt=o=>{if(o&&typeof o=="object")return{hi:o.hi||o.en,en:o.hi?o.en:""};const [h,...e]=String(o).split("|");return{hi:h.trim(),en:e.join("|").trim()}};
+const optHtml=o=>{o=opt(o);return `<span>${esc(o.hi)}${o.en&&o.en!==o.hi?`<small lang="en">${esc(o.en)}</small>`:""}</span>`};
+let user="", papers=[], study=[], isDone=[], pass=75, problems=[], tick=null;
 
-S.add(new THREE.HemisphereLight(0x5068a8,0x141018,.75));
-const moonL=new THREE.DirectionalLight(0xb8c8ff,.55);moonL.position.set(-80,90,-60);S.add(moonL);
-S.add(new THREE.AmbientLight(0x8890b0,.35));const camL=new THREE.PointLight(0xfff0e0,.75,14,1.2);S.add(camL);
-const warm=new THREE.PointLight(0xffb866,.7,24,1.6);S.add(warm);
-
-const M=(c,o={})=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:.85},o));
-const box=(w,h,d,m,x,y,z,p)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.position.set(x,y,z);(p||S).add(o);return o};
-
-function canvasTex(w,h,draw){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return t}
-function glowTex(col){return canvasTex(64,64,(g)=>{const r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,col);r.addColorStop(.25,col.replace('1)','.5)'));r.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=r;g.fillRect(0,0,64,64)})}
-const lampGlow=new THREE.SpriteMaterial({map:glowTex('rgba(255,214,140,1)'),blending:THREE.AdditiveBlending,depthWrite:false,transparent:true});
-function label(text,color,sc){const t=canvasTex(512,128,(g,w,h)=>{g.font='600 58px Hind, "Noto Sans Devanagari", sans-serif';g.textAlign='center';g.textBaseline='middle';g.lineWidth=12;g.strokeStyle='rgba(8,14,30,.85)';g.strokeText(text,w/2,h/2);g.fillStyle=color;g.fillText(text,w/2,h/2)});const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,transparent:true,depthWrite:false}));s.scale.set(sc*4,sc,1);return s}
-
-// sky
-{const g=new THREE.BufferGeometry(),a=[];for(let i=0;i<700;i++){const th=Math.random()*Math.PI*2,ph=Math.random()*1.3;a.push(Math.cos(th)*Math.cos(ph)*500,Math.sin(ph)*500+20,Math.sin(th)*Math.cos(ph)*500-250)}g.setAttribute('position',new THREE.Float32BufferAttribute(a,3));S.add(new THREE.Points(g,new THREE.PointsMaterial({color:0xffffff,size:1.4,sizeAttenuation:false,fog:false})))}
-{const moon=new THREE.Mesh(new THREE.SphereGeometry(14,24,16),new THREE.MeshBasicMaterial({color:0xfff2d2,fog:false}));moon.position.set(-260,120,-330);S.add(moon);const mg=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex('rgba(255,240,200,1)'),blending:THREE.AdditiveBlending,fog:false,depthWrite:false}));mg.scale.set(110,110,1);mg.position.copy(moon.position);S.add(mg)}
-
-// sea
-const seaG=new THREE.PlaneGeometry(420,760,48,150);seaG.rotateX(-Math.PI/2);seaG.translate(-217,-1.4,-250);
-const seaP=seaG.attributes.position, seaBase=Float32Array.from(seaP.array);
-const sea=new THREE.Mesh(seaG,M(0x123a6b,{roughness:.35,metalness:.2,flatShading:true}));S.add(sea);
-// promenade, wall, tetrapods
-box(12,.3,540,M(0x4a4e58),0,-.15,-245);
-box(.9,1,540,M(0x8a8d95),-6.45,.35,-245);
-{const tg=new THREE.IcosahedronGeometry(.95,0),im=new THREE.InstancedMesh(tg,M(0x5b5d63,{flatShading:true}),260),o=new THREE.Object3D();for(let i=0;i<260;i++){o.position.set(-7.6-Math.random()*3.6,-.6+Math.random()*.5,8-Math.random()*530);o.rotation.set(Math.random()*3,Math.random()*3,Math.random()*3);o.updateMatrix();im.setMatrixAt(i,o.matrix)}S.add(im)}
-// road + dashes + footpath
-box(14,.2,540,M(0x23262f),13,-.2,-245);
-{const im=new THREE.InstancedMesh(new THREE.BoxGeometry(.25,.02,3),new THREE.MeshBasicMaterial({color:0xd9d9d9}),90),o=new THREE.Object3D();for(let i=0;i<90;i++){o.position.set(13,-.08,8-i*6);o.updateMatrix();im.setMatrixAt(i,o.matrix)}S.add(im)}
-box(5,.35,540,M(0x5d606a),22.5,-.1,-245);
-// buildings
-const winTex=canvasTex(64,128,(g)=>{g.fillStyle='#000';g.fillRect(0,0,64,128);for(let y=4;y<128;y+=12)for(let x=4;x<64;x+=10)if(Math.random()<.45){g.fillStyle=Math.random()<.8?'#ffd48a':'#cfe3ff';g.fillRect(x,y,6,7)}});
-winTex.wrapS=winTex.wrapT=THREE.RepeatWrapping;
-for(let z=10;z>-540;){const w=10+Math.random()*7,h=14+Math.random()*34,d=12+Math.random()*6;const t=winTex.clone();t.needsUpdate=true;t.repeat.set(w/8,h/14);const cols=[0x2a2f3d,0x33303a,0x2c3440,0x3a3530];const b=box(d,h,w,M(cols[Math.floor(Math.random()*4)],{emissive:0xffffff,emissiveMap:t,emissiveIntensity:.9}),25+d/2,h/2,z-w/2);z-=w+1.5}
-// lamps (Queen's necklace)
-{const pole=M(0x3c4150,{metalness:.5}),bulbM=new THREE.MeshBasicMaterial({color:0xffe6b0});for(let z=4;z>-530;z-=18){box(.16,7,.16,pole,6.3,3.5,z);box(1.6,.12,.12,pole,7.05,6.95,z);const b=new THREE.Mesh(new THREE.SphereGeometry(.2,10,8),bulbM);b.position.set(7.8,6.8,z);S.add(b);const s=new THREE.Sprite(lampGlow);s.scale.set(3.6,3.6,1);s.position.copy(b.position);S.add(s)}}
-// cars
-const cars=[];{const cc=[0xc0392b,0xf1c40f,0x2c3e50,0xecf0f1,0x16a085];for(let i=0;i<6;i++){const g=new THREE.Group();box(1.8,.7,3.8,M(cc[i%5],{roughness:.4,metalness:.4}),0,.55,0,g);box(1.6,.55,2,M(0x1b2230,{roughness:.2}),0,1.15,.2,g);const hl=new THREE.MeshBasicMaterial({color:i<3?0xfff6d8:0xff3030});box(.35,.18,.05,hl,-.6,.6,-1.93,g);box(.35,.18,.05,hl,.6,.6,-1.93,g);const dir=i<3?-1:1;g.position.set(i<3?10:16,0,-Math.random()*520);g.rotation.y=dir<0?0:Math.PI;g.userData={dir,sp:9+Math.random()*7};S.add(g);cars.push(g)}}
-
-// checkpoint props
-{const wood=M(0x8b3a1a),tin=M(0xb0b6c0,{metalness:.6,roughness:.4}),glowO=new THREE.MeshBasicMaterial({color:0xff7a2a});
- const cart=(z,glow)=>{box(1.8,.9,1,wood,4.4,.65,z);box(2.1,.08,1.3,M(0xd35400),4.4,2.1,z);box(.08,1.2,.08,tin,3.5,1.5,z-.5);box(.08,1.2,.08,tin,5.3,1.5,z+.5);if(glow)box(1,.12,.6,glowO,4.4,1.16,z);else{const k=new THREE.Mesh(new THREE.CylinderGeometry(.18,.22,.35,12),tin);k.position.set(4.1,1.28,z);S.add(k)}const s=new THREE.Sprite(lampGlow);s.scale.set(3,3,1);s.position.set(4.4,1.9,z);S.add(s)};
- cart(-120,0);cart(-370,1);
- const bm=M(0x7a5230);box(2.2,.1,.6,bm,-4.6,.55,-250);box(2.2,.5,.08,bm,-4.6,.85,-250.3);for(const dx of[-1,1])box(.1,.5,.5,M(0x333333),-4.6+dx,.3,-250);
- box(14,.25,30,M(0xc9a46a),0,-.1,-505);
- const arch=M(0xffffff,{emissive:0x553311});box(.5,5,.5,arch,-5,2.5,-488);box(.5,5,.5,arch,5,2.5,-488);
- const sign=new THREE.Mesh(new THREE.PlaneGeometry(10.5,1.6),new THREE.MeshBasicMaterial({map:canvasTex(1024,160,(g,w,h)=>{g.fillStyle='#b3123f';g.fillRect(0,0,w,h);g.font='600 92px Hind, sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillStyle='#fff';g.fillText('गिरगाँव चौपाटी',w/2,h/2+6)})}));sign.position.set(0,5.4,-488);sign.rotation.y=0;S.add(sign);
- const sign2=sign.clone();sign2.rotation.y=Math.PI;sign2.position.z=-488.02;S.add(sign2);
- for(const c of CP){const l=label(c.n,'#ffcf6b',.9);l.position.set(c.x,c.end?7:3.4,c.z);S.add(l)}
+/* ---------- सवालों की फ़ाइल ---------- */
+async function loadPapers(){
+ papers=[];problems=[];let text;
+ try{const r=await fetch(QUESTIONS+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;text=await r.text()}
+ catch{problems.push(location.protocol=="file:"?"पेज सीधे फ़ाइल से खुला है। GitHub Pages पर डालकर खोलो, तब सवाल दिखेंगे।":QUESTIONS+" नहीं मिली। देखो कि वह index.html के साथ उसी फ़ोल्डर में है।");return}
+ let j;try{j=JSON.parse(text)}catch(e){problems.push(QUESTIONS+" में लिखने की गलती है: "+e.message);return}
+ study=Array.isArray(j.study)?j.study:[];pass=+j.passPercent||75;isDone=Object.entries(j.isDone||{}).filter(([,v])=>v===true||+v===1).map(([k])=>parseInt(k.replace(/\D/g,"")));
+ const list=Array.isArray(j)?j:j.papers||(j.questions?[j]:[]);
+ if(!list.length)problems.push(QUESTIONS+" में कोई पेपर नहीं है।");
+ const ids=new Set;
+ list.forEach((p,i)=>{
+  const bad=[],w=p.title||"पेपर "+(i+1);
+  if(!p.id)bad.push("id नहीं है");else if(ids.has(p.id))bad.push(`id "${p.id}" दो बार है`);ids.add(p.id);
+  if(!Array.isArray(p.questions)||!p.questions.length)bad.push("questions खाली है");
+  else p.questions.forEach((q,n)=>{
+   if(!q.hi&&!q.en)bad.push(`सवाल ${n+1}: सवाल नहीं लिखा`);
+   if(!Array.isArray(q.options)||q.options.length<2||q.options.length>4)bad.push(`सवाल ${n+1}: 2 से 4 विकल्प चाहिए`);
+   else{q.answer=String(q.answer||"").trim().toUpperCase();const k=L.indexOf(q.answer);if(q.answer.length!=1||k<0||k>=q.options.length)bad.push(`सवाल ${n+1}: answer सही नहीं है`)}
+  });
+  if(bad.length)problems.push(w+": "+bad.join("; "));
+  else{
+   const f=String(p.negative??"1/3").split("/");p.neg=Math.abs(+f[0]/(+f[1]||1))||0;
+   p.minutes=+p.minutes>0?+p.minutes:Math.ceil(p.questions.length*.8);p.title=w;papers.push(p)}
+ });
 }
 
-// ---------- cartoon people ----------
-function person(o){
- const g=new THREE.Group(),skin=M(o.skin),u={};
- const legGeo=new THREE.CylinderGeometry(.11,.09,.8,10);legGeo.translate(0,-.4,0);
- const shoe=M(0x1c1c22);
- for(const s of[-1,1]){const l=new THREE.Mesh(legGeo,M(o.pants));l.position.set(.13*s,.86,0);box(.17,.1,.3,shoe,0,-.8,.05,l);g.add(l);u[s<0?'lL':'lR']=l}
- const body=new THREE.Group();g.add(body);u.body=body;
- if(o.girl){const k=new THREE.Mesh(new THREE.CylinderGeometry(.2,.42,1,14),M(o.shirt));k.position.y=1.03;body.add(k);
-   const dup=new THREE.Mesh(new THREE.TorusGeometry(.26,.05,6,16,Math.PI),M(o.dupatta));dup.rotation.set(Math.PI/2+.5,0,Math.PI);dup.position.set(0,1.42,.02);body.add(dup)}
- else{box(.5,.62,.28,M(o.shirt),0,1.2,0,body);box(.52,.1,.3,M(o.pants),0,.92,0,body)}
- const armGeo=new THREE.CylinderGeometry(.07,.06,.6,8);armGeo.translate(0,-.3,0);
- for(const s of[-1,1]){const a=new THREE.Mesh(armGeo,M(o.sleeve||o.shirt));a.position.set(.31*s,1.47,0);a.rotation.z=.08*s;const h=new THREE.Mesh(new THREE.SphereGeometry(.075,8,6),skin);h.position.y=-.63;a.add(h);body.add(a);u[s<0?'aL':'aR']=a}
- // big cartoon head
- const head=new THREE.Group();head.position.y=1.86;body.add(head);
- box(.12,.14,.12,skin,0,-.2,0,head);
- const hd=new THREE.Mesh(new THREE.SphereGeometry(.3,24,18),skin);hd.scale.set(1,1.04,.95);head.add(hd);
- const white=new THREE.MeshBasicMaterial({color:0xffffff}),black=new THREE.MeshBasicMaterial({color:0x15110f}),shine=new THREE.MeshBasicMaterial({color:0xffffff});
- for(const s of[-1,1]){const e=new THREE.Mesh(new THREE.SphereGeometry(.07,12,10),white);e.scale.set(1,1.15,.5);e.position.set(.11*s,.03,.27);head.add(e);const p=new THREE.Mesh(new THREE.SphereGeometry(.045,10,8),black);p.scale.set(1,1.1,.5);p.position.set(.11*s,.02,.3);head.add(p);const sh=new THREE.Mesh(new THREE.SphereGeometry(.014,6,4),shine);sh.position.set(.11*s+.015,.045,.318);head.add(sh);
-   const br=box(.1,.022,.02,M(o.hair),.11*s,.14,.28,head);br.rotation.z=-.15*s;
-   if(o.girl){const bl=new THREE.Mesh(new THREE.CircleGeometry(.045,12),new THREE.MeshBasicMaterial({color:0xff8fa8,transparent:true,opacity:.75}));bl.position.set(.17*s,-.07,.262);bl.rotation.y=.5*s;head.add(bl);
-     const lash=box(.08,.015,.015,black,.11*s+.02*s,.105,.29,head);lash.rotation.z=-.4*s}}
- const sm=new THREE.Mesh(new THREE.TorusGeometry(.065,.014,6,14,Math.PI),new THREE.MeshBasicMaterial({color:o.girl?0xc0304a:0x5a2a1e}));sm.rotation.z=Math.PI;sm.position.set(0,-.1,.275);head.add(sm);
- const nose=new THREE.Mesh(new THREE.SphereGeometry(.03,8,6),skin);nose.position.set(0,-.03,.29);head.add(nose);
- const hairM=M(o.hair,{roughness:.6});
- const cap=new THREE.Mesh(new THREE.SphereGeometry(.315,24,14,0,Math.PI*2,0,Math.PI*.52),hairM);cap.rotation.x=-.25;cap.position.y=.02;head.add(cap);
- if(o.girl){box(.5,.62,.14,hairM,0,-.22,-.2,head);const br=new THREE.Mesh(new THREE.CylinderGeometry(.07,.03,.7,8),hairM);br.position.set(0,-.62,-.26);head.add(br);
-   const bindi=new THREE.Mesh(new THREE.CircleGeometry(.022,10),new THREE.MeshBasicMaterial({color:0xd0102a}));bindi.position.set(0,.135,.292);head.add(bindi);
-   for(const s of[-1,1]){const er=new THREE.Mesh(new THREE.SphereGeometry(.028,8,6),M(0xffcc44,{metalness:.8,roughness:.3}));er.position.set(.3*s,-.1,0);head.add(er)}}
- else{for(let i=0;i<5;i++){const sp=new THREE.Mesh(new THREE.ConeGeometry(.07,.16,6),hairM);sp.position.set(-.16+i*.08,.3,.12);sp.rotation.x=.6;head.add(sp)}
-   const mu=box(.16,.03,.03,hairM,0,-.06,.288,head)}
- u.head=head;u.ph=0;u.sw=0;g.userData=u;return g}
+/* ---------- नाम ---------- */
+function welcome(){
+ app.innerHTML=`<div id="login"><div class="sheet marks"><h1>Rashmi Loves Ashutosh Test</h1><p class="soft">BPSC की तैयारी, एक के बाद एक पेपर</p>
+ <form><label><span>अपना नाम लिखो</span><input name="u" autocomplete="given-name" maxlength="40" required value="${esc(mem.get("name",""))}"></label><button class="btn">शुरू करो</button></form></div></div>`;
+ $("form").onsubmit=e=>{e.preventDefault();const n=e.target.u.value.trim();if(!n)return;mem.set("name",n);enter(n)};
+}
+async function enter(n){user=n;try{sessionStorage.setItem("rt_in","1")}catch{}frame('<p class="soft">खुल रहा है…</p>');await loadPapers();home()}
+function frame(html,tab=""){
+ clearInterval(tick);document.onvisibilitychange=null;
+ app.innerHTML=`<header><div><b>${esc(user)}</b>${tab?`<nav><button data-t="home" ${tab=="home"?'aria-current="page"':""}>टेस्ट</button><button data-t="notes" ${tab=="notes"?'aria-current="page"':""}>पढ़ाई</button></nav>`:""}</div></header><main>${html}</main>`;
+ app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>b.dataset.t=="home"?home():notes());scrollTo(0,0);
+}
 
-function anim(p,moving,dt){const u=p.userData;u.sw+=((moving?1:0)-u.sw)*Math.min(1,dt*8);if(moving)u.ph+=dt*9.5;const s=Math.sin(u.ph)*.65*u.sw;u.lL.rotation.x=s;u.lR.rotation.x=-s;u.aL.rotation.x=-s*.8;u.aR.rotation.x=s*.8;u.body.position.y=Math.abs(Math.cos(u.ph))*.05*u.sw;u.head.rotation.y=Math.sin(performance.now()/1400)*.12*(1-u.sw)}
+/* ---------- पेपर की सूची ---------- */
+// अगला पेपर तभी खुलता है जब पिछला पास हो जाए, या questions.json के isDone में उसके आगे 1 लिखा हो।
+const last=p=>mem.get("mine",[]).filter(m=>m.paperId===p.id).at(-1);
+const pct=r=>Math.max(0,r.score/r.total*100);
+const passed=p=>{const r=last(p);return isDone.includes(papers.indexOf(p)+1)||!!r&&pct(r)>=pass};
+const nextPaper=()=>papers.find(p=>!passed(p));
+function home(){
+ const next=nextPaper(),run=mem.get("run"),ok=papers.filter(passed),fail=next&&last(next);
+ frame(`<div class="stack">${problems.map(x=>`<p class="notice">${esc(x)}</p>`).join("")}
+ ${next?`<section class="sheet marks"><div class="pad stack" style="gap:14px"><h1>${esc(next.title)}</h1><p>${next.questions.length} सवाल, ${next.minutes} मिनट। सही जवाब पर 1 अंक मिलेगा, गलत पर ${next.neg?num(next.neg)+" अंक कटेगा":"कुछ नहीं कटेगा"}। जवाब न आता हो तो E भरो।</p>
+ <p>${fail?`पिछली बार ${num(pct(fail))}% आए थे। `:""}अगला पेपर खोलने के लिए ${pass}% चाहिए।</p><div><button class="btn" id="go">${run?.paper===next.id?"टेस्ट जारी रखो":fail?"रीटेस्ट दो":"टेस्ट शुरू करो"}</button></div></div></section>`
+ :papers.length?'<section class="sheet marks"><div class="pad"><h1>सारे पेपर पूरे हो गए</h1><p style="margin-top:8px">नए पेपर आते ही यहाँ दिखेंगे।</p></div></section>':""}
+ ${papers.length?`<section class="sheet pad"><h2>सारे टेस्ट</h2><p class="soft" style="margin-bottom:10px">${papers.length} में से ${ok.length} पूरे</p>
+ ${papers.map((p,i)=>{const r=last(p);return `<div class="paper ${r||passed(p)||p===next?"":"lock"}"><span class="bub ${passed(p)?"on2":""}">${i+1}</span><span>${esc(p.title)}</span>${r?`<button class="link" data-r="${i}">${num(r.score)} / ${r.total}</button>`:`<span class="soft">${passed(p)?"पूरा":p===next?"अब इसकी बारी":"बंद है"}</span>`}</div>`}).join("")}</section>`:""}</div>`,"home");
+ if(next)$("#go").onclick=()=>start(next);
+ app.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>result(papers[b.dataset.r],last(papers[b.dataset.r])));
+}
 
-const P={
- ashu:person({skin:0xc68b5e,hair:0x1a1210,shirt:0x2bb3a3,pants:0x27354f}),
- risu:person({girl:1,skin:0xd9a07a,hair:0x120c0a,shirt:0xe8457c,sleeve:0xe8457c,pants:0xf3d7c4,dupatta:0xffd34d})
-};
-for(const k in P){P[k].position.set(k==='ashu'?.8:-.8,0,2);P[k].rotation.y=Math.PI;S.add(P[k]);const l=label(NAME[k],k==='ashu'?'#4fd8c8':'#ff78aa',.42);l.position.y=2.55;P[k].add(l)}
-const heart=new THREE.Sprite(new THREE.SpriteMaterial({map:canvasTex(128,128,(g)=>{g.fillStyle='#ff3d7f';g.beginPath();g.moveTo(64,112);g.bezierCurveTo(-20,50,30,-10,64,34);g.bezierCurveTo(98,-10,148,50,64,112);g.fill()}),transparent:true,depthWrite:false}));heart.scale.set(.55,.55,1);heart.visible=false;S.add(heart);
+/* ---------- पढ़ाई ---------- */
+function notes(topic){
+ frame(`<div class="stack"><div><h1>टॉपिक के नोट्स</h1><p class="soft">टॉपिक पर दबाओ और टेस्ट से पहले दोहरा लो</p></div><section class="sheet pad" style="padding-top:4px;padding-bottom:4px">${study.map((t,i)=>`<details ${t.topic===topic?"open":""} ${i?"":'style="border:0"'}><summary><b style="white-space:normal">${esc(t.topic)}</b><span class="soft">${t.points.length} बिंदु</span></summary><ul>${t.points.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`).join("")||"<p>नोट्स नहीं मिले।</p>"}</section></div>`,"notes");
+ if(topic)$("details[open]")?.scrollIntoView();
+}
 
-// ---------- state ----------
-let me=null,other=null,peerOn=false,lastSeen=-1e9,peerT=null,peerMv=false,seen={},cardOpen=false,client=null,connected=false,failed=false;
-let yaw=0,camPos=new THREE.Vector3(0,4,10);
-const g=(f,m)=>other==='risu'?f:m;
-function save(){try{const p=P[me].position;localStorage.setItem('md3-'+me,JSON.stringify({x:p.x,z:p.z,r:P[me].rotation.y,seen}))}catch(e){}}
-function load(){try{const s=JSON.parse(localStorage.getItem('md3-'+me)||'{}');if(Number.isFinite(s.x)){P[me].position.set(s.x,0,s.z);P[me].rotation.y=s.r||Math.PI}seen=s.seen||{}}catch(e){}}
+/* ---------- टेस्ट ---------- */
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+// हर बार सवाल और विकल्प नए क्रम में। order = [सवाल नंबर, विकल्पों का क्रम]
+const newOrder=p=>shuf(p.questions.map((q,i)=>[i,shuf(q.options.map((_,k)=>k))]));
+const arrange=(p,order)=>order.map(([i,o])=>{const q=p.questions[i];return{...q,options:o.map(k=>q.options[k]),answer:L[o.indexOf(L.indexOf(q.answer))]}});
+function start(p){
+ if(p!==nextPaper())return home();
+ let run=mem.get("run");
+ if(!run||run.paper!==p.id||run.ans.length!==p.questions.length){run={paper:p.id,order:newOrder(p),ans:Array(p.questions.length).fill(""),begin:Date.now(),end:Date.now()+p.minutes*6e4};mem.set("run",run)}
+ const Q=arrange(p,run.order),letters=q=>[...L.slice(0,q.options.length),"E"];
+ frame(`<h1 style="margin-bottom:18px">${esc(p.title)}</h1><div class="test"><div class="sheet">${Q.map((q,i)=>`<section class="q" id="q${i}">${qHead(q,i)}
+ <div class="opts" role="group" aria-label="सवाल ${i+1} के विकल्प">${letters(q).map((l,k)=>`<button class="opt" data-i="${i}" data-l="${l}" aria-pressed="false"><span class="bub" aria-hidden="true">${l}</span>${l=="E"?optHtml("प्रयास नहीं किया|Not attempted"):optHtml(q.options[k])}</button>`).join("")}</div></section>`).join("")}</div>
+ <aside class="sheet marks omr" aria-label="OMR शीट"><div class="grid">${Q.map((q,i)=>`<div class="r"><a href="#q${i}">${i+1}</a>${[...L].map(l=>letters(q).includes(l)?`<button class="bub" data-i="${i}" data-l="${l}" aria-label="सवाल ${i+1}, ${l}" aria-pressed="false">${l}</button>`:"<span></span>").join("")}</div>`).join("")}</div>
+ <div class="foot"><div class="row sp"><span class="clock"></span><span class="cnt"></span></div><button class="btn sub-btn">जमा करो</button></div></aside></div>
+ <div class="bar"><span class="clock"></span><button class="btn alt" id="omr" aria-expanded="false">OMR <span class="cnt"></span></button><button class="btn sub-btn">जमा करो</button></div>`);
+ const total=p.questions.length;
+ const paint=()=>{app.querySelectorAll("[data-l]").forEach(b=>{const on=run.ans[b.dataset.i]===b.dataset.l;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});
+  app.querySelectorAll(".cnt").forEach(c=>c.textContent=run.ans.filter(Boolean).length+"/"+total)};
+ app.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{const i=b.dataset.i;run.ans[i]=run.ans[i]===b.dataset.l?"":b.dataset.l;mem.set("run",run);paint()});
+ const omr=$(".omr"),ob=$("#omr"),tog=o=>{omr.classList.toggle("open",o);ob.setAttribute("aria-expanded",omr.classList.contains("open"))};
+ ob.onclick=()=>tog();omr.querySelectorAll("a").forEach(a=>a.onclick=e=>{e.preventDefault();tog(false);$(a.getAttribute("href")).scrollIntoView()});
+ let over=false;const end=()=>{if(over)return;over=true;clearInterval(tick);if(dlg.open)dlg.close();finish(p,run)};
+ app.querySelectorAll(".sub-btn").forEach(b=>b.onclick=()=>{const left=run.ans.filter(a=>!a).length;
+  dlg.innerHTML=`<h2>टेस्ट जमा करें?</h2><p style="margin:8px 0 18px">${left?left+" सवाल अभी खाली हैं।":"सारे सवाल भर दिए हैं।"}</p><div class="row"><button class="btn" id="y">जमा करो</button><button class="btn alt" id="n">वापस जाओ</button></div>`;
+  dlg.showModal();$("#n").onclick=()=>dlg.close();$("#y").onclick=end});
+ const clock=()=>{const s=Math.max(0,Math.ceil((run.end-Date.now())/1000));app.querySelectorAll(".clock").forEach(c=>{c.textContent=mmss(s);c.classList.toggle("low",s<=60)});if(!s)end()};
+ paint();tick=setInterval(clock,1000);document.onvisibilitychange=clock;clock();
+}
+const qHead=(q,i)=>`<div class="top"><span class="no">${i+1}</span><div><p class="hi">${esc(q.hi||q.en)}</p>${q.hi&&q.en?`<p class="en" lang="en">${esc(q.en)}</p>`:""}</div></div>`;
+function finish(p,run){
+ let right=0,wrong=0;const Q=arrange(p,run.order);Q.forEach((q,i)=>{const a=run.ans[i];if(a===q.answer)right++;else if(a&&a!="E")wrong++});
+ const now=Math.min(Date.now(),run.end),old=mem.get("mine",[]);
+ const r={paperId:p.id,at:now,seconds:Math.round((now-run.begin)/1000),total:Q.length,right,wrong,score:Math.round((right-wrong*p.neg)*100)/100,ans:run.ans,order:run.order,attempt:old.filter(m=>m.paperId===p.id).length+1};
+ mem.set("mine",[...old,r]);mem.set("run",null);result(p,r);
+}
+function result(p,r){
+ const i=papers.indexOf(p),Q=arrange(p,r.order),ok=pct(r)>=pass,nx=papers[i+1],retry=!ok&&p===nextPaper();
+ const mark=(q,k)=>{const a=r.ans[k];return a===q.answer?"good":a&&a!="E"?"bad":""},miss={};
+ Q.forEach((q,k)=>{if(r.ans[k]!==q.answer&&study.some(t=>t.topic===q.subject))miss[q.subject]=(miss[q.subject]||0)+1});
+ const weak=Object.entries(miss).sort((a,b)=>b[1]-a[1]).slice(0,4);
+ frame(`<div class="stack"><section class="sheet marks"><div class="pad"><h2>${esc(p.title)}</h2><p class="score" style="margin:12px 0 8px">${num(r.score)} <small>/ ${r.total}</small></p>
+ <p class="${ok?"okt":"err"}">${num(pct(r))}%, ${ok?"पास":`पास नहीं, ${pass}% चाहिए`}</p><p>${r.right} सही, ${r.wrong} गलत, ${r.total-r.right-r.wrong} छोड़े</p>
+ <p class="soft">${esc(user)}, कोशिश ${r.attempt}, ${new Date(r.at).toLocaleString("hi-IN",{day:"numeric",month:"long",year:"numeric",hour:"numeric",minute:"2-digit"})}, समय लगा ${mmss(r.seconds)}</p>
+ <div class="mini" role="img" aria-label="हर सवाल का नतीजा">${Q.map((q,k)=>`<span class="bub ${mark(q,k)}">${k+1}</span>`).join("")}</div><p class="soft" style="font-size:15px">हरा सही, गुलाबी गलत, सफ़ेद छोड़ा हुआ</p></div></section>
+ <p>इस नतीजे का स्क्रीनशॉट लेकर आशुतोष को भेजो।</p><div class="row">${retry?'<button class="btn" id="again">रीटेस्ट दो</button>':""}<button class="btn ${retry?"alt":""}" id="home">${ok&&nx&&nx===nextPaper()?`पेपर ${i+2} पर जाओ`:"टेस्ट की सूची पर जाओ"}</button></div>
+ ${weak.length?`<section class="sheet pad"><h2>ये टॉपिक दोहराओ</h2><div class="row" style="column-gap:22px">${weak.map(([t,n])=>`<button class="link" data-w="${esc(t)}">${esc(t)} (${n} छूटे)</button>`).join("")}</div></section>`:""}
+ <h2>जवाब मिलाओ</h2><div class="sheet">${Q.map((q,k)=>sheetQ(q,k,r.ans[k])).join("")}</div></div>`,"home");
+ $("#home").onclick=async()=>{await loadPapers();home()};if(retry)$("#again").onclick=()=>start(p);
+ app.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>notes(b.dataset.w));
+}
+const sheetQ=(q,i,a)=>`<section class="q">${qHead(q,i)}<div class="opts">${q.options.map((o,k)=>{const l=L[k],g=l===q.answer,b=l===a&&!g;
+ return `<div class="opt ${g?"good":b?"bad":""}"><span class="bub">${l}</span>${optHtml(o)}${g?`<span class="tag">${a===l?"तुम्हारा जवाब, सही":"सही जवाब"}</span>`:b?'<span class="tag">तुम्हारा जवाब</span>':""}</div>`}).join("")}</div>${q.explain?`<p class="exp">${esc(q.explain)}</p>`:""}</section>`;
 
-const T='ashu-rashmi-md3d-k7q2x9/';
-let lastSend=0,lastBeat=0,sentKey='';
-function send(force,mv){if(!client||!connected||!me)return;const now=performance.now();if(!force&&now-lastSend<110)return;const p=P[me].position,msg={x:+p.x.toFixed(2),z:+p.z.toFixed(2),r:+P[me].rotation.y.toFixed(2),m:mv?1:0},k=JSON.stringify(msg);if(!force&&k===sentKey)return;sentKey=k;lastSend=now;try{client.publish(T+me,k,{retain:true,qos:0})}catch(e){}}
-function onMsg(topic,buf,pkt){const r=String(topic).split('/').pop();if(r!==other)return;let d;try{d=JSON.parse(String(buf))}catch(e){return}const x=+d.x,z=+d.z,ry=+d.r;if(![x,z,ry].every(Number.isFinite))return;peerT={x:Math.max(-6,Math.min(6,x)),z:Math.max(-520,Math.min(8,z)),r:ry};peerMv=!!d.m&&!(pkt&&pkt.retain);if(!(pkt&&pkt.retain)){lastSeen=performance.now()}}
-
-function choose(r){me=r;other=r==='ashu'?'risu':'ashu';try{localStorage.setItem('md3-role',r)}catch(e){}$('pick').classList.add('hide');load();yaw=0;send(true)}
-$('pA').onclick=()=>choose('ashu');$('pR').onclick=()=>choose('risu');
-{const h=location.hash.slice(1);let sv=null;try{sv=localStorage.getItem('md3-role')}catch(e){}if(h==='ashu'||h==='risu')choose(h);else if(sv==='ashu'||sv==='risu')choose(sv)}
-
-function showCard(c){cardOpen=true;seen[c.z]=1;save();$('cT').textContent=c.t;$('cB').textContent=c.m;$('cSign').classList.toggle('hide',!c.end);$('cBtn').textContent=c.end?'❤':'आगे चलें';$('card').classList.remove('hide')}
-$('cBtn').onclick=()=>{$('card').classList.add('hide');cardOpen=false};
-
-// ---------- input ----------
-let joy=null,look=null;const jv={x:0,y:0},keys={};
-cv.addEventListener('pointerdown',e=>{if(cardOpen||!me)return;if(e.clientX<innerWidth/2&&!joy){joy={id:e.pointerId,x:e.clientX,y:e.clientY};const j=$('joy');j.style.left=e.clientX+'px';j.style.top=e.clientY+'px';j.classList.remove('hide');$('hint').classList.add('hide')}else if(!look)look={id:e.pointerId,x:e.clientX};try{cv.setPointerCapture(e.pointerId)}catch(_){}});
-cv.addEventListener('pointermove',e=>{if(joy&&e.pointerId===joy.id){let dx=e.clientX-joy.x,dy=e.clientY-joy.y;const l=Math.hypot(dx,dy),mx=50;if(l>mx){dx*=mx/l;dy*=mx/l}jv.x=dx/mx;jv.y=dy/mx;$('knob').style.transform=`translate(${dx}px,${dy}px)`}else if(look&&e.pointerId===look.id){yaw-=(e.clientX-look.x)*.009;look.x=e.clientX}});
-const end=e=>{if(joy&&e.pointerId===joy.id){joy=null;jv.x=jv.y=0;$('joy').classList.add('hide');$('knob').style.transform=''}if(look&&e.pointerId===look.id)look=null};
-for(const t of['pointerup','pointercancel'])cv.addEventListener(t,end);
-addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=1});addEventListener('keyup',e=>{keys[e.key.toLowerCase()]=0});
-
-// ---------- loop ----------
-const clk=new THREE.Clock();let saveT=0;
-function angLerp(a,b,t){let d=((b-a+Math.PI)%(Math.PI*2)+Math.PI*2)%(Math.PI*2)-Math.PI;return a+d*t}
-function frame(){
- const dt=Math.min(.05,clk.getDelta()),t=clk.elapsedTime;
- // sea
- for(let i=0;i<seaP.count;i++){const x=seaBase[i*3],z=seaBase[i*3+2];s
+/* ---------- शुरू ---------- */
+let inn;try{inn=sessionStorage.getItem("rt_in")}catch{}
+inn&&mem.get("name")?enter(mem.get("name")):welcome();
+</script>
+</body>
+</html>
