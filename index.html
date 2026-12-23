@@ -1,105 +1,148 @@
 <!doctype html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f4fe0">
 <title>Rashmi Loves Ashutosh Test</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--paper:#fff;--desk:#e9edf5;--rose:#c2255c;--tint:#fde8f0;--line:#f0a9c3;--ink:#17204a;--soft:#56608a;--ok:#1b7a4b;--oktint:#e3f4ea}
-*{box-sizing:border-box}
+:root{color-scheme:light;--blue:#1f4fe0;--deep:#1638a8;--sky:#e6edff;--sun:#ffc531;--bg:#f3f6fd;--ink:#14204a;--soft:#5a6688;--line:#dbe3f5;--ok:#0f8a4b;--okt:#e2f6ea;--no:#d6334a;--not:#fdeaed}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
-body{margin:0;background:var(--desk);color:var(--ink);font:400 17px/1.55 Mukta,"Noto Sans Devanagari",sans-serif}
-h1,h2,h3,p{margin:0}
-h1{font-size:30px;line-height:1.2;font-weight:800;text-wrap:balance}
-h2{font-size:21px;line-height:1.3;font-weight:800}
-button,input{font:inherit;color:inherit}
-button{cursor:pointer}
-:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.btn{background:var(--ink);color:#fff;border:0;padding:11px 22px;font-weight:600;border-radius:4px;min-height:46px}
-.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
-.btn:disabled{opacity:.5;cursor:default}
-.link{background:none;border:0;padding:8px 0;color:var(--rose);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Mukta,"Noto Sans Devanagari",system-ui,sans-serif}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h1,h2,h3,.disp{font-family:"Baloo 2",Mukta,"Noto Sans Devanagari",sans-serif;line-height:1.2;text-wrap:balance}
+h1{font-size:30px;font-weight:800}h2{font-size:23px;font-weight:700}h3{font-size:19px;font-weight:700}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .soft{color:var(--soft)}
-.sheet{background:var(--paper);border:1.5px solid var(--rose)}
-/* black timing marks printed on the edge of an OMR sheet */
-.marks{padding-left:34px;background:repeating-linear-gradient(var(--ink) 0 7px,transparent 7px 28px) 10px 18px/12px calc(100% - 36px) no-repeat var(--paper)}
-/* login */
-#login{min-height:100dvh;display:grid;place-items:center;padding:20px 16px}
-#login .sheet{width:100%;max-width:440px;padding-top:28px;padding-bottom:28px;padding-right:24px}
-#login form{display:grid;gap:16px;margin-top:22px}
-label span{display:block;font-weight:600;margin-bottom:4px}
-input{width:100%;height:48px;padding:0 12px;border:1.5px solid var(--line);border-radius:0;background:#fff}
-input:focus{border-color:var(--ink)}
-.err{color:var(--rose);font-weight:600}
-/* frame */
-header{background:var(--paper);border-bottom:1.5px solid var(--rose)}
-header>div,main{max-width:1120px;margin:auto;padding:0 16px}
-header>div{display:flex;justify-content:space-between;align-items:center;min-height:58px;gap:12px}
-header b{font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-nav{display:flex;align-self:stretch;gap:20px}nav button{background:none;border:0;border-bottom:4px solid transparent;border-top:4px solid transparent;padding:0 4px;font-weight:600;color:var(--soft)}
-nav [aria-current]{color:var(--ink);border-bottom-color:var(--rose)}.okt{color:var(--ok);font-weight:600}
-ul{margin:0 0 16px;padding-left:20px;display:grid;gap:9px}li::marker{color:var(--rose)}
-main{padding-top:28px;padding-bottom:110px}
-.stack{display:grid;gap:22px}
-.pad{padding:22px}
-.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.row.sp{justify-content:space-between}
-.notice{background:var(--tint);border-left:5px solid var(--rose);padding:12px 16px;overflow-wrap:anywhere}
-.notice.good{background:var(--oktint);border-color:var(--ok)}
-/* bubbles */
-.bub{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--rose);color:var(--rose);font:600 14px/1 Mukta,sans-serif;background:#fff;padding:0}
-.on>.bub,.bub.on{background:var(--ink);border-color:var(--ink);color:var(--ink)}
-.good>.bub,.bub.good{background:var(--ok);border-color:var(--ok);color:#fff}
-.bad>.bub,.bub.bad{background:var(--rose);border-color:var(--rose);color:#fff}
-/* test */
-.test{display:grid;grid-template-columns:minmax(0,1fr) 288px;gap:24px;align-items:start}
-.q{padding:22px;border-bottom:1px solid var(--line);scroll-margin-top:70px}
-.q:last-child{border:0}
-.q .hi{font:400 21px/1.5 "Tiro Devanagari Hindi",serif}
-.q .en{color:var(--soft);margin-top:2px}
-.q .top{display:grid;grid-template-columns:34px 1fr}
-.q .no{font-weight:800;font-size:19px;color:var(--rose);line-height:1.7}
-.opts{display:grid;gap:4px;margin:12px 0 0 24px}
-.opt{display:flex;gap:12px;align-items:center;text-align:left;background:none;border:0;padding:8px 10px;width:100%;min-height:48px;border-radius:4px}
-button.opt:hover{background:var(--tint)}
-.opt.on{background:#e8ebf6}.opt.good{background:var(--oktint)}.opt.bad{background:var(--tint)}
-.opt small{display:block;color:var(--soft);font-size:15px;line-height:1.3}
-.opt .tag{margin-left:auto;font-weight:600;font-size:15px;white-space:nowrap}
-.exp{margin:12px 0 0 34px;padding-left:14px;border-left:3px solid var(--ok)}
-.omr{position:sticky;top:16px;max-height:calc(100dvh - 32px);display:flex;flex-direction:column}
-.omr .grid{overflow:auto;padding:10px 12px 10px 0;flex:1}
-.omr .r{display:grid;grid-template-columns:34px repeat(5,30px);gap:7px;align-items:center;padding:4px 0}
-.omr .r:nth-child(5n){border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:4px}
-.omr .r>a{font-weight:600;color:var(--ink);text-align:right;padding-right:6px;text-decoration:none}
-.omr .foot{padding:12px 12px 16px 0;border-top:1.5px solid var(--rose);display:grid;gap:10px}
-.clock{font-size:30px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
-.clock.low{color:var(--rose)}
-.bar{display:none}
-@media(max-width:860px){
- .test{grid-template-columns:minmax(0,1fr)}
- .omr{position:fixed;inset:auto 0 66px;max-height:70dvh;z-index:5;display:none;border-width:1.5px 0 0;box-shadow:0 -12px 40px #17204a40}
- .omr.open{display:flex}.omr .foot{display:none}.omr .grid{margin:auto;padding-bottom:20px}
- .bar{display:flex;position:fixed;inset:auto 0 0;background:var(--paper);border-top:1.5px solid var(--rose);padding:9px 16px;height:66px;align-items:center;justify-content:space-between;gap:10px;z-index:6}
- .bar .clock{font-size:23px;min-width:66px}.bar .btn{padding:8px 13px}
- .q{padding:20px 14px}.opts{margin-left:0}.pad{padding:18px 16px}.exp{margin-left:0}
-}
-/* results */
-.score{font-size:64px;font-weight:800;line-height:1}
-.score small{font-size:24px;color:var(--soft)}
-.mini{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 8px;max-width:370px}
-.paper{display:grid;grid-template-columns:30px 1fr auto;gap:12px;align-items:center;min-height:52px;border-top:1px solid var(--line);padding:6px 0}
-.paper .on2{background:var(--ink);border-color:var(--ink);color:#fff}
-.lock{color:var(--soft)}.lock .bub{border-color:var(--line);color:var(--soft)}
-details{border-top:1px solid var(--line)}
-summary{cursor:pointer;padding:13px 0;display:flex;justify-content:space-between;gap:14px}
-summary::-webkit-details-marker{display:none}
-summary b{white-space:nowrap}
-dialog{border:1.5px solid var(--rose);padding:24px;max-width:420px;width:calc(100% - 32px);color:inherit}
-dialog::backdrop{background:#17204a99}
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.bub{transition:background .12s}}
+.btn{border:0;border-radius:14px;min-height:52px;padding:10px 24px;font-weight:700;font-size:18px;background:var(--blue);color:#fff;box-shadow:0 4px 0 var(--deep);transition:transform .08s,box-shadow .08s}
+.btn:active{transform:translateY(4px);box-shadow:none}
+.btn.sun{background:var(--sun);color:var(--ink);box-shadow:0 4px 0 #d99a00}
+.btn.alt{background:#fff;color:var(--blue);box-shadow:inset 0 0 0 2px var(--line),0 4px 0 var(--line)}
+.btn:disabled{opacity:.4;cursor:default}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 18px}
+.stack{display:grid;gap:26px}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.card{background:#fff;border-radius:22px;padding:22px}
+.notice{background:#fff3d1;border-radius:14px;padding:12px 16px;overflow-wrap:anywhere}
+/* स्वागत */
+.hello{min-height:100dvh;background:var(--blue);color:#fff;display:grid;grid-template-rows:1fr auto}
+.hello .art{display:grid;place-content:center;justify-items:center;text-align:center;padding:36px 22px;gap:14px}
+.hello h1{font-size:clamp(36px,9vw,54px);max-width:9em}
+.hello svg{width:min(230px,56vw);height:auto}
+.hello form{background:#fff;color:var(--ink);border-radius:30px 30px 0 0;padding:28px 22px calc(30px + env(safe-area-inset-bottom));display:grid;gap:16px}
+.hello form>*{width:100%;max-width:440px;margin:auto}
+label span{display:block;font-weight:600;margin-bottom:6px}
+input{width:100%;height:56px;border:2px solid var(--line);border-radius:14px;padding:0 16px;font-size:19px;background:#fff}
+input:focus{outline:0;border-color:var(--blue)}
+@media(min-width:860px){.hello{grid-template:1fr/1.15fr 1fr}.hello form{border-radius:40px 0 0 40px;align-content:center;padding:40px}.hello svg{width:320px}}
+/* ऊपर की पट्टी */
+.top{background:var(--blue);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:66px;gap:12px}
+.who{display:flex;align-items:center;gap:10px;font-weight:700;min-width:0}.who span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.av{flex:none;width:38px;height:38px;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center;font-size:19px;font-weight:800}
+.tabs{display:flex;background:var(--deep);border-radius:14px;padding:4px}
+.tabs button{border:0;background:none;color:#fff;font-weight:600;padding:7px 18px;border-radius:11px;min-height:38px}
+.tabs [aria-current]{background:#fff;color:var(--blue)}
+.hero{background:var(--blue);color:#fff;padding:14px 0 84px}
+.hero .wrap{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
+.tests,.stack{grid-auto-columns:minmax(0,1fr)}.over{position:relative;z-index:1;margin-top:-60px;padding-bottom:60px}
+.ring{--v:0;width:104px;height:104px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--c,var(--sun)) calc(var(--v)*1%),var(--t,var(--deep)) 0);position:relative}
+.ring:before{content:"";position:absolute;inset:11px;border-radius:50%;background:var(--in,var(--blue))}
+.ring b{position:relative;font:800 25px/1 "Baloo 2",Mukta,sans-serif}
+.next{display:grid;gap:16px}
+.facts{display:flex;flex-wrap:wrap;gap:8px}.facts span{background:var(--sky);color:var(--deep);font-weight:600;border-radius:10px;padding:5px 12px;font-size:16px}
+.tests{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px;margin-top:14px}
+.t{display:grid;grid-template-columns:54px 1fr auto;gap:14px;align-items:center;background:#fff;border:2px solid transparent;border-radius:18px;padding:12px 16px 12px 12px;text-align:left;width:100%;min-height:80px}
+.t .n{width:54px;height:54px;border-radius:15px;display:grid;place-items:center;font:800 23px/1 "Baloo 2",Mukta,sans-serif;background:var(--sky);color:var(--blue)}
+.t.done .n{background:var(--ok);color:#fff}.t.now{border-color:var(--blue)}.t.now .n{background:var(--blue);color:#fff}
+.t.lock{background:none;border-color:var(--line);color:var(--soft)}.t.lock .n{background:var(--line);color:var(--soft)}
+.t strong{display:block;font-size:18px;line-height:1.3}.t small{font-size:15px;color:var(--soft)}.t em{font-style:normal;font-weight:700;color:var(--ok)}.t.now em{color:var(--blue)}
+.t svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+/* नोट्स */
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
+.tp{border:0;background:#fff;border-radius:20px;padding:18px 16px;text-align:left;display:grid;gap:8px;align-content:start;min-height:148px}
+.tp i{font-style:normal;font-size:34px;line-height:1.1}.tp strong{font-size:18px;line-height:1.3}.tp small{color:var(--soft);font-size:15px;align-self:end}
+.pts{list-style:none;display:grid;gap:12px;max-width:760px}.pts li{background:#fff;border-radius:16px;padding:15px 18px}
+.back{background:none;border:0;color:var(--blue);font-weight:700;padding:8px 0;min-height:44px;justify-self:start}
+/* टेस्ट */
+.exam{min-height:100dvh;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto}
+.bar{background:#fff;position:sticky;top:0;z-index:3;padding:12px 0 0;border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-bottom:11px}
+.clock{background:var(--sky);color:var(--deep);font-weight:700;font-size:19px;border-radius:12px;padding:6px 14px;font-variant-numeric:tabular-nums}
+.clock.low{background:var(--no);color:#fff}
+.pill{border:0;background:var(--sky);color:var(--deep);border-radius:12px;font-weight:700;padding:6px 14px;min-height:44px}
+.prog{height:6px;background:var(--line)}.prog i{display:block;height:100%;background:var(--sun);transition:width .25s}
+.body{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-top:24px;padding-bottom:28px;align-content:start}
+.side{display:none}
+.tag{display:inline-block;color:var(--blue);font-weight:700;font-size:16px;margin-bottom:6px}
+.qh{font-size:24px;line-height:1.4;font-weight:700}.qe{color:var(--soft);font-size:18px;margin-top:4px}
+.opts{display:grid;gap:11px;margin-top:20px}
+.o{display:grid;grid-template-columns:40px 1fr auto;gap:14px;align-items:center;text-align:left;width:100%;background:#fff;border:2px solid var(--line);border-radius:16px;padding:11px 16px 11px 12px;min-height:66px;font-size:19px;font-weight:600;line-height:1.35}
+.o small{display:block;font-weight:400;font-size:16px;color:var(--soft)}
+.o>b{width:40px;height:40px;border-radius:12px;background:var(--sky);color:var(--blue);display:grid;place-items:center;font-size:18px}
+.o.on{border-color:var(--blue);background:var(--sky)}.o.on>b{background:var(--blue);color:#fff}
+.o.good{border-color:var(--ok);background:var(--okt)}.o.good>b{background:var(--ok);color:#fff}.o.bad{border-color:var(--no);background:var(--not)}.o.bad>b{background:var(--no);color:#fff}
+.o>em{font-style:normal;font-size:15px;font-weight:700;max-width:92px;text-align:right}.o.good>em{color:var(--ok)}.o.bad>em{color:var(--no)}
+.o.skip{min-height:52px;background:none;border-style:dashed;font-size:17px;font-weight:500}.o.skip>b{width:34px;height:34px;justify-self:center;font-size:16px}.o.skip small{display:inline;margin-left:8px}.o.skip.on{background:var(--sky);border-style:solid}
+.foot{background:#fff;border-top:1px solid var(--line);position:sticky;bottom:0;z-index:3;padding:12px 0 calc(16px + env(safe-area-inset-bottom))}
+.foot .wrap{display:grid;grid-template-columns:auto 1fr;gap:12px}
+.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:8px}
+.nums>*{aspect-ratio:1;border-radius:12px;border:0;background:var(--bg);color:var(--soft);font-weight:700;font-size:16px;display:grid;place-items:center;padding:0}
+.nums .f{background:var(--blue);color:#fff}.nums .c{box-shadow:0 0 0 3px var(--sun)}.nums .good{background:var(--ok);color:#fff}.nums .bad{background:var(--no);color:#fff}
+.body{max-width:760px;width:100%}.bar .wrap,.foot .wrap,.stripw{max-width:760px}
+dialog{border:0;border-radius:24px;padding:24px;width:calc(100% - 32px);max-width:430px;color:inherit}dialog::backdrop{background:#0c173dA6}
+/* नतीजा */
+.res{color:#fff;padding:26px 0 90px}.res.y{background:var(--ok)}.res.n{background:var(--blue)}
+.res .wrap{display:grid;justify-items:center;text-align:center;gap:10px}
+.res .ring{width:156px;height:156px;--t:#ffffff40;--c:var(--sun)}.res.y .ring{--in:var(--ok)}.res .ring:before{inset:14px}.res .ring b{font-size:36px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;margin-bottom:18px}.three b{display:block;font:800 32px/1.1 "Baloo 2",Mukta,sans-serif}
+.g{color:var(--ok)}.r{color:var(--no)}
+.ans{display:grid;gap:14px}.ans .qh{font-size:20px}.ans .qe{font-size:17px}.ans .o{min-height:54px;font-size:17px;padding:7px 14px 7px 10px}.ans .opts{gap:8px;margin-top:14px}
+.why{background:#fff6dc;border-radius:14px;padding:12px 16px;margin-top:12px}
+.weak button{border:0;background:var(--sky);color:var(--deep);font-weight:700;border-radius:12px;padding:8px 16px;min-height:44px}
+.conf{position:absolute;inset:0;overflow:hidden;pointer-events:none}.conf i{position:absolute;top:-16px;width:9px;height:15px;border-radius:2px;animation:fall 2.4s ease-in forwards}
+@keyframes fall{to{transform:translateY(560px) rotate(620deg);opacity:0}}
+/* bottom navigation, like an app */
+.nav{position:fixed;inset:auto 0 0;z-index:4;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+.nav button{border:0;background:none;color:var(--soft);font-weight:600;font-size:14px;line-height:1.2;display:grid;justify-items:center;gap:3px;padding:7px 0;border-radius:14px}
+.nav svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nav [aria-current]{color:var(--blue);background:var(--sky)}
+.pad{padding-bottom:110px!important}
+@media(min-width:760px){.nav{inset:0 0 auto auto;left:auto;right:max(18px,calc(50vw - 522px));border:0;background:none;grid-template-columns:repeat(4,auto);gap:4px;padding:11px 0;position:absolute}.nav button{display:flex;color:#fff;font-size:17px;padding:8px 14px;gap:7px}.nav svg{width:21px;height:21px}.nav [aria-current]{background:#fff}.pad{padding-bottom:60px!important}}
+.brand{font:700 17px/1.2 "Baloo 2",Mukta,sans-serif}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.st div{background:#fff;border-radius:18px;padding:13px 6px;text-align:center;font-size:14px;line-height:1.3;color:var(--soft)}.st b{display:block;font:800 25px/1.2 "Baloo 2",Mukta,sans-serif;color:var(--ink)}
+.qk{display:grid;grid-template-columns:1fr 1fr;gap:12px}.qk button{border:0;border-radius:18px;padding:16px;text-align:left;background:#fff;line-height:1.3;min-height:92px}.qk strong{display:block;font-size:18px}.qk small{color:var(--soft);font-size:15px}.qk i{font-style:normal;font-size:25px;display:block}
+/* question dots */
+.strip{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:4px 18px 12px;scroll-padding:0 45%}.strip::-webkit-scrollbar{display:none}
+.strip button{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--line);background:#fff;color:var(--soft);font-weight:700;font-size:14px;line-height:1;padding:0}
+.strip .f{background:var(--blue);border-color:var(--blue);color:#fff}.strip .miss{border-color:#e39a00;color:#8a5a00;background:#fff3d1}
+.strip .good{background:var(--ok);border-color:var(--ok);color:#fff}.strip .bad{background:var(--no);border-color:var(--no);color:#fff}
+.strip .c{box-shadow:0 0 0 3px var(--sun);border-color:var(--ink)}
+.stripw{margin:0 auto}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.star{flex:none;border:0;background:var(--sky);color:var(--deep);border-radius:12px;font-weight:700;font-size:15px;padding:6px 12px;min-height:40px}.star[aria-pressed=true]{background:var(--sun);color:var(--ink)}
+.quit{border:0;background:none;color:var(--soft);font-weight:700;min-height:44px;padding:0 4px}
+.pend{display:flex;flex-wrap:wrap;gap:8px;max-height:40dvh;overflow:auto;padding:4px;margin:12px 0 18px}.pend button{width:46px;height:46px;border-radius:50%;border:2px solid #e39a00;background:#fff3d1;color:#6d4700;font-weight:700}
+a.btn{display:inline-grid;place-items:center;text-decoration:none}.btn.wa{background:#0b7f43;box-shadow:0 4px 0 #075c30}
+/* progress */
+.sb{display:grid;gap:5px;padding:9px 0}.sb div{display:flex;justify-content:space-between;gap:12px}.sb i{display:block;height:11px;border-radius:6px;background:var(--sky);overflow:hidden}.sb i b{display:block;height:100%;background:var(--blue);border-radius:6px}
+.bd{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}.bd div{border-radius:18px;padding:15px 12px;text-align:center;background:#fff3d1;line-height:1.35;font-size:15px}.bd i{font-style:normal;font-size:33px;display:block;line-height:1.2}.bd strong{display:block;font-size:17px}.bd .no{background:var(--bg);color:var(--soft)}.bd .no i{filter:grayscale(1);opacity:.45}
+/* games */
+.gs{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
+.gm{border:0;text-align:left;border-radius:22px;padding:17px 15px;color:#fff;min-height:186px;display:grid;gap:4px;align-content:start}.gm i{font-style:normal;font-size:36px;line-height:1.1}.gm strong{font:700 20px/1.2 "Baloo 2",Mukta,sans-serif}.gm small{font-size:15px;line-height:1.35}.gm em{font-style:normal;font-weight:700;font-size:15px;align-self:end;margin-top:6px}
+.gm.a{background:#c43d1c;grid-column:1/-1;min-height:150px}.gm.b{background:#0b7a5c}.gm.c{background:#6a37c9}.gm.d{background:#a8226b}.gm.e{background:#146c94}
+.play{max-width:680px;padding-top:20px}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin-bottom:14px;font-weight:600;color:var(--soft)}.vs>:last-child{text-align:right}.vs b{font:800 30px/1 "Baloo 2",Mukta,sans-serif;display:block;color:var(--ink)}
+.tm{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin-bottom:20px}.tm i{display:block;height:100%;background:var(--sun);transform-origin:left;animation:tm var(--d) linear forwards}.tm.stop i{animation-play-state:paused}
+@keyframes tm{to{transform:scaleX(0)}}
+.say{min-height:58px;margin-top:14px;font-weight:700;font-size:18px;text-align:center}
+.big{display:grid;place-content:center;justify-items:center;text-align:center;gap:12px;min-height:min(40dvh,400px);border-radius:28px;border:0;width:100%;padding:24px;font:800 30px/1.3 "Baloo 2",Mukta,sans-serif;color:#fff;background:var(--blue);touch-action:manipulation}.big.wait{background:var(--no)}.big.go{background:var(--ok)}.big small{font:500 18px/1.5 Mukta,sans-serif}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.two .btn{min-height:74px;font-size:21px}.btn.y{background:var(--ok);box-shadow:0 4px 0 #086237}.btn.x{background:var(--no);box-shadow:0 4px 0 #9c1c30}
+.mt{border:2px solid var(--line);background:#fff;border-radius:16px;min-height:62px;padding:8px 10px;font-weight:600;line-height:1.3}.mt.on{border-color:var(--blue);background:var(--sky)}.mt.good{border-color:var(--ok);background:var(--okt);color:var(--ok)}.mt.bad{border-color:var(--no);background:var(--not)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.conf{display:none}}
 </style>
 </head>
 <body>
@@ -107,136 +150,264 @@ dialog::backdrop{background:#17204a99}
 <dialog id="dlg"></dialog>
 <script>
 "use strict";
+/* ---------- Helpers ---------- */
 const QUESTIONS="questions.json", L="ABCDE";
-
-/* ---------- छोटे helper ---------- */
 const $=s=>document.querySelector(s), app=$("#app"), dlg=$("#dlg");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const mem={get(k,d=null){try{return JSON.parse(localStorage.getItem("rt_"+k))??d}catch{return d}},
  set(k,v){try{v===null?localStorage.removeItem("rt_"+k):localStorage.setItem("rt_"+k,JSON.stringify(v))}catch{}}};
 const num=n=>String(Math.round(n*100)/100);
-const mmss=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
-const opt=o=>{if(o&&typeof o=="object")return{hi:o.hi||o.en,en:o.hi?o.en:""};const [h,...e]=String(o).split("|");return{hi:h.trim(),en:e.join("|").trim()}};
-const optHtml=o=>{o=opt(o);return `<span>${esc(o.hi)}${o.en&&o.en!==o.hi?`<small lang="en">${esc(o.en)}</small>`:""}</span>`};
-let user="", papers=[], study=[], isDone=[], pass=75, problems=[], tick=null;
+const mmss=s=>{const h=Math.floor(s/3600);return(h?h+":":"")+String(Math.floor(s%3600/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")};
+const opt=o=>{const [h,...e]=String(o).split("|");return{hi:h.trim(),en:e.join("|").trim()}};
+const optHtml=o=>{o=opt(o);return `<span>${esc(o.hi)}${o.en&&o.en!==o.hi?`<small>${esc(o.en)}</small>`:""}</span>`};
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let user="", papers=[], study=[], games={}, isDone=[], pass=75, waNum="", examDate="", problems=[], tick=null, turn=0;
 
-/* ---------- सवालों की फ़ाइल ---------- */
+/* ---------- questions.json ---------- */
 async function loadPapers(){
- papers=[];problems=[];let text;
- try{const r=await fetch(QUESTIONS+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;text=await r.text()}
- catch{problems.push(location.protocol=="file:"?"पेज सीधे फ़ाइल से खुला है। GitHub Pages पर डालकर खोलो, तब सवाल दिखेंगे।":QUESTIONS+" नहीं मिली। देखो कि वह index.html के साथ उसी फ़ोल्डर में है।");return}
- let j;try{j=JSON.parse(text)}catch(e){problems.push(QUESTIONS+" में लिखने की गलती है: "+e.message);return}
- study=Array.isArray(j.study)?j.study:[];pass=+j.passPercent||75;isDone=Object.entries(j.isDone||{}).filter(([,v])=>v===true||+v===1).map(([k])=>parseInt(k.replace(/\D/g,"")));
- const list=Array.isArray(j)?j:j.papers||(j.questions?[j]:[]);
- if(!list.length)problems.push(QUESTIONS+" में कोई पेपर नहीं है।");
+ papers=[];problems=[];let j;
+ try{const r=await fetch(QUESTIONS+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const t=await r.text();try{j=JSON.parse(t)}catch(e){problems.push(QUESTIONS+" has a typing mistake: "+e.message);return}}
+ catch{problems.push(location.protocol=="file:"?"Open this page from its GitHub link. It cannot load the questions when opened as a file.":"The questions did not load. Check your internet and refresh.");return}
+ study=j.study||[];games=j.games||{};pass=+j.passPercent||75;waNum=String(j.whatsapp||"").replace(/\D/g,"");examDate=j.examDate||"";
+ isDone=Object.entries(j.isDone||{}).filter(([,v])=>v===true||+v===1).map(([k])=>parseInt(k.replace(/\D/g,"")));
  const ids=new Set;
- list.forEach((p,i)=>{
-  const bad=[],w=p.title||"पेपर "+(i+1);
-  if(!p.id)bad.push("id नहीं है");else if(ids.has(p.id))bad.push(`id "${p.id}" दो बार है`);ids.add(p.id);
-  if(!Array.isArray(p.questions)||!p.questions.length)bad.push("questions खाली है");
-  else p.questions.forEach((q,n)=>{
-   if(!q.hi&&!q.en)bad.push(`सवाल ${n+1}: सवाल नहीं लिखा`);
-   if(!Array.isArray(q.options)||q.options.length<2||q.options.length>4)bad.push(`सवाल ${n+1}: 2 से 4 विकल्प चाहिए`);
-   else{q.answer=String(q.answer||"").trim().toUpperCase();const k=L.indexOf(q.answer);if(q.answer.length!=1||k<0||k>=q.options.length)bad.push(`सवाल ${n+1}: answer सही नहीं है`)}
-  });
-  if(bad.length)problems.push(w+": "+bad.join("; "));
-  else{
-   const f=String(p.negative??"1/3").split("/");p.neg=Math.abs(+f[0]/(+f[1]||1))||0;
-   p.minutes=+p.minutes>0?+p.minutes:Math.ceil(p.questions.length*.8);p.title=w;papers.push(p)}
- });
+ (j.papers||[]).forEach((p,i)=>{
+  const bad=[];if(!p.id||ids.has(p.id))bad.push("id is missing or repeated");ids.add(p.id);
+  (p.questions||[]).forEach((q,n)=>{const k=L.indexOf(q.answer);if(!q.hi&&!q.en||!Array.isArray(q.options)||q.options.length<2||q.options.length>4||!q.answer||k<0||k>=q.options.length)bad.push("question "+(n+1)+" is not complete")});
+  if(!p.questions?.length)bad.push("no questions");
+  if(bad.length)return problems.push("Test "+(i+1)+": "+bad.join(", "));
+  const f=String(p.negative??"1/3").split("/");p.neg=Math.abs(+f[0]/(+f[1]||1))||0;p.minutes=+p.minutes||p.questions.length;papers.push(p)});
 }
+const SUB={"प्राचीन भारत":["Ancient India","🏺"],"मध्यकालीन भारत":["Medieval India","🏰"],"आधुनिक भारत":["Modern India","🇮🇳"],"बिहार का इतिहास":["History of Bihar","🛕"],"भारत का भूगोल":["Geography of India","🏔️"],"बिहार का भूगोल":["Geography of Bihar","🌾"],"राजव्यवस्था":["Polity","⚖️"],"अर्थव्यवस्था":["Economy","💰"],"भौतिकी और रसायन":["Physics and Chemistry","⚗️"],"जीव विज्ञान":["Biology","🧬"],"विश्व भूगोल और पर्यावरण":["World and Environment","🌍"],"गणित और तर्कशक्ति":["Maths and Reasoning","🧮"],"करंट अफेयर्स: बिहार":["Current Affairs: Bihar","📰"],"करंट अफेयर्स: देश-दुनिया":["Current Affairs: India and World","🗞️"]};
+const sub=s=>SUB[s]?.[0]||s||"General", ico=s=>SUB[s]?.[1]||"📘";
 
-/* ---------- नाम ---------- */
+/* ---------- Progress kept in this browser ---------- */
+// The next test opens when the previous one is passed, or when its isDone value in questions.json is 1.
+const all=p=>mem.get("mine",[]).filter(m=>m.paperId===p.id), last=p=>all(p).at(-1);
+const pct=r=>Math.max(0,r.score/r.total*100);
+const passed=p=>isDone.includes(papers.indexOf(p)+1)||all(p).some(r=>pct(r)>=pass);
+const nextPaper=()=>papers.find(p=>!passed(p));
+const newOrder=p=>shuf(p.questions.map((q,i)=>[i,shuf(q.options.map((_,k)=>k))]));
+const arrange=(p,order)=>order.map(([i,o])=>{const q=p.questions[i];return{...q,key:p.id+":"+i,options:o.map(k=>q.options[k]),answer:L[o.indexOf(L.indexOf(q.answer))]}});
+const byKey=k=>{const n=k.lastIndexOf(":"),p=papers.find(p=>p.id===k.slice(0,n)),q=p?.questions[k.slice(n+1)];return q&&{...q,key:k}};
+const today=(d=new Date)=>d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
+const active=()=>{const d=mem.get("days",[]),t=today();if(!d.includes(t))mem.set("days",[...d,t].slice(-400))};
+const streak=()=>{const d=new Set(mem.get("days",[])),x=new Date;let n=0;if(!d.has(today(x)))x.setDate(x.getDate()-1);while(d.has(today(x))){n++;x.setDate(x.getDate()-1)}return n};
+const mistakes=()=>{const f=new Set(mem.get("fixed",[]));return papers.flatMap(p=>{const r=last(p);return r?arrange(p,r.order).filter((q,k)=>r.ans[k]!==q.answer&&!f.has(q.key)).map(q=>q.key):[]})};
+const saved=()=>mem.get("saved",[]).filter(byKey);
+const starBtn=k=>{const on=mem.get("saved",[]).includes(k);return `<button class="star" data-star="${esc(k)}" aria-pressed="${on}">${on?"★ Saved":"☆ Save"}</button>`};
+const bindStar=()=>app.querySelectorAll("[data-star]").forEach(b=>b.onclick=()=>{const k=b.dataset.star,s=mem.get("saved",[]),on=!s.includes(k);mem.set("saved",on?[...s,k]:s.filter(x=>x!==k));b.setAttribute("aria-pressed",on);b.textContent=on?"★ Saved":"☆ Save"});
+const share=(text,cls="wa")=>`<a class="btn ${cls}" target="_blank" rel="noopener" href="https://wa.me/${waNum}?text=${encodeURIComponent(text)}">Share on WhatsApp</a>`;
+
+/* ---------- Welcome and frame ---------- */
+const ART=`<svg viewBox="0 0 240 190" aria-hidden="true"><ellipse cx="120" cy="176" rx="98" ry="9" fill="#1638a8"/><rect x="42" y="142" width="156" height="30" rx="8" fill="#ffc531"/><rect x="54" y="150" width="136" height="14" rx="3" fill="#fff"/><rect x="58" y="112" width="140" height="30" rx="8" fill="#ff7a59"/><rect x="58" y="120" width="126" height="14" rx="3" fill="#fff"/><rect x="48" y="82" width="136" height="30" rx="8" fill="#3fd0a4"/><rect x="60" y="90" width="124" height="14" rx="3" fill="#fff"/><path d="M118 14 196 42 118 70 40 42z" fill="#14204a"/><path d="M76 56v17c0 12 84 12 84 0V56l-42 15z" fill="#233272"/><path d="M118 42 178 52v24" fill="none" stroke="#ffc531" stroke-width="4" stroke-linecap="round"/><circle cx="178" cy="80" r="7" fill="#ffc531"/></svg>`;
 function welcome(){
- app.innerHTML=`<div id="login"><div class="sheet marks"><h1>Rashmi Loves Ashutosh Test</h1><p class="soft">BPSC की तैयारी, एक के बाद एक पेपर</p>
- <form><label><span>अपना नाम लिखो</span><input name="u" autocomplete="given-name" maxlength="40" required value="${esc(mem.get("name",""))}"></label><button class="btn">शुरू करो</button></form></div></div>`;
+ app.innerHTML=`<div class="hello"><div class="art">${ART}<h1>Rashmi Loves Ashutosh Test</h1><p>BPSC Prelims preparation</p></div>
+ <form><label><span>Your name</span><input name="u" autocomplete="given-name" maxlength="40" required value="${esc(mem.get("name",""))}"></label><button class="btn">Start learning</button></form></div>`;
  $("form").onsubmit=e=>{e.preventDefault();const n=e.target.u.value.trim();if(!n)return;mem.set("name",n);enter(n)};
 }
-async function enter(n){user=n;try{sessionStorage.setItem("rt_in","1")}catch{}frame('<p class="soft">खुल रहा है…</p>');await loadPapers();home()}
-function frame(html,tab=""){
- clearInterval(tick);document.onvisibilitychange=null;
- app.innerHTML=`<header><div><b>${esc(user)}</b>${tab?`<nav><button data-t="home" ${tab=="home"?'aria-current="page"':""}>टेस्ट</button><button data-t="notes" ${tab=="notes"?'aria-current="page"':""}>पढ़ाई</button></nav>`:""}</div></header><main>${html}</main>`;
- app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>b.dataset.t=="home"?home():notes());scrollTo(0,0);
+async function enter(n){user=n;try{sessionStorage.setItem("rt_in","1")}catch{}await loadPapers();home()}
+const svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const TABS=[["home","Tests",'<path d="M9 5h10M9 12h10M9 19h10M4 5l1 1 1.5-2M4 12l1 1 1.5-2M4 19l1 1 1.5-2"/>'],["notes","Study",'<path d="M12 6c-2-1.6-5-2-8-1.6v13.8c3-.4 6 0 8 1.6 2-1.6 5-2 8-1.6V4.4C17 4 14 4.4 12 6zM12 6v13.8"/>'],["games","Games",'<path d="M8 7h8a5 5 0 0 1 5 5.5c-.3 3-1.300 5.500-3 5.500-1.500 0-2-2-3.500-2h-5c-1.500 0-2 2-3.500 2-1.700 0-2.700-2.500-3-5.500A5 5 0 0 1 8 7zM8 10v3M6.500 11.500h3M16 11.500h.01"/>'],["prog","Progress",'<path d="M4 20V11M10 20V4M16 20v-6M21 20H3"/>']];
+const GO={home:()=>home(),notes:()=>notes(),games:()=>gamesPage(),prog:()=>progress()};
+function page(html,tab){
+ clearInterval(tick);turn++;
+ app.innerHTML=`<header class="top"><div class="wrap"><div class="who"><span class="av" aria-hidden="true">${esc([...user][0]?.toUpperCase())}</span><span>${esc(user)}</span></div></div></header>${html}<nav class="nav" aria-label="Main">${TABS.map(([k,t,d])=>`<button data-t="${k}" ${k==tab?'aria-current="page"':""}>${svg(d)}<span>${t}</span></button>`).join("")}</nav>`;
+ app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>GO[b.dataset.t]());scrollTo(0,0);
 }
 
-/* ---------- पेपर की सूची ---------- */
-// अगला पेपर तभी खुलता है जब पिछला पास हो जाए, या questions.json के isDone में उसके आगे 1 लिखा हो।
-const last=p=>mem.get("mine",[]).filter(m=>m.paperId===p.id).at(-1);
-const pct=r=>Math.max(0,r.score/r.total*100);
-const passed=p=>{const r=last(p);return isDone.includes(papers.indexOf(p)+1)||!!r&&pct(r)>=pass};
-const nextPaper=()=>papers.find(p=>!passed(p));
+/* ---------- Tests ---------- */
+const LOCK='<svg viewBox="0 0 24 24" role="img" aria-label="Locked"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
 function home(){
- const next=nextPaper(),run=mem.get("run"),ok=papers.filter(passed),fail=next&&last(next);
- frame(`<div class="stack">${problems.map(x=>`<p class="notice">${esc(x)}</p>`).join("")}
- ${next?`<section class="sheet marks"><div class="pad stack" style="gap:14px"><h1>${esc(next.title)}</h1><p>${next.questions.length} सवाल, ${next.minutes} मिनट। सही जवाब पर 1 अंक मिलेगा, गलत पर ${next.neg?num(next.neg)+" अंक कटेगा":"कुछ नहीं कटेगा"}। जवाब न आता हो तो E भरो।</p>
- <p>${fail?`पिछली बार ${num(pct(fail))}% आए थे। `:""}अगला पेपर खोलने के लिए ${pass}% चाहिए।</p><div><button class="btn" id="go">${run?.paper===next.id?"टेस्ट जारी रखो":fail?"रीटेस्ट दो":"टेस्ट शुरू करो"}</button></div></div></section>`
- :papers.length?'<section class="sheet marks"><div class="pad"><h1>सारे पेपर पूरे हो गए</h1><p style="margin-top:8px">नए पेपर आते ही यहाँ दिखेंगे।</p></div></section>':""}
- ${papers.length?`<section class="sheet pad"><h2>सारे टेस्ट</h2><p class="soft" style="margin-bottom:10px">${papers.length} में से ${ok.length} पूरे</p>
- ${papers.map((p,i)=>{const r=last(p);return `<div class="paper ${r||passed(p)||p===next?"":"lock"}"><span class="bub ${passed(p)?"on2":""}">${i+1}</span><span>${esc(p.title)}</span>${r?`<button class="link" data-r="${i}">${num(r.score)} / ${r.total}</button>`:`<span class="soft">${passed(p)?"पूरा":p===next?"अब इसकी बारी":"बंद है"}</span>`}</div>`}).join("")}</section>`:""}</div>`,"home");
+ const next=nextPaper(),run=mem.get("run"),ok=papers.filter(passed).length,r=next&&last(next),live=next&&run?.paper===next.id,res=papers.map(last).filter(Boolean);
+ const avg=res.length?Math.round(res.reduce((s,x)=>s+pct(x),0)/res.length)+"%":"–",left=examDate?Math.ceil((new Date(examDate+"T00:00")-new Date(new Date().toDateString()))/864e5):-1,mi=mistakes().length,sa=saved().length;
+ page(`<section class="hero"><div class="wrap"><div><h1>Hi ${esc(user)}!</h1><p>${!papers.length?"":ok==papers.length?"You have completed every test.":ok?`${ok} done, ${papers.length-ok} to go.`:"Let's start with Test 1."}</p></div>${papers.length?`<div class="ring" style="--v:${ok/papers.length*100}"><b>${ok}/${papers.length}</b></div>`:""}</div></section>
+ <main class="wrap over stack pad" style="gap:18px">${problems.map(x=>`<p class="notice">${esc(x)}</p>`).join("")}
+ ${next?`<section class="card next"><h2>${esc(next.title)}</h2><div class="facts"><span>${next.questions.length} questions</span><span>${next.minutes} min</span><span>${pass}% to pass</span></div>
+ <p>${r?`Last time you got ${num(pct(r))}%. Questions and options will come in a new order.`:`1 mark for each correct answer${next.neg?`, ${num(next.neg)} cut for each wrong one`:""}.`}</p><button class="btn sun" id="go">${live?"Continue test":r?"Take retest":"Start test"}</button></section>`
+ :papers.length?'<section class="card"><h2>All tests completed</h2><p>New tests will show up here.</p></section>':""}
+ <section class="st"><div><b>${streak()}</b>day streak</div><div><b>${avg}</b>average</div><div><b>${left>=0?left:"–"}</b>days to exam</div></section>
+ <section class="qk"><button id="mis"><i aria-hidden="true">🎯</i><strong>Fix mistakes</strong><small>${mi} questions</small></button><button id="sav"><i aria-hidden="true">⭐</i><strong>Saved</strong><small>${sa} questions</small></button></section>
+ ${papers.length?`<section><h2>All tests</h2><div class="tests">${papers.map((p,i)=>{const r=last(p),d=passed(p),now=p===next;return `<button class="t ${d?"done":now?"now":"lock"}" data-r="${i}" ${r||now?"":"disabled"}><span class="n">${i+1}</span><span><strong>Test ${i+1}</strong><small>${d?r?"Passed, see result":"Completed":now?r?"Retest needed":"Ready to start":`Pass Test ${i} to unlock`}</small></span>${r?`<em>${Math.round(pct(r))}%</em>`:d||now?"":LOCK}</button>`}).join("")}</div></section>`:""}</main>`,"home");
  if(next)$("#go").onclick=()=>start(next);
- app.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>result(papers[b.dataset.r],last(papers[b.dataset.r])));
+ $("#mis").onclick=()=>practice("mistakes");$("#sav").onclick=()=>practice("saved");
+ app.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{const p=papers[b.dataset.r],r=last(p);r?result(p,r):start(p)});
 }
-
-/* ---------- पढ़ाई ---------- */
-function notes(topic){
- frame(`<div class="stack"><div><h1>टॉपिक के नोट्स</h1><p class="soft">टॉपिक पर दबाओ और टेस्ट से पहले दोहरा लो</p></div><section class="sheet pad" style="padding-top:4px;padding-bottom:4px">${study.map((t,i)=>`<details ${t.topic===topic?"open":""} ${i?"":'style="border:0"'}><summary><b style="white-space:normal">${esc(t.topic)}</b><span class="soft">${t.points.length} बिंदु</span></summary><ul>${t.points.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`).join("")||"<p>नोट्स नहीं मिले।</p>"}</section></div>`,"notes");
- if(topic)$("details[open]")?.scrollIntoView();
+const optRow=(l,o,c,tag="",at="")=>`<${at?"button":"div"} class="o ${c}" ${at}><b>${l}</b>${optHtml(o)}${tag?`<em>${tag}</em>`:""}</${at?"button":"div"}>`;
+const qHtml=q=>`<div class="head"><span class="tag">${esc(sub(q.subject))}</span>${starBtn(q.key)}</div><h1 class="qh" lang="hi">${esc(q.hi||q.en)}</h1>${q.hi&&q.en?`<p class="qe">${esc(q.en)}</p>`:""}`;
+const checked=(q,a)=>`<div class="opts">${q.options.map((o,n)=>{const l=L[n],g=l===q.answer,b=l===a&&!g;return optRow(l,o,g?"good":b?"bad":"",g?a===l?"Correct":"Right answer":b?"Your answer":"")}).join("")}</div>${q.explain?`<p class="why" lang="hi">${esc(q.explain)}</p>`:""}`;
+// Shared one-question-at-a-time screen with the numbered dots on top
+function stepper(left,N){
+ clearInterval(tick);turn++;
+ app.innerHTML=`<div class="exam"><div class="bar"><div class="wrap">${left}<strong class="pos" role="status"></strong><button class="quit" id="quit">Exit</button></div><div class="stripw"><div class="strip" role="group" aria-label="Questions">${Array.from({length:N},(_,k)=>`<button data-k="${k}">${k+1}</button>`).join("")}</div></div></div><main class="wrap body"></main><div class="foot"><div class="wrap"><button class="btn alt" id="prev">Back</button><button class="btn" id="nx">Next</button></div></div></div>`;
+ return{body:$(".body"),paint(i,cls){$(".pos").textContent=`${i+1} / ${N}`;const s=$(".strip");s.querySelectorAll("button").forEach((b,k)=>{b.className=cls(k)+(k===i?" c":"");k===i?b.setAttribute("aria-current","step"):b.removeAttribute("aria-current")});const c=s.children[i];s.scrollLeft=c.offsetLeft-s.offsetLeft-s.clientWidth/2+17}};
 }
-
-/* ---------- टेस्ट ---------- */
-const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-// हर बार सवाल और विकल्प नए क्रम में। order = [सवाल नंबर, विकल्पों का क्रम]
-const newOrder=p=>shuf(p.questions.map((q,i)=>[i,shuf(q.options.map((_,k)=>k))]));
-const arrange=(p,order)=>order.map(([i,o])=>{const q=p.questions[i];return{...q,options:o.map(k=>q.options[k]),answer:L[o.indexOf(L.indexOf(q.answer))]}});
 function start(p){
  if(p!==nextPaper())return home();
  let run=mem.get("run");
- if(!run||run.paper!==p.id||run.ans.length!==p.questions.length){run={paper:p.id,order:newOrder(p),ans:Array(p.questions.length).fill(""),begin:Date.now(),end:Date.now()+p.minutes*6e4};mem.set("run",run)}
- const Q=arrange(p,run.order),letters=q=>[...L.slice(0,q.options.length),"E"];
- frame(`<h1 style="margin-bottom:18px">${esc(p.title)}</h1><div class="test"><div class="sheet">${Q.map((q,i)=>`<section class="q" id="q${i}">${qHead(q,i)}
- <div class="opts" role="group" aria-label="सवाल ${i+1} के विकल्प">${letters(q).map((l,k)=>`<button class="opt" data-i="${i}" data-l="${l}" aria-pressed="false"><span class="bub" aria-hidden="true">${l}</span>${l=="E"?optHtml("प्रयास नहीं किया|Not attempted"):optHtml(q.options[k])}</button>`).join("")}</div></section>`).join("")}</div>
- <aside class="sheet marks omr" aria-label="OMR शीट"><div class="grid">${Q.map((q,i)=>`<div class="r"><a href="#q${i}">${i+1}</a>${[...L].map(l=>letters(q).includes(l)?`<button class="bub" data-i="${i}" data-l="${l}" aria-label="सवाल ${i+1}, ${l}" aria-pressed="false">${l}</button>`:"<span></span>").join("")}</div>`).join("")}</div>
- <div class="foot"><div class="row sp"><span class="clock"></span><span class="cnt"></span></div><button class="btn sub-btn">जमा करो</button></div></aside></div>
- <div class="bar"><span class="clock"></span><button class="btn alt" id="omr" aria-expanded="false">OMR <span class="cnt"></span></button><button class="btn sub-btn">जमा करो</button></div>`);
- const total=p.questions.length;
- const paint=()=>{app.querySelectorAll("[data-l]").forEach(b=>{const on=run.ans[b.dataset.i]===b.dataset.l;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});
-  app.querySelectorAll(".cnt").forEach(c=>c.textContent=run.ans.filter(Boolean).length+"/"+total)};
- app.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{const i=b.dataset.i;run.ans[i]=run.ans[i]===b.dataset.l?"":b.dataset.l;mem.set("run",run);paint()});
- const omr=$(".omr"),ob=$("#omr"),tog=o=>{omr.classList.toggle("open",o);ob.setAttribute("aria-expanded",omr.classList.contains("open"))};
- ob.onclick=()=>tog();omr.querySelectorAll("a").forEach(a=>a.onclick=e=>{e.preventDefault();tog(false);$(a.getAttribute("href")).scrollIntoView()});
- let over=false;const end=()=>{if(over)return;over=true;clearInterval(tick);if(dlg.open)dlg.close();finish(p,run)};
- app.querySelectorAll(".sub-btn").forEach(b=>b.onclick=()=>{const left=run.ans.filter(a=>!a).length;
-  dlg.innerHTML=`<h2>टेस्ट जमा करें?</h2><p style="margin:8px 0 18px">${left?left+" सवाल अभी खाली हैं।":"सारे सवाल भर दिए हैं।"}</p><div class="row"><button class="btn" id="y">जमा करो</button><button class="btn alt" id="n">वापस जाओ</button></div>`;
-  dlg.showModal();$("#n").onclick=()=>dlg.close();$("#y").onclick=end});
- const clock=()=>{const s=Math.max(0,Math.ceil((run.end-Date.now())/1000));app.querySelectorAll(".clock").forEach(c=>{c.textContent=mmss(s);c.classList.toggle("low",s<=60)});if(!s)end()};
- paint();tick=setInterval(clock,1000);document.onvisibilitychange=clock;clock();
+ if(!run||run.paper!==p.id||run.ans.length!==p.questions.length){run={paper:p.id,order:newOrder(p),ans:Array(p.questions.length).fill(""),begin:Date.now(),end:Date.now()+p.minutes*6e4,cur:0,seen:0};mem.set("run",run)}
+ const Q=arrange(p,run.order),N=Q.length,ui=stepper('<span class="clock" role="timer"></span>',N);let i=run.cur||0,over=false;
+ const pend=()=>run.ans.flatMap((a,k)=>a?[]:[k]),save=()=>mem.set("run",run);
+ const paint=()=>{const pe=pend();ui.paint(i,k=>run.ans[k]?"f":k<run.seen?"miss":"");
+  // Submit comes only at the end; while questions are pending the button leads back to them.
+  const end=run.seen>=N-1;$("#nx").textContent=end&&!pe.length?"Submit test":i<N-1&&!(end&&run.back)?"Next":"Finish";$("#prev").disabled=!i};
+ const draw=()=>{run.cur=i;run.seen=Math.max(run.seen||0,i);save();const q=Q[i];
+  ui.body.innerHTML=`<section>${qHtml(q)}<div class="opts">${[...q.options,"प्रयास नहीं किया | Not attempted"].map((o,k)=>{const l=k<q.options.length?L[k]:"E";return optRow(l,o,(l=="E"?"skip ":"")+(run.ans[i]===l?"on":""),"",`data-l="${l}" aria-pressed="${run.ans[i]===l}"`)}).join("")}</div></section>`;
+  bindStar();ui.body.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{const l=b.dataset.l;run.ans[i]=run.ans[i]===l?"":l;save();paint();ui.body.querySelectorAll("[data-l]").forEach(x=>{const on=run.ans[i]===x.dataset.l;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)})});
+  paint();scrollTo(0,0)};
+ const go=k=>{i=k;if(dlg.open)dlg.close();draw()};
+ const end=()=>{if(over)return;over=true;clearInterval(tick);if(dlg.open)dlg.close();finish(p,run)};
+ const left=()=>Math.max(0,Math.ceil((run.end-Date.now())/1000));
+ const submit=()=>{const pe=pend();run.back=true;save();
+  dlg.innerHTML=pe.length?`<h2>${pe.length} question${pe.length>1?"s":""} pending</h2><p style="margin-top:6px">You still have ${mmss(left())} left. Tap a number to answer it. If you don't know it, choose E, Not attempted.</p><div class="pend">${pe.map(k=>`<button data-p="${k}" aria-label="Question ${k+1}">${k+1}</button>`).join("")}</div><button class="btn sun" id="y" style="width:100%">Go to question ${pe[0]+1}</button>`
+  :`<h2>Submit your test?</h2><p style="margin:6px 0 20px">All ${N} questions are done. You have ${mmss(left())} left, so you can still check your answers.</p><div class="row"><button class="btn" id="y">Submit test</button><button class="btn alt" id="n">Check again</button></div>`;
+  dlg.showModal();dlg.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>go(+b.dataset.p));$("#y").onclick=pe.length?()=>go(pe[0]):end;if(!pe.length)$("#n").onclick=()=>dlg.close()};
+ app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{const k=+b.dataset.k;if(k<=run.seen+1)go(k)});
+ $("#prev").onclick=()=>go(i-1);
+ $("#nx").onclick=()=>{const pe=pend();if(run.back&&pe.length){const n=pe.find(k=>k>i);return n!==undefined?go(n):submit()}if(i<N-1&&!(run.back||run.seen>=N-1&&!pe.length))go(i+1);else submit()};
+ $("#quit").onclick=()=>{dlg.innerHTML=`<h2>Leave the test?</h2><p style="margin:6px 0 20px">Your answers are saved, but the timer keeps running.</p><div class="row"><button class="btn" id="n">Stay here</button><button class="btn alt" id="y">Leave</button></div>`;dlg.showModal();$("#n").onclick=()=>dlg.close();$("#y").onclick=()=>{dlg.close();home()}};
+ const clock=()=>{const s=left(),c=$(".clock");if(!c)return clearInterval(tick);c.textContent=mmss(s);c.classList.toggle("low",s<=60);if(!s)end()};
+ draw();tick=setInterval(clock,1000);clock();
 }
-const qHead=(q,i)=>`<div class="top"><span class="no">${i+1}</span><div><p class="hi">${esc(q.hi||q.en)}</p>${q.hi&&q.en?`<p class="en" lang="en">${esc(q.en)}</p>`:""}</div></div>`;
 function finish(p,run){
  let right=0,wrong=0;const Q=arrange(p,run.order);Q.forEach((q,i)=>{const a=run.ans[i];if(a===q.answer)right++;else if(a&&a!="E")wrong++});
  const now=Math.min(Date.now(),run.end),old=mem.get("mine",[]);
  const r={paperId:p.id,at:now,seconds:Math.round((now-run.begin)/1000),total:Q.length,right,wrong,score:Math.round((right-wrong*p.neg)*100)/100,ans:run.ans,order:run.order,attempt:old.filter(m=>m.paperId===p.id).length+1};
- mem.set("mine",[...old,r]);mem.set("run",null);result(p,r);
+ // Keep full detail only for the latest attempt of a paper so storage stays small
+ mem.set("mine",[...old.map(m=>m.paperId===p.id?{...m,ans:[],order:[]}:m),r]);mem.set("fixed",mem.get("fixed",[]).filter(k=>!k.startsWith(p.id+":")));mem.set("run",null);active();result(p,r,true);
 }
-function result(p,r){
- const i=papers.indexOf(p),Q=arrange(p,r.order),ok=pct(r)>=pass,nx=papers[i+1],retry=!ok&&p===nextPaper();
- const mark=(q,k)=>{const a=r.ans[k];return a===q.answer?"good":a&&a!="E"?"bad":""},miss={};
+function result(p,r,fresh){
+ const i=papers.indexOf(p),Q=arrange(p,r.order),ok=pct(r)>=pass,nx=papers[i+1],retry=p===nextPaper(),go=passed(p)&&nx&&nx===nextPaper(),miss={},skip=r.total-r.right-r.wrong,col=["#ffc531","#fff","#ff7a59","#8fb2ff"];
  Q.forEach((q,k)=>{if(r.ans[k]!==q.answer&&study.some(t=>t.topic===q.subject))miss[q.subject]=(miss[q.subject]||0)+1});
- const weak=Object.entries(miss).sort((a,b)=>b[1]-a[1]).slice(0,4);
- frame(`<div class="stack"><section class="sheet marks"><div class="pad"><h2>${esc(p.title)}</h2><p class="score" style="margin:12px 0 8px">${num(r.score)} <small>/ ${r.total}</small></p>
- <p class="${ok?"okt":"err"}">${num(pct(r))}%, ${ok?"पास":`पास नहीं, ${pass}% चाहिए`}</p><p>${r.right} सही, ${r.wrong} गलत, ${r.total-r.right-r.wrong} छोड़े</p>
- <p class="soft">${esc(user)}, कोशिश ${r.attempt}, ${new Date(r.at).toLocaleString("hi-IN",{day:"numeric",month:"long",year:"numeric",hour:"numeric",minute:"2-digit"})}, समय लगा ${mmss(r.seconds)}</p>
- <div class="mini" role="img" aria-label="हर सवाल का नतीजा">${Q.map((q,k)=>`<span class="bub ${mark(q,k)}">${k+1}</span>`).join("")}</div><p class="soft" style="font-size:15px">हरा सही, गुलाबी गलत, सफ़ेद छोड़ा हुआ</p></div></section>
- <p>इस नतीजे का स्क्रीनशॉट लेकर आशुतोष को भेजो।</p><div class="row">${retry?'<button class="btn" id="again">रीटेस्ट दो</button>':""}<button class="btn ${retry?"alt":""}" id="home">${ok&&nx&&nx===nextPaper()?`पेपर ${i+2} पर जाओ`:"टेस्ट की सूची पर जाओ"}</button></div>
- ${weak.length?`<section class="sheet pad"><h2>ये टॉपिक दोहराओ</h2><div class="row" style="column-gap:22px">${weak.map(([t,n])=>`<button class="link" data-w="${esc(t)}">${esc(t)} (${n} छूटे)</button>`).join("")}</div></section>`:""}
- <h2>जवाब मिलाओ</h2><div class="sheet">${Q.map((q,k)=>sheetQ(q,k,r.ans[k])).join("")}</div></div>`,"home");
- $("#home").onclick=async()=>{await loadPapers();home()};if(retry)$("#again").onclick=()=>start(p);
+ const weak=Object.entries(miss).sort((a,b)=>b[1]-a[1]).slice(0,3),when=new Date(r.at).toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+ const text=`*${p.title}*\n${user}: ${num(pct(r))}% ${ok?"PASS ✅":"RETEST ❌"}\nScore: ${num(r.score)} / ${r.total}\nCorrect: ${r.right}, Wrong: ${r.wrong}, Skipped: ${skip}\nTime: ${mmss(r.seconds)}, Attempt: ${r.attempt}\n${when}`;
+ page(`<section class="res ${ok?"y":"n"}" style="position:relative">${ok&&fresh?`<div class="conf" aria-hidden="true">${Array.from({length:36},(_,k)=>`<i style="left:${Math.random()*100}%;background:${col[k%4]};animation-delay:${Math.random()*.7}s"></i>`).join("")}</div>`:""}
+ <div class="wrap"><p>${esc(p.title)}</p><div class="ring" style="--v:${pct(r)}"><b>${Math.round(pct(r)*10)/10}%</b></div><h1>${ok?`Well done, ${esc(user)}!`:"Not passed yet"}</h1><p>${num(r.score)} / ${r.total} marks${ok?"":`. You need ${pass}% to pass.`}</p></div></section>
+ <main class="wrap over stack pad" style="gap:18px"><section class="card"><div class="three" style="margin:0"><div><b class="g">${r.right}</b>Correct</div><div><b class="r">${r.wrong}</b>Wrong</div><div><b class="soft">${skip}</b>Skipped</div></div>
+ <p class="soft" style="margin-top:12px;text-align:center;font-size:16px">Attempt ${r.attempt}, ${when}, time taken ${mmss(r.seconds)}</p></section>
+ <div style="display:grid;gap:14px">${share(text)}${retry?'<button class="btn sun" id="again">Take retest</button>':go?`<button class="btn sun" id="nxt">Go to Test ${i+2}</button>`:""}<button class="btn alt" id="rev">Check answers</button></div>
+ ${weak.length?`<section class="card weak"><h2 style="margin-bottom:12px">Revise these topics</h2><div class="row">${weak.map(([t,n])=>`<button data-w="${esc(t)}">${ico(t)} ${esc(sub(t))}, ${n} missed</button>`).join("")}</div></section>`:""}</main>`,"home");
+ $("#rev").onclick=()=>review(p,r);if(retry)$("#again").onclick=()=>start(p);if($("#nxt"))$("#nxt").onclick=home;
  app.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>notes(b.dataset.w));
 }
-const sheetQ=(q,i,a)=>`<section class="q">${qHead(q,i)}<div class="opts">${q.options.map((o,k)=>{const l=L[k],g=l===q.answer,b=l===a&&!g;
- return `<div class="opt ${g?"good":b?"bad":""}"><span class="bub">${l}</span>${optHtml(o)}${g?`<span class="tag">${a===l?"तुम्हारा जवाब, सही":"सही जवाब"}</span>`:b?'<span class="tag">तुम्हारा जवाब</span>':""}</div>`}).join("")}</div>${q.explain?`<p class="exp">${esc(q.explain)}</p>`:""}</section>`;
+function review(p,r){
+ const Q=arrange(p,r.order),N=Q.length,ui=stepper("<strong>Answers</strong>",N);let i=0;
+ const mark=k=>{const a=r.ans[k];return a===Q[k].answer?"good":a&&a!="E"?"bad":""};
+ const draw=()=>{ui.body.innerHTML=`<section>${qHtml(Q[i])}${mark(i)?"":'<p class="notice" style="margin-top:12px">You skipped this one.</p>'}${checked(Q[i],r.ans[i])}</section>`;bindStar();ui.paint(i,mark);$("#prev").disabled=!i;$("#nx").textContent=i<N-1?"Next":"Done";scrollTo(0,0)};
+ app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{i=+b.dataset.k;draw()});
+ $("#prev").onclick=()=>{i--;draw()};$("#nx").onclick=()=>{if(i<N-1){i++;draw()}else result(p,r)};$("#quit").onclick=()=>result(p,r);draw();
+}
+/* Practice: mistakes and saved questions, answer shown at once */
+function practice(kind){
+ const keys=shuf(kind=="mistakes"?mistakes():saved()).slice(0,20);
+ if(!keys.length)return page(`<main class="wrap stack pad" style="padding-top:26px"><section class="card stack" style="gap:14px"><h1>${kind=="mistakes"?"No mistakes to fix":"Nothing saved yet"}</h1><p>${kind=="mistakes"?"Questions you get wrong or skip in a test will collect here for practice.":"Tap Save on any question and it will be kept here."}</p><button class="btn" id="bk">Back to tests</button></section></main>`,"home"),void($("#bk").onclick=home);
+ const Q=keys.map(k=>{const q=byKey(k),o=shuf(q.options.map((_,n)=>n));return{...q,options:o.map(n=>q.options[n]),answer:L[o.indexOf(L.indexOf(q.answer))]}}),N=Q.length,A=Array(N).fill(""),ui=stepper(`<strong>${kind=="mistakes"?"Fix mistakes":"Saved"}</strong>`,N);let i=0;
+ const mark=k=>A[k]?A[k]===Q[k].answer?"good":"bad":"";
+ const draw=()=>{const q=Q[i];ui.body.innerHTML=`<section>${qHtml(q)}${A[i]?checked(q,A[i]):`<div class="opts">${q.options.map((o,k)=>optRow(L[k],o,"","",`data-l="${L[k]}"`)).join("")}</div>`}</section>`;bindStar();
+  ui.body.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{A[i]=b.dataset.l;if(A[i]===q.answer&&kind=="mistakes")mem.set("fixed",[...new Set([...mem.get("fixed",[]),q.key])]);active();draw()});
+  ui.paint(i,mark);$("#prev").disabled=!i;$("#nx").textContent=i<N-1?"Next":"Finish";scrollTo(0,0)};
+ app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{i=+b.dataset.k;draw()});
+ $("#prev").onclick=()=>{i--;draw()};$("#quit").onclick=home;$("#nx").onclick=()=>{if(i<N-1){i++;return draw()}const ok=A.filter((a,k)=>a&&a===Q[k].answer).length;stage();over(`${ok} / ${N}`,"correct in this practice",()=>practice(kind),false,["Back to tests",home])};draw();
+}
 
-/* ---------- शुरू ---------- */
+/* ---------- Study ---------- */
+function notes(topic){
+ const t=study.find(x=>x.topic===topic);
+ page(t?`<main class="wrap stack pad" style="gap:14px;padding-top:14px"><button class="back" id="all">All topics</button><h1>${ico(t.topic)} ${esc(sub(t.topic))}</h1><ul class="pts" lang="hi">${t.points.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></main>`
+ :`<section class="hero"><div class="wrap"><div><h1>Study notes</h1><p>Pick a topic and revise before your test.</p></div></div></section><main class="wrap over pad"><div class="topics">${study.map((x,i)=>`<button class="tp" data-n="${i}"><i aria-hidden="true">${ico(x.topic)}</i><strong>${esc(sub(x.topic))}</strong><small>${x.points.length} notes</small></button>`).join("")}</div></main>`,"notes");
+ if(t)$("#all").onclick=()=>notes();
+ app.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>notes(study[b.dataset.n].topic));
+}
+
+/* ---------- Progress ---------- */
+function progress(){
+ const S={},res=papers.filter(last),st=streak(),ok=papers.filter(passed).length,top=Math.max(0,...res.map(p=>Math.max(...all(p).map(pct)))),fx=mem.get("fixed",[]).length;
+ res.forEach(p=>{const r=last(p);arrange(p,r.order).forEach((q,k)=>{const s=S[q.subject]??=[0,0];s[1]++;if(r.ans[k]===q.answer)s[0]++})});
+ const B=[["🚀","First step","Finish one test",res.length>0],["🏅","First pass","Pass one test",ok>0],["🔥","3-day streak","Study 3 days in a row",st>=3],["⚡","7-day streak","Study 7 days in a row",st>=7],["💯","90 club","Score 90% or more",top>=90],["🎯","Fixer","Fix 25 mistakes",fx>=25],["📚","Halfway","Pass 8 tests",ok>=8],["👑","Champion","Pass every test",papers.length>0&&ok==papers.length]];
+ const subs=Object.entries(S).sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1]);
+ const text=`*${user}'s BPSC progress*\nTests passed: ${ok} / ${papers.length}\nBest score: ${num(top)}%\nStreak: ${st} days`+(subs.length?`\nWeakest topic: ${sub(subs[0][0])}\nStrongest topic: ${sub(subs.at(-1)[0])}`:"");
+ page(`<section class="hero"><div class="wrap"><div><h1>Your progress</h1><p>${ok} of ${papers.length} tests passed</p></div></div></section><main class="wrap over stack pad" style="gap:18px"><section class="st"><div><b>${st}</b>day streak</div><div><b>${num(top)}%</b>best score</div><div><b>${fx}</b>mistakes fixed</div></section>
+ <section class="card"><h2>By subject</h2>${subs.length?`<p class="soft">Weakest first</p>${subs.map(([k,[a,b]])=>`<div class="sb"><div><span>${ico(k)} ${esc(sub(k))}</span><strong>${Math.round(a/b*100)}%</strong></div><i><b style="width:${a/b*100}%"></b></i></div>`).join("")}`:"<p>Finish your first test to see which subjects are strong and which need work.</p>"}</section>
+ <section class="card"><h2 style="margin-bottom:14px">Badges</h2><div class="bd">${B.map(([i,t,d,y])=>`<div class="${y?"":"no"}"><i aria-hidden="true">${i}</i><strong>${t}</strong>${y?"Earned":d}</div>`).join("")}</div></section>${share(text)}</main>`,"prog");
+}
+
+/* ---------- Games ---------- */
+const best=(k,v,low)=>{const b=mem.get("best",{}),n=b[k]===undefined||(low?v<b[k]:v>b[k]);if(n){b[k]=v;mem.set("best",b)}return n};
+const GAMES=[["finger","a","⚡","Fastest Finger First","10 reasoning questions, 15 seconds each. Faster answers earn more points.",v=>v+" pts",()=>finger()],["order","b","⏳","Right Order","Put events in order of year",v=>v+" / 5",()=>order()],["tf","c","✅","True or False","As many as you can in 60 seconds",v=>v+" right",()=>tf()],["pair","d","🧩","Match Pairs","Match 6 pairs, fast",v=>v+" s",()=>pair()],["react","e","🎯","Quick Tap","Tap when it turns green",v=>v+" ms",()=>react()]];
+function gamesPage(){
+ const b=mem.get("best",{});
+ page(`<section class="hero"><div class="wrap"><div><h1>Take a break, play</h1><p>Games never change your test marks.</p></div></div></section><main class="wrap over pad"><div class="gs">${GAMES.map(([k,c,i,t,d,v],n)=>`<button class="gm ${c}" data-g="${n}"><i aria-hidden="true">${i}</i><strong>${t}</strong><small>${d}</small>${b[k]===undefined?"":`<em>Best: ${v(b[k])}</em>`}</button>`).join("")}</div></main>`,"games");
+ app.querySelectorAll("[data-g]").forEach(x=>x.onclick=()=>GAMES[x.dataset.g][6]());
+}
+const stage=()=>{page('<main class="wrap play pad" id="g"></main>',"games");return turn};
+function over(title,text,again,fresh,back=["All games",gamesPage],name){
+ active();
+ $("#g").innerHTML=`<div class="big"><span style="font-size:44px">${title}</span><small>${text}${fresh?"<br>New best score!":""}</small></div><div style="display:grid;gap:14px;margin-top:18px">${again?'<button class="btn sun" id="ag">Play again</button>':""}${name?share(`*${name}*\n${user}: ${title}\nCan you beat it?`):""}<button class="btn alt" id="bk">${back[0]}</button></div>`;
+ if(again)$("#ag").onclick=again;$("#bk").onclick=back[1];
+}
+async function count(me){for(const n of[3,2,1]){$("#g").innerHTML=`<div class="big"><span style="font-size:90px;line-height:1">${n}</span><small>Get ready</small></div>`;await wait(700);if(me!==turn)return true}}
+async function finger(){
+ const qs=shuf(games.finger||[]).slice(0,10).map(q=>{const o=shuf(q.options.map((_,k)=>k));return{...q,options:o.map(k=>q.options[k]),answer:L[o.indexOf(L.indexOf(q.answer))]}}),me=stage(),LIM=15000;let a=0,hit=0;
+ if(await count(me))return;
+ for(let k=0;k<qs.length;k++){
+  const q=qs[k];$("#g").innerHTML=`<div class="vs"><span>Points<b>${a}</b></span><span></span><span>Question<b>${k+1}/${qs.length}</b></span></div><div class="tm" style="--d:${LIM}ms"><i></i></div><h1 class="qh">${esc(q.hi)}</h1>${q.en?`<p class="qe">${esc(q.en)}</p>`:""}<div class="opts">${q.options.map((o,n)=>optRow(L[n],o,"","",`data-l="${L[n]}"`)).join("")}</div><p class="say" role="status"></p>`;
+  const t0=performance.now(),l=await new Promise(z=>{const t=setTimeout(()=>z(""),LIM);app.querySelectorAll("[data-l]").forEach(x=>x.onclick=()=>{clearTimeout(t);z(x.dataset.l)})}),ms=performance.now()-t0,ok=l===q.answer;
+  if(me!==turn)return;$(".tm").classList.add("stop");
+  app.querySelectorAll("[data-l]").forEach(x=>{x.disabled=true;x.classList.toggle("good",x.dataset.l===q.answer);x.classList.toggle("bad",x.dataset.l===l&&!ok)});
+  const pt=ok?10+Math.max(0,Math.ceil((LIM-ms)/1000)):0;a+=pt;if(ok)hit++;$(".say").textContent=ok?`Correct, +${pt} (${(ms/1000).toFixed(1)} s)`:l?"Wrong":"Time up";$(".say").className="say "+(ok?"g":"r");
+  await wait(1500);if(me!==turn)return;
+ }
+ over(`${a} points`,`${hit} of ${qs.length} correct`,finger,best("finger",a),undefined,"Fastest Finger First");
+}
+async function order(){
+ const me=stage();let hit=0;if(await count(me))return;
+ for(let k=0;k<5;k++){
+  const it=[];for(const e of shuf(games.order||[]))if(it.length<4&&it.every(x=>Math.abs(x[2]-e[2])>1))it.push(e);
+  const want=[...it].sort((a,b)=>a[2]-b[2]).map(e=>it.indexOf(e)),got=[];
+  $("#g").innerHTML=`<div class="vs"><span>Right<b>${hit}</b></span><span></span><span>Round<b>${k+1}/5</b></span></div><h1 class="qh">Tap from oldest to newest</h1><div class="opts">${it.map((e,n)=>`<button class="o" data-o="${n}"><b></b><span>${esc(e[0])}<small>${esc(e[1])}</small></span></button>`).join("")}</div><p class="say" role="status"></p>`;
+  await new Promise(z=>app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{const n=+b.dataset.o,at=got.indexOf(n);if(at>=0)got.splice(at);else got.push(n);app.querySelectorAll("[data-o]").forEach(x=>{const p=got.indexOf(+x.dataset.o);x.classList.toggle("on",p>=0);x.firstChild.textContent=p>=0?p+1:""});if(got.length==4)z()}));
+  if(me!==turn)return;const ok=got.every((n,x)=>n===want[x]);if(ok)hit++;
+  app.querySelectorAll("[data-o]").forEach(b=>{const n=+b.dataset.o,p=want.indexOf(n);b.disabled=true;b.className="o "+(got[p]===n?"good":"bad");b.firstChild.textContent=p+1;b.insertAdjacentHTML("beforeend",`<em>${it[n][2]}</em>`)});
+  $(".say").innerHTML=`${ok?"Perfect order!":"Not quite. The numbers show the right order."}<br><button class="btn" id="on" style="margin-top:12px">${k<4?"Next":"Finish"}</button>`;$("#on").scrollIntoView({block:"nearest"});
+  await new Promise(z=>$("#on").onclick=z);if(me!==turn)return;
+ }
+ over(`${hit} / 5`,"rounds in the right order",order,best("order",hit),undefined,"Right Order");
+}
+function tf(){
+ const me=stage(),qs=shuf(games.truefalse||[]),end=Date.now()+60000;let k=0,ok=0,busy=false;
+ const fin=()=>{if(me!==turn)return;turn++;clearInterval(tick);over(`${ok} right`,`out of ${k} answered`,tf,best("tf",ok),undefined,"True or False")};
+ $("#g").innerHTML='<div class="vs"><span>Right<b id="ok">0</b></span><span></span><span>Seconds<b id="sc">60</b></span></div><div class="card" style="min-height:160px;display:grid;place-content:center;text-align:center"><h1 class="qh" lang="hi" id="st"></h1></div><div class="two"><button class="btn y" data-v="1">True</button><button class="btn x" data-v="0">False</button></div><p class="say" role="status"></p>';
+ const show=()=>{$("#st").textContent=qs[k].text;busy=false};show();
+ app.querySelectorAll("[data-v]").forEach(b=>b.onclick=async()=>{if(busy)return;busy=true;const q=qs[k],r=(b.dataset.v=="1")===!!q.answer;k++;if(r)ok++;$("#ok").textContent=ok;$(".say").textContent=(r?"Right! ":"Wrong. ")+q.why;$(".say").className="say "+(r?"g":"r");await wait(r?700:1700);if(me!==turn)return;k<qs.length?show():fin()});
+ tick=setInterval(()=>{const s=Math.max(0,Math.ceil((end-Date.now())/1000));if(me!==turn)return clearInterval(tick);$("#sc").textContent=s;if(!s)fin()},250);
+}
+function pair(){
+ const me=stage(),ps=shuf(games.pairs||[]).slice(0,6),A=shuf(ps.map((p,i)=>[p[0],i])),B=shuf(ps.map((p,i)=>[p[1],i]));let sel=null,left=ps.length,t0=Date.now(),lock=false;
+ $("#g").innerHTML=`<h1>Match the pairs</h1><p class="soft">Tap one, then tap its partner. A wrong match adds 2 seconds.</p><div class="two" lang="hi">${A.map((x,n)=>`<button class="mt" data-s="a" data-i="${x[1]}">${esc(x[0])}</button><button class="mt" data-s="b" data-i="${B[n][1]}">${esc(B[n][0])}</button>`).join("")}</div>`;
+ app.querySelectorAll(".mt").forEach(b=>b.onclick=async()=>{
+  if(lock||b.classList.contains("good"))return;
+  if(!sel||sel.dataset.s===b.dataset.s){sel?.classList.remove("on");sel=b;b.classList.add("on");return}
+  const o=sel;sel=null;o.classList.remove("on");
+  if(o.dataset.i===b.dataset.i){o.classList.add("good");b.classList.add("good");if(!--left){const s=Math.round((Date.now()-t0)/100)/10;await wait(500);if(me===turn)over(`${s} seconds`,"All 6 pairs matched",pair,best("pair",s,true),undefined,"Match Pairs")}}
+  else{lock=true;o.classList.add("bad");b.classList.add("bad");t0-=2000;await wait(600);o.classList.remove("bad");b.classList.remove("bad");lock=false}
+ });
+}
+async function react(){
+ const me=stage(),T=[];$("#g").innerHTML='<button class="big" id="rx"></button>';
+ const box=$("#rx"),put=(c,t,s)=>{box.className="big "+c;box.innerHTML=`<span>${t}</span><small>${s}</small>`},tap=()=>new Promise(z=>{box.onpointerdown=e=>{e.preventDefault();z(performance.now())};box.onkeydown=e=>{if((e.key==" "||e.key=="Enter")&&!e.repeat){e.preventDefault();z(performance.now())}}});
+ put("","Ready?","Wait on red. Tap as soon as it turns green. 5 rounds. Tap to begin.");await tap();
+ while(T.length<5){
+  if(me!==turn)return;put("wait","Wait…",`${T.length+1} / 5`);
+  let t;const early=await Promise.race([tap().then(()=>true),new Promise(z=>t=setTimeout(()=>z(false),1200+Math.random()*2600))]);clearTimeout(t);if(me!==turn)return;
+  if(early){put("","Too early!","Tap to try again");await tap();continue}
+  put("go","Tap!","");const t0=performance.now(),ms=Math.max(1,Math.round(await tap()-t0));if(me!==turn)return;T.push(ms);
+  if(T.length<5){put("",ms+" ms","Tap to continue");await wait(250);await tap()}
+ }
+ if(me!==turn)return;const av=Math.round(T.reduce((x,y)=>x+y)/5);over(`${av} ms`,"average of 5 taps",react,best("react",av,true),undefined,"Quick Tap");
+}
+
+/* ---------- Start ---------- */
 let inn;try{inn=sessionStorage.getItem("rt_in")}catch{}
 inn&&mem.get("name")?enter(mem.get("name")):welcome();
 </script>
