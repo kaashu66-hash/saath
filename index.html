@@ -107,12 +107,12 @@ dialog{border:0;border-radius:24px;padding:24px;width:calc(100% - 32px);max-widt
 .conf{position:absolute;inset:0;overflow:hidden;pointer-events:none}.conf i{position:absolute;top:-16px;width:9px;height:15px;border-radius:2px;animation:fall 2.4s ease-in forwards}
 @keyframes fall{to{transform:translateY(560px) rotate(620deg);opacity:0}}
 /* bottom navigation, like an app */
-.nav{position:fixed;inset:auto 0 0;z-index:4;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+.nav{position:fixed;inset:auto 0 0;z-index:4;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
 .nav button{border:0;background:none;color:var(--soft);font-weight:600;font-size:14px;line-height:1.2;display:grid;justify-items:center;gap:3px;padding:7px 0;border-radius:14px}
 .nav svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .nav [aria-current]{color:var(--blue);background:var(--sky)}
 .pad{padding-bottom:110px!important}
-@media(min-width:760px){.nav{inset:0 0 auto auto;left:auto;right:max(18px,calc(50vw - 522px));border:0;background:none;grid-template-columns:repeat(4,auto);gap:4px;padding:11px 0;position:absolute}.nav button{display:flex;color:#fff;font-size:17px;padding:8px 14px;gap:7px}.nav svg{width:21px;height:21px}.nav [aria-current]{background:#fff}.pad{padding-bottom:60px!important}}
+@media(min-width:760px){.nav{inset:0 0 auto auto;left:auto;right:max(18px,calc(50vw - 522px));border:0;background:none;grid-template-columns:repeat(5,auto);gap:4px;padding:11px 0;position:absolute}.nav button{display:flex;color:#fff;font-size:17px;padding:8px 14px;gap:7px}.nav svg{width:21px;height:21px}.nav [aria-current]{background:#fff}.pad{padding-bottom:60px!important}}
 .brand{font:700 17px/1.2 "Baloo 2",Mukta,sans-serif}
 .st{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.st div{background:#fff;border-radius:18px;padding:13px 6px;text-align:center;font-size:14px;line-height:1.3;color:var(--soft)}.st b{display:block;font:800 25px/1.2 "Baloo 2",Mukta,sans-serif;color:var(--ink)}
 .qk{display:grid;grid-template-columns:1fr 1fr;gap:12px}.qk button{border:0;border-radius:18px;padding:16px;text-align:left;background:#fff;line-height:1.3;min-height:92px}.qk strong{display:block;font-size:18px}.qk small{color:var(--soft);font-size:15px}.qk i{font-style:normal;font-size:25px;display:block}
@@ -142,6 +142,10 @@ a.btn{display:inline-grid;place-items:center;text-decoration:none}.btn.wa{backgr
 .big{display:grid;place-content:center;justify-items:center;text-align:center;gap:12px;min-height:min(40dvh,400px);border-radius:28px;border:0;width:100%;padding:24px;font:800 30px/1.3 "Baloo 2",Mukta,sans-serif;color:#fff;background:var(--blue);touch-action:manipulation}.big.wait{background:var(--no)}.big.go{background:var(--ok)}.big small{font:500 18px/1.5 Mukta,sans-serif}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.two .btn{min-height:74px;font-size:21px}.btn.y{background:var(--ok);box-shadow:0 4px 0 #086237}.btn.x{background:var(--no);box-shadow:0 4px 0 #9c1c30}
 .mt{border:2px solid var(--line);background:#fff;border-radius:16px;min-height:62px;padding:8px 10px;font-weight:600;line-height:1.3}.mt.on{border-color:var(--blue);background:var(--sky)}.mt.good{border-color:var(--ok);background:var(--okt);color:var(--ok)}.mt.bad{border-color:var(--no);background:var(--not)}
+/* topics */
+.tl{display:grid;gap:12px}.tc{border:0;background:#fff;border-radius:20px;padding:16px;text-align:left;display:grid;grid-template-columns:54px minmax(0,1fr);gap:6px 14px;align-items:center;width:100%}.tc>i{font-style:normal;font-size:28px;width:54px;height:54px;border-radius:15px;background:var(--sky);display:grid;place-items:center}
+.tc strong{display:block;font-size:19px;line-height:1.3}.tc small{display:block;font-size:15px;color:var(--soft);line-height:1.4}.tc .prog{grid-column:1/-1;border-radius:3px;overflow:hidden;margin-top:6px}
+.nt{max-width:760px;display:grid;gap:12px}.nt p{font-size:18px;line-height:1.65}.nt strong{color:var(--deep)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.conf{display:none}}
 </style>
 </head>
@@ -162,11 +166,11 @@ const opt=o=>{const [h,...e]=String(o).split("|");return{hi:h.trim(),en:e.join("
 const optHtml=o=>{o=opt(o);return `<span>${esc(o.hi)}${o.en&&o.en!==o.hi?`<small>${esc(o.en)}</small>`:""}</span>`};
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-let user="", papers=[], study=[], games={}, isDone=[], pass=75, waNum="", examDate="", problems=[], tick=null, turn=0;
+let user="", papers=[], topics=[], study=[], games={}, isDone=[], pass=75, waNum="", examDate="", problems=[], tick=null, turn=0;
 
 /* ---------- questions.json ---------- */
 async function loadPapers(){
- papers=[];problems=[];let j;
+ papers=[];topics=[];problems=[];let j;
  try{const r=await fetch(QUESTIONS+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const t=await r.text();try{j=JSON.parse(t)}catch(e){problems.push(QUESTIONS+" has a typing mistake: "+e.message);return}}
  catch{problems.push(location.protocol=="file:"?"Open this page from its GitHub link. It cannot load the questions when opened as a file.":"The questions did not load. Check your internet and refresh.");return}
  study=j.study||[];games=j.games||{};pass=+j.passPercent||75;waNum=String(j.whatsapp||"").replace(/\D/g,"");examDate=j.examDate||"";
@@ -178,6 +182,11 @@ async function loadPapers(){
   if(!p.questions?.length)bad.push("no questions");
   if(bad.length)return problems.push("Test "+(i+1)+": "+bad.join(", "));
   const f=String(p.negative??"1/3").split("/");p.neg=Math.abs(+f[0]/(+f[1]||1))||0;p.minutes=+p.minutes||p.questions.length;papers.push(p)});
+ topics=(j.topics||[]).filter((t,i)=>{
+  const bad=[];if(!t.id||ids.has(t.id))bad.push("id is missing or repeated");ids.add(t.id);
+  (t.questions||[]).forEach((q,n)=>{const k=L.indexOf(q.answer);if(!q.hi&&!q.en||!Array.isArray(q.options)||q.options.length<2||q.options.length>4||!q.answer||k<0||k>=q.options.length)bad.push("question "+(n+1)+" is not complete")});
+  if(!t.questions?.length)bad.push("no questions");
+  if(bad.length)problems.push("Topic "+(i+1)+": "+bad.join(", "));return !bad.length});
 }
 const SUB={"प्राचीन भारत":["Ancient India","🏺"],"मध्यकालीन भारत":["Medieval India","🏰"],"आधुनिक भारत":["Modern India","🇮🇳"],"बिहार का इतिहास":["History of Bihar","🛕"],"भारत का भूगोल":["Geography of India","🏔️"],"बिहार का भूगोल":["Geography of Bihar","🌾"],"राजव्यवस्था":["Polity","⚖️"],"अर्थव्यवस्था":["Economy","💰"],"भौतिकी और रसायन":["Physics and Chemistry","⚗️"],"जीव विज्ञान":["Biology","🧬"],"विश्व भूगोल और पर्यावरण":["World and Environment","🌍"],"गणित और तर्कशक्ति":["Maths and Reasoning","🧮"],"करंट अफेयर्स: बिहार":["Current Affairs: Bihar","📰"],"करंट अफेयर्स: देश-दुनिया":["Current Affairs: India and World","🗞️"]};
 const sub=s=>SUB[s]?.[0]||s||"General", ico=s=>SUB[s]?.[1]||"📘";
@@ -190,7 +199,7 @@ const passed=p=>isDone.includes(papers.indexOf(p)+1)||all(p).some(r=>pct(r)>=pas
 const nextPaper=()=>papers.find(p=>!passed(p));
 const newOrder=p=>shuf(p.questions.map((q,i)=>[i,shuf(q.options.map((_,k)=>k))]));
 const arrange=(p,order)=>order.map(([i,o])=>{const q=p.questions[i];return{...q,key:p.id+":"+i,options:o.map(k=>q.options[k]),answer:L[o.indexOf(L.indexOf(q.answer))]}});
-const byKey=k=>{const n=k.lastIndexOf(":"),p=papers.find(p=>p.id===k.slice(0,n)),q=p?.questions[k.slice(n+1)];return q&&{...q,key:k}};
+const byKey=k=>{const n=k.lastIndexOf(":"),p=[...papers,...topics].find(p=>p.id===k.slice(0,n)),q=p?.questions[k.slice(n+1)];return q&&{...q,key:k}};
 const today=(d=new Date)=>d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
 const active=()=>{const d=mem.get("days",[]),t=today();if(!d.includes(t))mem.set("days",[...d,t].slice(-400))};
 const streak=()=>{const d=new Set(mem.get("days",[])),x=new Date;let n=0;if(!d.has(today(x)))x.setDate(x.getDate()-1);while(d.has(today(x))){n++;x.setDate(x.getDate()-1)}return n};
@@ -209,8 +218,8 @@ function welcome(){
 }
 async function enter(n){user=n;try{sessionStorage.setItem("rt_in","1")}catch{}await loadPapers();home()}
 const svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
-const TABS=[["home","Tests",'<path d="M9 5h10M9 12h10M9 19h10M4 5l1 1 1.5-2M4 12l1 1 1.5-2M4 19l1 1 1.5-2"/>'],["notes","Study",'<path d="M12 6c-2-1.6-5-2-8-1.6v13.8c3-.4 6 0 8 1.6 2-1.6 5-2 8-1.6V4.4C17 4 14 4.4 12 6zM12 6v13.8"/>'],["games","Games",'<path d="M8 7h8a5 5 0 0 1 5 5.5c-.3 3-1.300 5.500-3 5.500-1.500 0-2-2-3.500-2h-5c-1.500 0-2 2-3.500 2-1.700 0-2.700-2.500-3-5.500A5 5 0 0 1 8 7zM8 10v3M6.500 11.500h3M16 11.500h.01"/>'],["prog","Progress",'<path d="M4 20V11M10 20V4M16 20v-6M21 20H3"/>']];
-const GO={home:()=>home(),notes:()=>notes(),games:()=>gamesPage(),prog:()=>progress()};
+const TABS=[["home","Tests",'<path d="M9 5h10M9 12h10M9 19h10M4 5l1 1 1.5-2M4 12l1 1 1.5-2M4 19l1 1 1.5-2"/>'],["notes","Study",'<path d="M12 6c-2-1.6-5-2-8-1.6v13.8c3-.4 6 0 8 1.6 2-1.6 5-2 8-1.6V4.4C17 4 14 4.4 12 6zM12 6v13.8"/>'],["topics","Topics",'<path d="M6 3.500h12v17l-6-4.500-6 4.500zM9.500 8.500h5"/>'],["games","Games",'<path d="M8 7h8a5 5 0 0 1 5 5.5c-.3 3-1.300 5.500-3 5.500-1.500 0-2-2-3.500-2h-5c-1.500 0-2 2-3.500 2-1.700 0-2.700-2.500-3-5.500A5 5 0 0 1 8 7zM8 10v3M6.500 11.500h3M16 11.500h.01"/>'],["prog","Progress",'<path d="M4 20V11M10 20V4M16 20v-6M21 20H3"/>']];
+const GO={home:()=>home(),notes:()=>notes(),topics:()=>topicsPage(),games:()=>gamesPage(),prog:()=>progress()};
 function page(html,tab){
  clearInterval(tick);turn++;
  app.innerHTML=`<header class="top"><div class="wrap"><div class="who"><span class="av" aria-hidden="true">${esc([...user][0]?.toUpperCase())}</span><span>${esc(user)}</span></div></div></header>${html}<nav class="nav" aria-label="Main">${TABS.map(([k,t,d])=>`<button data-t="${k}" ${k==tab?'aria-current="page"':""}>${svg(d)}<span>${t}</span></button>`).join("")}</nav>`;
@@ -318,6 +327,38 @@ function notes(topic){
  :`<section class="hero"><div class="wrap"><div><h1>Study notes</h1><p>Pick a topic and revise before your test.</p></div></div></section><main class="wrap over pad"><div class="topics">${study.map((x,i)=>`<button class="tp" data-n="${i}"><i aria-hidden="true">${ico(x.topic)}</i><strong>${esc(sub(x.topic))}</strong><small>${x.points.length} notes</small></button>`).join("")}</div></main>`,"notes");
  if(t)$("#all").onclick=()=>notes();
  app.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>notes(study[b.dataset.n].topic));
+}
+
+/* ---------- Topics: long notes plus their own questions ---------- */
+// Each entry of "topics" in questions.json: id, subject, hi, en, icon, notes [{title, points}], questions. **text** in notes is shown bold.
+const rich=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>");
+const words=t=>(t.notes||[]).flatMap(n=>[n.title,...n.points]).join(" ").split(/\s+/).length;
+const tpGet=t=>{const s=mem.get("tp",{})[t.id];return s&&s.ans?.length===t.questions.length?s:null};
+const tpSet=(t,s)=>mem.set("tp",{...mem.get("tp",{}),[t.id]:s});
+const tpStat=t=>{const s=tpGet(t),N=t.questions.length;if(!s)return{N,done:0,right:0,wrong:[]};const Q=arrange(t,s.order);return{N,done:s.ans.filter(Boolean).length,right:Q.filter((q,k)=>s.ans[k]===q.answer).length,wrong:Q.flatMap((q,k)=>s.ans[k]&&s.ans[k]!==q.answer?[k]:[])}};
+function topicsPage(){
+ page(`<section class="hero"><div class="wrap"><div><h1>Topics</h1><p>Read the notes, then solve the questions.</p></div></div></section><main class="wrap over pad">${problems.map(x=>`<p class="notice" style="margin-bottom:12px">${esc(x)}</p>`).join("")}${topics.length?`<div class="tl">${topics.map((t,i)=>{const s=tpStat(t);return `<button class="tc" data-i="${i}"><i aria-hidden="true">${esc(t.icon||ico(t.subject))}</i><span><small>${esc(sub(t.subject))}</small><strong lang="hi">${esc(t.hi)}</strong><small>${esc(t.en)}</small><small>${s.done?`${s.done} of ${s.N} done, ${s.right} correct`:`${s.N} questions`}</small></span><span class="prog"><i style="width:${s.done/s.N*100}%"></i></span></button>`}).join("")}</div>`:'<section class="card"><h2>No topics yet</h2><p>New topics will show up here.</p></section>'}</main>`,"topics");
+ app.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>topicPage(topics[b.dataset.i]));
+}
+function topicPage(t){
+ const s=tpStat(t),all=s.done===s.N,main=all?"Start again":s.done?"Continue questions":`Start ${s.N} questions`;
+ page(`<main class="wrap stack pad" style="gap:16px;padding-top:14px"><button class="back" id="all">All topics</button><div><span class="tag">${esc(sub(t.subject))}</span><h1 lang="hi">${esc(t.hi)}</h1><p class="soft">${esc(t.en)}</p></div>
+ <section class="card next">${s.done?`<div class="three" style="margin:0"><div><b class="g">${s.right}</b>Correct</div><div><b class="r">${s.wrong.length}</b>Wrong</div><div><b class="soft">${s.N-s.done}</b>Left</div></div>`:`<div class="facts"><span>About ${Math.round(words(t)/100)*100} words</span><span>${s.N} questions</span><span>No timer</span></div>`}
+ <button class="btn sun" data-go>${main}</button>${s.wrong.length?`<button class="btn alt" id="redo">Redo wrong ones (${s.wrong.length})</button>`:""}${all?share(`*${t.en}*\n${user}: ${s.right} / ${s.N} correct`):""}</section>
+ <div class="nt" lang="hi">${(t.notes||[]).map(n=>`<section class="card" style="display:grid;gap:10px"><h2>${esc(n.title)}</h2>${n.points.map(x=>`<p>${rich(x)}</p>`).join("")}</section>`).join("")}</div>
+ <button class="btn sun" data-go>${main}</button></main>`,"topics");
+ $("#all").onclick=topicsPage;app.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>topicQuiz(t));if($("#redo"))$("#redo").onclick=()=>topicQuiz(t,true);
+}
+function topicQuiz(t,redo){
+ let s=tpGet(t);if(!s||!redo&&s.ans.every(Boolean)){s={order:newOrder(t),ans:Array(t.questions.length).fill(""),cur:0};tpSet(t,s)}
+ const full=arrange(t,s.order),idx=redo?tpStat(t).wrong:full.map((_,k)=>k),Q=idx.map(k=>full[k]),N=Q.length,A=redo?Array(N).fill(""):s.ans,ui=stepper(`<strong>${redo?"Wrong ones":"Topic"}</strong>`,N);let i=redo?0:Math.min(s.cur||0,N-1);
+ const mark=k=>A[k]?A[k]===Q[k].answer?"good":"bad":"",end=()=>topicPage(t);
+ const draw=()=>{const q=Q[i];if(!redo){s.cur=i;tpSet(t,s)}
+  ui.body.innerHTML=`<section>${qHtml(q)}${A[i]?checked(q,A[i]):`<div class="opts">${q.options.map((o,k)=>optRow(L[k],o,"","",`data-l="${L[k]}"`)).join("")}</div>`}</section>`;bindStar();
+  ui.body.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{A[i]=b.dataset.l;if(redo&&A[i]===q.answer)s.ans[idx[i]]=A[i];tpSet(t,s);active();draw()});
+  ui.paint(i,mark);$("#prev").disabled=!i;$("#nx").textContent=i<N-1?"Next":"Finish";scrollTo(0,0)};
+ app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{i=+b.dataset.k;draw()});
+ $("#prev").onclick=()=>{i--;draw()};$("#quit").onclick=end;$("#nx").onclick=()=>{if(i<N-1){i++;draw()}else end()};draw();
 }
 
 /* ---------- Progress ---------- */
