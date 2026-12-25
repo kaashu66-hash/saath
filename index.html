@@ -145,7 +145,8 @@ a.btn{display:inline-grid;place-items:center;text-decoration:none}.btn.wa{backgr
 /* topics */
 .tl{display:grid;gap:12px}.tc{border:0;background:#fff;border-radius:20px;padding:16px;text-align:left;display:grid;grid-template-columns:54px minmax(0,1fr);gap:6px 14px;align-items:center;width:100%}.tc>i{font-style:normal;font-size:28px;width:54px;height:54px;border-radius:15px;background:var(--sky);display:grid;place-items:center}
 .tc strong{display:block;font-size:19px;line-height:1.3}.tc small{display:block;font-size:15px;color:var(--soft);line-height:1.4}.tc .prog{grid-column:1/-1;border-radius:3px;overflow:hidden;margin-top:6px}
-.nt{max-width:760px;display:grid;gap:12px}.nt p{font-size:18px;line-height:1.65}.nt strong{color:var(--deep)}
+.nt{max-width:760px;display:grid;gap:12px}.nt p{font-size:18px;line-height:1.65}.nt strong{color:var(--deep)}.nt .en{display:block;font-size:16px;line-height:1.5;color:var(--soft);margin-top:3px}.nt p+p.bi{border-top:1px solid var(--line);padding-top:12px}
+.gh{margin:22px 0 10px}.gh:first-child{margin-top:0}.gh small{display:block;font:400 15px/1.4 Mukta,sans-serif;color:var(--soft)}.over .gh:first-child{color:#fff}.over .gh:first-child small{color:#fff}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.conf{display:none}}
 </style>
 </head>
@@ -171,7 +172,7 @@ let user="", papers=[], topics=[], study=[], games={}, isDone=[], pass=75, waNum
 /* ---------- questions.json ---------- */
 async function loadPapers(){
  papers=[];topics=[];problems=[];let j;
- try{const r=await fetch(QUESTIONS+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const t=await r.text();try{j=JSON.parse(t)}catch(e){problems.push(QUESTIONS+" has a typing mistake: "+e.message);return}}
+ try{const r=await fetch(QUESTIONS,{cache:"no-cache"});if(!r.ok)throw 0;const t=await r.text();try{j=JSON.parse(t)}catch(e){problems.push(QUESTIONS+" has a typing mistake: "+e.message);return}}
  catch{problems.push(location.protocol=="file:"?"Open this page from its GitHub link. It cannot load the questions when opened as a file.":"The questions did not load. Check your internet and refresh.");return}
  study=j.study||[];games=j.games||{};pass=+j.passPercent||75;waNum=String(j.whatsapp||"").replace(/\D/g,"");examDate=j.examDate||"";
  isDone=Object.entries(j.isDone||{}).filter(([,v])=>v===true||+v===1).map(([k])=>parseInt(k.replace(/\D/g,"")));
@@ -336,18 +337,28 @@ const words=t=>(t.notes||[]).flatMap(n=>[n.title,...n.points]).join(" ").split(/
 const tpGet=t=>{const s=mem.get("tp",{})[t.id];return s&&s.ans?.length===t.questions.length?s:null};
 const tpSet=(t,s)=>mem.set("tp",{...mem.get("tp",{}),[t.id]:s});
 const tpStat=t=>{const s=tpGet(t),N=t.questions.length;if(!s)return{N,done:0,right:0,wrong:[]};const Q=arrange(t,s.order);return{N,done:s.ans.filter(Boolean).length,right:Q.filter((q,k)=>s.ans[k]===q.answer).length,wrong:Q.flatMap((q,k)=>s.ans[k]&&s.ans[k]!==q.answer?[k]:[])}};
+const card=(t,i)=>{const s=tpStat(t);return `<button class="tc" data-i="${i}"><i aria-hidden="true">${esc(t.icon||ico(t.subject))}</i><span><small>${t.book?"Topic "+(i+1):esc(sub(t.subject))}</small><strong lang="hi">${esc(t.hi)}</strong><small>${esc(t.en)}</small><small>${s.done?`${s.done} of ${s.N} done, ${s.right} correct`:`${s.N} questions`}</small></span><span class="prog"><i style="width:${s.done/s.N*100}%"></i></span></button>`};
+const bookTopics=()=>topics.filter(t=>t.book);
 function topicsPage(){
- page(`<section class="hero"><div class="wrap"><div><h1>Topics</h1><p>Read the notes, then solve the questions.</p></div></div></section><main class="wrap over pad">${problems.map(x=>`<p class="notice" style="margin-bottom:12px">${esc(x)}</p>`).join("")}${topics.length?`<div class="tl">${topics.map((t,i)=>{const s=tpStat(t);return `<button class="tc" data-i="${i}"><i aria-hidden="true">${esc(t.icon||ico(t.subject))}</i><span><small>${esc(sub(t.subject))}</small><strong lang="hi">${esc(t.hi)}</strong><small>${esc(t.en)}</small><small>${s.done?`${s.done} of ${s.N} done, ${s.right} correct`:`${s.N} questions`}</small></span><span class="prog"><i style="width:${s.done/s.N*100}%"></i></span></button>`}).join("")}</div>`:'<section class="card"><h2>No topics yet</h2><p>New topics will show up here.</p></section>'}</main>`,"topics");
- app.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>topicPage(topics[b.dataset.i]));
+ const day=topics.filter(t=>!t.book),bk=bookTopics(),ok=bk.filter(t=>tpStat(t).done===t.questions.length).length;
+ page(`<section class="hero"><div class="wrap"><div><h1>Topics</h1><p>Read the notes, then solve the questions.</p></div></div></section><main class="wrap over pad">${problems.map(x=>`<p class="notice" style="margin-bottom:12px">${esc(x)}</p>`).join("")}${topics.length?`<div class="tl">${bk.length?`<button class="tc" id="book"><i aria-hidden="true">📖</i><span><small>Full book</small><strong lang="hi">आधुनिक भारत का इतिहास</strong><small>History of Modern India</small><small>${ok} of ${bk.length} topics done</small></span><span class="prog"><i style="width:${ok/bk.length*100}%"></i></span></button>`:""}${day.map(card).join("")}</div>`:'<section class="card"><h2>No topics yet</h2><p>New topics will show up here.</p></section>'}</main>`,"topics");
+ app.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>topicPage(day[b.dataset.i]));if(bk.length)$("#book").onclick=()=>bookPage();
 }
+function bookPage(at){
+ const bk=bookTopics();let g="";
+ page(`<main class="wrap stack pad" style="gap:6px;padding-top:14px"><button class="back" id="all">All topics</button><div style="margin-bottom:14px"><h1 lang="hi">आधुनिक भारत का इतिहास</h1><p class="soft">History of Modern India, ${bk.length} topics, ${bk.reduce((n,t)=>n+t.questions.length,0)} questions</p></div><div class="tl">${bk.map((t,i)=>{const n=t.group?.en!==g;g=t.group?.en;return(n&&t.group?`<h2 class="gh" lang="hi">${esc(t.group.hi)}<small lang="en">${esc(t.group.en)}</small></h2>`:"")+card(t,i)}).join("")}</div></main>`,"topics");
+ $("#all").onclick=topicsPage;app.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>topicPage(bk[b.dataset.i]));
+ if(at>=0)app.querySelector(`[data-i="${at}"]`).scrollIntoView({block:"center"});
+}
+const point=x=>{const[a,...e]=x.split(" | ");return e.length?`<p class="bi">${rich(a)}<span class="en" lang="en">${rich(e.join(" | "))}</span></p>`:`<p>${rich(a)}</p>`};
 function topicPage(t){
- const s=tpStat(t),all=s.done===s.N,main=all?"Start again":s.done?"Continue questions":`Start ${s.N} questions`;
- page(`<main class="wrap stack pad" style="gap:16px;padding-top:14px"><button class="back" id="all">All topics</button><div><span class="tag">${esc(sub(t.subject))}</span><h1 lang="hi">${esc(t.hi)}</h1><p class="soft">${esc(t.en)}</p></div>
- <section class="card next">${s.done?`<div class="three" style="margin:0"><div><b class="g">${s.right}</b>Correct</div><div><b class="r">${s.wrong.length}</b>Wrong</div><div><b class="soft">${s.N-s.done}</b>Left</div></div>`:`<div class="facts"><span>About ${Math.round(words(t)/100)*100} words</span><span>${s.N} questions</span><span>No timer</span></div>`}
+ const s=tpStat(t),all=s.done===s.N,bk=t.book?bookTopics():[],at=bk.indexOf(t),nx=bk[at+1],main=all?"Start again":s.done?"Continue questions":`Start ${s.N} questions`;
+ page(`<main class="wrap stack pad" style="gap:16px;padding-top:14px"><button class="back" id="all">${t.book?"All book topics":"All topics"}</button><div><span class="tag">${esc(sub(t.subject))}</span><h1 lang="hi">${esc(t.hi)}</h1><p class="soft">${esc(t.en)}</p></div>
+ <section class="card next">${s.done?`<div class="three" style="margin:0"><div><b class="g">${s.right}</b>Correct</div><div><b class="r">${s.wrong.length}</b>Wrong</div><div><b class="soft">${s.N-s.done}</b>Left</div></div>`:`<div class="facts">${t.book?`<span>Book pages ${esc(t.pages)}</span>`:`<span>About ${Math.round(words(t)/100)*100} words</span>`}<span>${s.N} questions</span><span>No timer</span></div>`}
  <button class="btn sun" data-go>${main}</button>${s.wrong.length?`<button class="btn alt" id="redo">Redo wrong ones (${s.wrong.length})</button>`:""}${all?share(`*${t.en}*\n${user}: ${s.right} / ${s.N} correct`):""}</section>
- <div class="nt" lang="hi">${(t.notes||[]).map(n=>`<section class="card" style="display:grid;gap:10px"><h2>${esc(n.title)}</h2>${n.points.map(x=>`<p>${rich(x)}</p>`).join("")}</section>`).join("")}</div>
- <button class="btn sun" data-go>${main}</button></main>`,"topics");
- $("#all").onclick=topicsPage;app.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>topicQuiz(t));if($("#redo"))$("#redo").onclick=()=>topicQuiz(t,true);
+ <div class="nt" lang="hi">${(t.notes||[]).map(n=>`<section class="card" style="display:grid;gap:10px">${n.title?`<h2>${esc(n.title)}</h2>`:""}${n.points.map(point).join("")}</section>`).join("")}</div>
+ <button class="btn ${nx&&all?"alt":"sun"}" data-go>${main}</button>${nx?`<button class="btn ${all?"sun":"alt"}" id="nt">Next topic: ${esc(nx.en)}</button>`:""}</main>`,"topics");
+ $("#all").onclick=t.book?()=>bookPage(at):topicsPage;if(nx)$("#nt").onclick=()=>topicPage(nx);app.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>topicQuiz(t));if($("#redo"))$("#redo").onclick=()=>topicQuiz(t,true);
 }
 function topicQuiz(t,redo){
  let s=tpGet(t);if(!s||!redo&&s.ans.every(Boolean)){s={order:newOrder(t),ans:Array(t.questions.length).fill(""),cur:0};tpSet(t,s)}
