@@ -197,7 +197,9 @@ const slug=s=>String(s||"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"-").replac
 const badQ=q=>{const k=L.indexOf(q.answer);return !q.hi&&!q.en||!Array.isArray(q.options)||q.options.length<2||q.options.length>4||!q.answer||k<0||k>=q.options.length};
 async function getJson(f,cache){
  let r;try{r=await fetch(DATA+f,{cache})}catch{throw"did not load. Check your internet and refresh"}
- if(!r.ok)throw"was not found in the data folder";
+ // The browser may have remembered "not found" from before the file was uploaded, so ask GitHub itself once more
+ if(!r.ok&&cache!="reload")return getJson(f,"reload");
+ if(!r.ok)throw"was not found in the data folder. If you uploaded it just now, wait 2 minutes and refresh";
  try{return JSON.parse(await r.text())}catch(e){throw"has a typing mistake: "+e.message}
 }
 // questions.json is the file of 25 Dec 2026. Its topics and book come first and keep the ids they always had.
