@@ -1,0 +1,16 @@
+{
+ "topics": [
+  {
+   "subject": "राजव्यवस्था",
+   "hi": "टॉपिक का हिंदी नाम",
+   "en": "Topic name in English",
+   "icon": "📘",
+   "notes": [
+    {"title":"नोट का शीर्षक","points":["यहाँ **ज़रूरी शब्द** के साथ हिंदी नोट लिखें। | Write the English line here."]}
+   ],
+   "questions": [
+    {"hi":"यहाँ सवाल लिखें","en":"Write the question here","options":["पहला | First","दूसरा | Second","तीसरा | Third","चौथा | Fourth"],"answer":"B","explain":"यहाँ कारण लिखें।"}
+   ]
+  }
+ ]
+}
