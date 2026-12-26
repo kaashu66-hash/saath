@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#1f4fe0">
-<title>Rashmi Loves Ashutosh Test</title>
+<title>Rashmi Ka Lakshya</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -146,6 +146,12 @@ a.btn{display:inline-grid;place-items:center;text-decoration:none}.btn.wa{backgr
 .tl{display:grid;gap:12px}.tc{border:0;background:#fff;border-radius:20px;padding:16px;text-align:left;display:grid;grid-template-columns:54px minmax(0,1fr);gap:6px 14px;align-items:center;width:100%}.tc>i{font-style:normal;font-size:28px;width:54px;height:54px;border-radius:15px;background:var(--sky);display:grid;place-items:center}
 .tc strong{display:block;font-size:19px;line-height:1.3}.tc small{display:block;font-size:15px;color:var(--soft);line-height:1.4}.tc .prog{grid-column:1/-1;border-radius:3px;overflow:hidden;margin-top:6px}
 .nt{max-width:760px;display:grid;gap:12px}.nt p{font-size:18px;line-height:1.65}.nt strong{color:var(--deep)}.nt .en{display:block;font-size:16px;line-height:1.5;color:var(--soft);margin-top:3px}.nt p+p.bi{border-top:1px solid var(--line);padding-top:12px}
+.nt .rd{background:#fff3d1;border-radius:12px;box-shadow:0 0 0 8px #fff3d1}
+.lst{border:0;background:var(--sky);color:var(--deep);border-radius:12px;font-weight:700;font-size:16px;padding:8px 14px;min-height:44px}
+.nh{display:flex;justify-content:space-between;align-items:center;gap:12px}.nh .lst{flex:none}
+.talk{position:fixed;z-index:5;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));max-width:520px;margin:auto;background:var(--ink);color:#fff;border-radius:18px;padding:10px;display:grid;grid-template-columns:1fr 1fr auto auto;gap:8px}
+.talk button{border:0;border-radius:12px;min-height:48px;padding:0 14px;font-weight:700;background:#ffffff24;color:#fff}.talk .go{background:var(--sun);color:var(--ink)}
+@media(min-width:760px){.talk{bottom:20px}}
 .gh{margin:22px 0 10px}.gh:first-child{margin-top:0}.gh small{display:block;font:400 15px/1.4 Mukta,sans-serif;color:var(--soft)}.over .gh:first-child{color:#fff}.over .gh:first-child small{color:#fff}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.conf{display:none}}
 </style>
@@ -156,7 +162,7 @@ a.btn{display:inline-grid;place-items:center;text-decoration:none}.btn.wa{backgr
 <script>
 "use strict";
 /* ---------- Helpers ---------- */
-const QUESTIONS="questions.json", L="ABCDE";
+const QUESTIONS="questions.json", DATA="data/", LIST="list.json", L="ABCDE";
 const $=s=>document.querySelector(s), app=$("#app"), dlg=$("#dlg");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const mem={get(k,d=null){try{return JSON.parse(localStorage.getItem("rt_"+k))??d}catch{return d}},
@@ -167,14 +173,14 @@ const opt=o=>{const [h,...e]=String(o).split("|");return{hi:h.trim(),en:e.join("
 const optHtml=o=>{o=opt(o);return `<span>${esc(o.hi)}${o.en&&o.en!==o.hi?`<small>${esc(o.en)}</small>`:""}</span>`};
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-let user="", papers=[], topics=[], study=[], games={}, isDone=[], pass=75, waNum="", examDate="", problems=[], tick=null, turn=0;
+let user="", core={}, papers=[], topics=[], books=[], qmap=new Map, dataReady=false, dataProblems=[], study=[], games={}, isDone=[], pass=75, waNum="", examDate="", problems=[], tick=null, turn=0;
 
 /* ---------- questions.json ---------- */
 async function loadPapers(){
- papers=[];topics=[];problems=[];let j;
+ papers=[];problems=[];let j;
  try{const r=await fetch(QUESTIONS,{cache:"no-cache"});if(!r.ok)throw 0;const t=await r.text();try{j=JSON.parse(t)}catch(e){problems.push(QUESTIONS+" has a typing mistake: "+e.message);return}}
  catch{problems.push(location.protocol=="file:"?"Open this page from its GitHub link. It cannot load the questions when opened as a file.":"The questions did not load. Check your internet and refresh.");return}
- study=j.study||[];games=j.games||{};pass=+j.passPercent||75;waNum=String(j.whatsapp||"").replace(/\D/g,"");examDate=j.examDate||"";
+ core=j;study=j.study||[];games=j.games||{};pass=+j.passPercent||75;waNum=String(j.whatsapp||"").replace(/\D/g,"");examDate=j.examDate||"";
  isDone=Object.entries(j.isDone||{}).filter(([,v])=>v===true||+v===1).map(([k])=>parseInt(k.replace(/\D/g,"")));
  const ids=new Set;
  (j.papers||[]).forEach((p,i)=>{
@@ -182,12 +188,47 @@ async function loadPapers(){
   (p.questions||[]).forEach((q,n)=>{const k=L.indexOf(q.answer);if(!q.hi&&!q.en||!Array.isArray(q.options)||q.options.length<2||q.options.length>4||!q.answer||k<0||k>=q.options.length)bad.push("question "+(n+1)+" is not complete")});
   if(!p.questions?.length)bad.push("no questions");
   if(bad.length)return problems.push("Test "+(i+1)+": "+bad.join(", "));
-  const f=String(p.negative??"1/3").split("/");p.neg=Math.abs(+f[0]/(+f[1]||1))||0;p.minutes=+p.minutes||p.questions.length;papers.push(p)});
- topics=(j.topics||[]).filter((t,i)=>{
-  const bad=[];if(!t.id||ids.has(t.id))bad.push("id is missing or repeated");ids.add(t.id);
-  (t.questions||[]).forEach((q,n)=>{const k=L.indexOf(q.answer);if(!q.hi&&!q.en||!Array.isArray(q.options)||q.options.length<2||q.options.length>4||!q.answer||k<0||k>=q.options.length)bad.push("question "+(n+1)+" is not complete")});
-  if(!t.questions?.length)bad.push("no questions");
-  if(bad.length)problems.push("Topic "+(i+1)+": "+bad.join(", "));return !bad.length});
+  const f=String(p.negative??"1/3").split("/");p.neg=Math.abs(+f[0]/(+f[1]||1))||0;p.title=String(p.title||"Test "+(i+1)).replace("Rashmi Loves Ashutosh","Rashmi Ka Lakshya");p.minutes=+p.minutes||p.questions.length;papers.push(p)});
+}
+/* ---------- data/list.json and the files it names ----------
+   list.json is checked on every visit. The files it names are kept by the browser, so old days open at once.
+   Topics with the same English name are joined, whichever day they came from. */
+const slug=s=>String(s||"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"-").replace(/^-|-$/g,"");
+const badQ=q=>{const k=L.indexOf(q.answer);return !q.hi&&!q.en||!Array.isArray(q.options)||q.options.length<2||q.options.length>4||!q.answer||k<0||k>=q.options.length};
+async function getJson(f,cache){
+ let r;try{r=await fetch(DATA+f,{cache})}catch{throw"did not load. Check your internet and refresh"}
+ if(!r.ok)throw"was not found in the data folder";
+ try{return JSON.parse(await r.text())}catch(e){throw"has a typing mistake: "+e.message}
+}
+// questions.json is the file of 25 Dec 2026. Its topics and book come first and keep the ids they always had.
+const CORE_BOOK={hi:"आधुनिक भारत का इतिहास",en:"History of Modern India",icon:"📖"};
+function coreFiles(){
+ const t=(core.topics||[]).map(t=>({...t,questions:(t.questions||[]).map((q,k)=>({...q,id:t.id+":"+k}))})),f={file:QUESTIONS,name:"2026-12-25"};
+ return[{...f,j:{book:CORE_BOOK,topics:t.filter(x=>x.book)}},{...f,j:{topics:t.filter(x=>!x.book)}}].filter(x=>x.j.topics.length);
+}
+async function loadData(ready){
+ const T=new Map,B=new Map,bad=[];qmap=new Map;let files=[];
+ try{files=[...new Set((await getJson(LIST,"no-cache")).files||[])]}catch(e){if(typeof e!="string")e="has a mistake";bad.push(DATA+LIST+" "+e)}
+ const got=await Promise.all(files.map(f=>getJson(f,"force-cache").then(j=>({j}),e=>({e}))));
+ await ready;
+ [...coreFiles(),...got.map((g,n)=>{const f=String(files[n]).split("?")[0];return{...g,file:DATA+f,name:f.replace(/\.json$/,"").split("/").pop()}})].forEach(({j,e,file,name},n)=>{
+  if(e)return bad.push(file+" "+e);
+  try{
+   const date=/^\d{4}-\d\d-\d\d$/.test(name)?name:"",bk=j.book?slug(j.book.en||name):"";
+   if(bk&&!B.has(bk))B.set(bk,{...j.book,id:bk,topics:[]});
+   (j.topics||[]).forEach((t,x)=>{
+    const s=slug(t.en||t.hi);if(!s)return bad.push(file+": topic "+(x+1)+" has no name");
+    const key=(bk?bk+"/":"")+s;let m=T.get(key);
+    if(!m){m={...t,key,book:bk,notes:[],questions:[],qids:new Set};T.set(key,m);if(bk)B.get(bk).topics.push(m)}
+    m.old??=t.id;if(date>=(m.last||"")){m.last=date;m.ord=n}m.newestFirst||=t.newestFirst;
+    const notes=(t.notes||[]).map(o=>({title:o.title||"",points:o.points||[],date}));m.notes=m.newestFirst?[...notes,...m.notes]:[...m.notes,...notes];
+    (t.questions||[]).forEach((q,k)=>{
+     if(badQ(q))return bad.push(file+": "+(t.en||t.hi)+", question "+(k+1)+" is not complete");
+     const id=q.id||name+":"+s+":"+k;if(qmap.has(id))return bad.push(file+": question id "+id+" is repeated");
+     const full={...q,subject:q.subject||t.subject,key:id};m.questions.push(full);qmap.set(id,full)})
+   })}catch{bad.push(file+" is not in the right format. Compare it with sample.json")}
+ });
+ topics=[...T.values()];books=[...B.values()];dataProblems=bad;dataReady=true;
 }
 const SUB={"प्राचीन भारत":["Ancient India","🏺"],"मध्यकालीन भारत":["Medieval India","🏰"],"आधुनिक भारत":["Modern India","🇮🇳"],"बिहार का इतिहास":["History of Bihar","🛕"],"भारत का भूगोल":["Geography of India","🏔️"],"बिहार का भूगोल":["Geography of Bihar","🌾"],"राजव्यवस्था":["Polity","⚖️"],"अर्थव्यवस्था":["Economy","💰"],"भौतिकी और रसायन":["Physics and Chemistry","⚗️"],"जीव विज्ञान":["Biology","🧬"],"विश्व भूगोल और पर्यावरण":["World and Environment","🌍"],"गणित और तर्कशक्ति":["Maths and Reasoning","🧮"],"करंट अफेयर्स: बिहार":["Current Affairs: Bihar","📰"],"करंट अफेयर्स: देश-दुनिया":["Current Affairs: India and World","🗞️"]};
 const sub=s=>SUB[s]?.[0]||s||"General", ico=s=>SUB[s]?.[1]||"📘";
@@ -200,7 +241,7 @@ const passed=p=>isDone.includes(papers.indexOf(p)+1)||all(p).some(r=>pct(r)>=pas
 const nextPaper=()=>papers.find(p=>!passed(p));
 const newOrder=p=>shuf(p.questions.map((q,i)=>[i,shuf(q.options.map((_,k)=>k))]));
 const arrange=(p,order)=>order.map(([i,o])=>{const q=p.questions[i];return{...q,key:p.id+":"+i,options:o.map(k=>q.options[k]),answer:L[o.indexOf(L.indexOf(q.answer))]}});
-const byKey=k=>{const n=k.lastIndexOf(":"),p=[...papers,...topics].find(p=>p.id===k.slice(0,n)),q=p?.questions[k.slice(n+1)];return q&&{...q,key:k}};
+const byKey=k=>{if(qmap.has(k))return qmap.get(k);const n=k.lastIndexOf(":"),p=papers.find(p=>p.id===k.slice(0,n)),q=p?.questions[k.slice(n+1)];return q&&{...q,key:k}};
 const today=(d=new Date)=>d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
 const active=()=>{const d=mem.get("days",[]),t=today();if(!d.includes(t))mem.set("days",[...d,t].slice(-400))};
 const streak=()=>{const d=new Set(mem.get("days",[])),x=new Date;let n=0;if(!d.has(today(x)))x.setDate(x.getDate()-1);while(d.has(today(x))){n++;x.setDate(x.getDate()-1)}return n};
@@ -213,16 +254,17 @@ const share=(text,cls="wa")=>`<a class="btn ${cls}" target="_blank" rel="noopene
 /* ---------- Welcome and frame ---------- */
 const ART=`<svg viewBox="0 0 240 190" aria-hidden="true"><ellipse cx="120" cy="176" rx="98" ry="9" fill="#1638a8"/><rect x="42" y="142" width="156" height="30" rx="8" fill="#ffc531"/><rect x="54" y="150" width="136" height="14" rx="3" fill="#fff"/><rect x="58" y="112" width="140" height="30" rx="8" fill="#ff7a59"/><rect x="58" y="120" width="126" height="14" rx="3" fill="#fff"/><rect x="48" y="82" width="136" height="30" rx="8" fill="#3fd0a4"/><rect x="60" y="90" width="124" height="14" rx="3" fill="#fff"/><path d="M118 14 196 42 118 70 40 42z" fill="#14204a"/><path d="M76 56v17c0 12 84 12 84 0V56l-42 15z" fill="#233272"/><path d="M118 42 178 52v24" fill="none" stroke="#ffc531" stroke-width="4" stroke-linecap="round"/><circle cx="178" cy="80" r="7" fill="#ffc531"/></svg>`;
 function welcome(){
- app.innerHTML=`<div class="hello"><div class="art">${ART}<h1>Rashmi Loves Ashutosh Test</h1><p>BPSC Prelims preparation</p></div>
+ app.innerHTML=`<div class="hello"><div class="art">${ART}<h1>Rashmi Ka Lakshya</h1><p>BPSC Prelims preparation</p></div>
  <form><label><span>Your name</span><input name="u" autocomplete="given-name" maxlength="40" required value="${esc(mem.get("name",""))}"></label><button class="btn">Start learning</button></form></div>`;
  $("form").onsubmit=e=>{e.preventDefault();const n=e.target.u.value.trim();if(!n)return;mem.set("name",n);enter(n)};
 }
-async function enter(n){user=n;try{sessionStorage.setItem("rt_in","1")}catch{}await loadPapers();home()}
+async function enter(n){user=n;try{sessionStorage.setItem("rt_in","1")}catch{}navigator.storage?.persist?.().catch(()=>{});const p=loadPapers(),d=loadData(p);await p;home();const at=turn;await d;if(turn===at||onTopics){const y=scrollY;onTopics?topicsPage():home();scrollTo(0,y)}}
+let onTopics=false;
 const svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const TABS=[["home","Tests",'<path d="M9 5h10M9 12h10M9 19h10M4 5l1 1 1.5-2M4 12l1 1 1.5-2M4 19l1 1 1.5-2"/>'],["notes","Study",'<path d="M12 6c-2-1.6-5-2-8-1.6v13.8c3-.4 6 0 8 1.6 2-1.6 5-2 8-1.6V4.4C17 4 14 4.4 12 6zM12 6v13.8"/>'],["topics","Topics",'<path d="M6 3.500h12v17l-6-4.500-6 4.500zM9.500 8.500h5"/>'],["games","Games",'<path d="M8 7h8a5 5 0 0 1 5 5.5c-.3 3-1.300 5.500-3 5.500-1.500 0-2-2-3.500-2h-5c-1.500 0-2 2-3.500 2-1.700 0-2.700-2.500-3-5.500A5 5 0 0 1 8 7zM8 10v3M6.500 11.500h3M16 11.500h.01"/>'],["prog","Progress",'<path d="M4 20V11M10 20V4M16 20v-6M21 20H3"/>']];
 const GO={home:()=>home(),notes:()=>notes(),topics:()=>topicsPage(),games:()=>gamesPage(),prog:()=>progress()};
 function page(html,tab){
- clearInterval(tick);turn++;
+ clearInterval(tick);turn++;onTopics=false;hush();
  app.innerHTML=`<header class="top"><div class="wrap"><div class="who"><span class="av" aria-hidden="true">${esc([...user][0]?.toUpperCase())}</span><span>${esc(user)}</span></div></div></header>${html}<nav class="nav" aria-label="Main">${TABS.map(([k,t,d])=>`<button data-t="${k}" ${k==tab?'aria-current="page"':""}>${svg(d)}<span>${t}</span></button>`).join("")}</nav>`;
  app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>GO[b.dataset.t]());scrollTo(0,0);
 }
@@ -233,7 +275,7 @@ function home(){
  const next=nextPaper(),run=mem.get("run"),ok=papers.filter(passed).length,r=next&&last(next),live=next&&run?.paper===next.id,res=papers.map(last).filter(Boolean);
  const avg=res.length?Math.round(res.reduce((s,x)=>s+pct(x),0)/res.length)+"%":"–",left=examDate?Math.ceil((new Date(examDate+"T00:00")-new Date(new Date().toDateString()))/864e5):-1,mi=mistakes().length,sa=saved().length;
  page(`<section class="hero"><div class="wrap"><div><h1>Hi ${esc(user)}!</h1><p>${!papers.length?"":ok==papers.length?"You have completed every test.":ok?`${ok} done, ${papers.length-ok} to go.`:"Let's start with Test 1."}</p></div>${papers.length?`<div class="ring" style="--v:${ok/papers.length*100}"><b>${ok}/${papers.length}</b></div>`:""}</div></section>
- <main class="wrap over stack pad" style="gap:18px">${problems.map(x=>`<p class="notice">${esc(x)}</p>`).join("")}
+ <main class="wrap over stack pad" style="gap:18px">${[...problems,...dataProblems].map(x=>`<p class="notice">${esc(x)}</p>`).join("")}
  ${next?`<section class="card next"><h2>${esc(next.title)}</h2><div class="facts"><span>${next.questions.length} questions</span><span>${next.minutes} min</span><span>${pass}% to pass</span></div>
  <p>${r?`Last time you got ${num(pct(r))}%. Questions and options will come in a new order.`:`1 mark for each correct answer${next.neg?`, ${num(next.neg)} cut for each wrong one`:""}.`}</p><button class="btn sun" id="go">${live?"Continue test":r?"Take retest":"Start test"}</button></section>`
  :papers.length?'<section class="card"><h2>All tests completed</h2><p>New tests will show up here.</p></section>':""}
@@ -249,7 +291,7 @@ const qHtml=q=>`<div class="head"><span class="tag">${esc(sub(q.subject))}</span
 const checked=(q,a)=>`<div class="opts">${q.options.map((o,n)=>{const l=L[n],g=l===q.answer,b=l===a&&!g;return optRow(l,o,g?"good":b?"bad":"",g?a===l?"Correct":"Right answer":b?"Your answer":"")}).join("")}</div>${q.explain?`<p class="why" lang="hi">${esc(q.explain)}</p>`:""}`;
 // Shared one-question-at-a-time screen with the numbered dots on top
 function stepper(left,N){
- clearInterval(tick);turn++;
+ clearInterval(tick);turn++;hush();
  app.innerHTML=`<div class="exam"><div class="bar"><div class="wrap">${left}<strong class="pos" role="status"></strong><button class="quit" id="quit">Exit</button></div><div class="stripw"><div class="strip" role="group" aria-label="Questions">${Array.from({length:N},(_,k)=>`<button data-k="${k}">${k+1}</button>`).join("")}</div></div></div><main class="wrap body"></main><div class="foot"><div class="wrap"><button class="btn alt" id="prev">Back</button><button class="btn" id="nx">Next</button></div></div></div>`;
  return{body:$(".body"),paint(i,cls){$(".pos").textContent=`${i+1} / ${N}`;const s=$(".strip");s.querySelectorAll("button").forEach((b,k)=>{b.className=cls(k)+(k===i?" c":"");k===i?b.setAttribute("aria-current","step"):b.removeAttribute("aria-current")});const c=s.children[i];s.scrollLeft=c.offsetLeft-s.offsetLeft-s.clientWidth/2+17}};
 }
@@ -330,43 +372,95 @@ function notes(topic){
  app.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>notes(study[b.dataset.n].topic));
 }
 
-/* ---------- Topics: long notes plus their own questions ---------- */
-// Each entry of "topics" in questions.json: id, subject, hi, en, icon, notes [{title, points}], questions. **text** in notes is shown bold.
-const rich=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>");
-const words=t=>(t.notes||[]).flatMap(n=>[n.title,...n.points]).join(" ").split(/\s+/).length;
-const tpGet=t=>{const s=mem.get("tp",{})[t.id];return s&&s.ans?.length===t.questions.length?s:null};
-const tpSet=(t,s)=>mem.set("tp",{...mem.get("tp",{}),[t.id]:s});
-const tpStat=t=>{const s=tpGet(t),N=t.questions.length;if(!s)return{N,done:0,right:0,wrong:[]};const Q=arrange(t,s.order);return{N,done:s.ans.filter(Boolean).length,right:Q.filter((q,k)=>s.ans[k]===q.answer).length,wrong:Q.flatMap((q,k)=>s.ans[k]&&s.ans[k]!==q.answer?[k]:[])}};
-const card=(t,i)=>{const s=tpStat(t);return `<button class="tc" data-i="${i}"><i aria-hidden="true">${esc(t.icon||ico(t.subject))}</i><span><small>${t.book?"Topic "+(i+1):esc(sub(t.subject))}</small><strong lang="hi">${esc(t.hi)}</strong><small>${esc(t.en)}</small><small>${s.done?`${s.done} of ${s.N} done, ${s.right} correct`:`${s.N} questions`}</small></span><span class="prog"><i style="width:${s.done/s.N*100}%"></i></span></button>`};
-const bookTopics=()=>topics.filter(t=>t.book);
-function topicsPage(){
- const day=topics.filter(t=>!t.book),bk=bookTopics(),ok=bk.filter(t=>tpStat(t).done===t.questions.length).length;
- page(`<section class="hero"><div class="wrap"><div><h1>Topics</h1><p>Read the notes, then solve the questions.</p></div></div></section><main class="wrap over pad">${problems.map(x=>`<p class="notice" style="margin-bottom:12px">${esc(x)}</p>`).join("")}${topics.length?`<div class="tl">${bk.length?`<button class="tc" id="book"><i aria-hidden="true">📖</i><span><small>Full book</small><strong lang="hi">आधुनिक भारत का इतिहास</strong><small>History of Modern India</small><small>${ok} of ${bk.length} topics done</small></span><span class="prog"><i style="width:${ok/bk.length*100}%"></i></span></button>`:""}${day.map(card).join("")}</div>`:'<section class="card"><h2>No topics yet</h2><p>New topics will show up here.</p></section>'}</main>`,"topics");
- app.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>topicPage(day[b.dataset.i]));if(bk.length)$("#book").onclick=()=>bookPage();
+/* ---------- Listen: the phone's own voice reads the notes ---------- */
+const synth=window.speechSynthesis;let talk=null;
+const RATES=[1,1.25,1.5,.75];
+function hush(){if(synth)synth.cancel();talk=null;$(".talk")?.remove();app.querySelectorAll(".rd").forEach(x=>x.classList.remove("rd"))}
+// Short pieces, because some phones cut a long one off in the middle
+const pieces=t=>t.split(/(?<=[।.?!:;])\s+/).flatMap(s=>s.length<170?[s]:s.match(/.{1,160}(?:\s|$)/g)||[s]).filter(s=>s.trim());
+function speech(el,en){
+ if(!en){const c=el.cloneNode(true);c.querySelectorAll(".en").forEach(x=>x.remove());return c.textContent.trim()}
+ return(el.querySelector(".en")||(el.lang=="en"?el:null))?.textContent.trim()||"";
 }
-function bookPage(at){
- const bk=bookTopics();let g="";
- page(`<main class="wrap stack pad" style="gap:6px;padding-top:14px"><button class="back" id="all">All topics</button><div style="margin-bottom:14px"><h1 lang="hi">आधुनिक भारत का इतिहास</h1><p class="soft">History of Modern India, ${bk.length} topics, ${bk.reduce((n,t)=>n+t.questions.length,0)} questions</p></div><div class="tl">${bk.map((t,i)=>{const n=t.group?.en!==g;g=t.group?.en;return(n&&t.group?`<h2 class="gh" lang="hi">${esc(t.group.hi)}<small lang="en">${esc(t.group.en)}</small></h2>`:"")+card(t,i)}).join("")}</div></main>`,"topics");
- $("#all").onclick=topicsPage;app.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>topicPage(bk[b.dataset.i]));
+function listen(els,from=0){
+ hush();if(!synth)return alertVoice("This browser cannot read aloud. Open the page in Chrome.");
+ const my=talk={els,i:from,on:true},v=synth.getVoices();
+ if(mem.get("say")!="en"&&v.length&&!v.some(x=>/^hi/i.test(x.lang)))alertVoice("If you hear nothing, add the Hindi voice: phone Settings, search Text-to-speech, and install Hindi.");
+ const bar=document.createElement("div");bar.className="talk";bar.setAttribute("role","group");bar.setAttribute("aria-label","Listen");bar.innerHTML='<button class="go" data-a="p"></button><button data-a="s">Stop</button><button data-a="r" aria-label="Speed"></button><button data-a="l" aria-label="Language"></button>';app.append(bar);
+ const show=()=>{bar.querySelector("[data-a=p]").textContent=my.on?"Pause":"Play";bar.querySelector("[data-a=r]").textContent=mem.get("rate",1)+"x";bar.querySelector("[data-a=l]").textContent=mem.get("say")=="en"?"English":"हिंदी"};
+ const play=()=>{
+  synth.cancel();const run=my.run=(my.run||0)+1;if(my.i>=my.els.length)return hush();
+  const el=my.els[my.i],en=mem.get("say")=="en"&&!!speech(el,true),p=pieces(speech(el,en));if(!p.length){my.i++;return play()}
+  app.querySelectorAll(".rd").forEach(x=>x.classList.remove("rd"));if(!el.matches("h2"))el.classList.add("rd");el.scrollIntoView({block:"center",behavior:"smooth"});
+  let k=0;const next=()=>{if(talk!==my||run!==my.run||!my.on)return;if(k>=p.length){my.i++;return play()}
+   const u=my.u=new SpeechSynthesisUtterance(p[k++]);u.lang=en?"en-IN":"hi-IN";u.rate=mem.get("rate",1);const vs=synth.getVoices(),a=vs.find(x=>x.lang.replace("_","-")==u.lang)||vs.find(x=>x.lang.startsWith(u.lang.slice(0,2)));if(a)u.voice=a;
+   u.onend=next;u.onerror=e=>{if(e.error!="interrupted"&&e.error!="canceled"&&talk===my&&run===my.run){my.on=false;show();alertVoice("The voice did not work on this phone. Check that Text-to-speech is on in phone Settings.")}};synth.speak(u)};next()};
+ bar.onclick=e=>{const a=e.target.dataset.a;if(a=="s")return hush();
+  if(a=="p"){my.on=!my.on;my.on?play():(my.run++,synth.cancel())}
+  if(a=="r"){mem.set("rate",RATES[(RATES.indexOf(mem.get("rate",1))+1)%RATES.length]);if(my.on)play()}
+  if(a=="l"){mem.set("say",mem.get("say")=="en"?"hi":"en");if(my.on)play()}show()};
+ show();play();
+}
+function alertVoice(t){$("#vmsg")?.remove();const p=document.createElement("p");p.id="vmsg";p.className="notice";p.setAttribute("role","status");p.textContent=t;$("#nt0")?.before(p)}
+if(synth){synth.getVoices();addEventListener("pagehide",()=>synth.cancel())}
+
+/* ---------- Topics ---------- */
+const rich=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>");
+const nw=n=>[n.title,...n.points].join(" ").split(/\s+/).length, words=t=>t.notes.reduce((s,n)=>s+nw(n),0);
+const BLOCK=50, PAGE=900;
+// Progress is kept per question id, so files added later never disturb it. a: [[id, option order, answer]]
+function tpGet(t){
+ let a=mem.get("tp2",{})[t.key];const have=new Map(t.questions.map(q=>[q.key,q]));
+ if(!a){const o=t.old&&mem.get("tp",{})[t.old];a=o?.order?o.order.map(([i,p],k)=>[t.old+":"+i,p,o.ans[k]||""]):[]}
+ a=a.filter(([k,o])=>have.has(k)&&o.length===have.get(k).options.length);
+ const seen=new Set(a.map(x=>x[0])),add=shuf(t.questions.filter(q=>!seen.has(q.key))).map(q=>[q.key,shuf(q.options.map((_,n)=>n)),""]);
+ return[...a,...add];
+}
+const tpSet=(t,a)=>mem.set("tp2",{...mem.get("tp2",{}),[t.key]:a});
+const tpQ=([k,o])=>{const q=qmap.get(k);return{...q,options:o.map(n=>q.options[n]),answer:L[o.indexOf(L.indexOf(q.answer))]}};
+const tpStat=t=>{const a=tpGet(t),ok=a.map(x=>x[2]&&tpQ(x).answer===x[2]);return{N:a.length,done:a.filter(x=>x[2]).length,right:ok.filter(Boolean).length,wrong:a.flatMap((x,k)=>x[2]&&!ok[k]?[k]:[])}};
+const isFull=t=>{const s=tpStat(t);return s.N>0&&s.done===s.N};
+const barHtml=(a,b)=>`<span class="prog"><i style="width:${b?a/b*100:0}%"></i></span>`;
+const card=(t,i)=>{const s=tpStat(t);return `<button class="tc" data-i="${i}"><i aria-hidden="true">${esc(t.icon||ico(t.subject))}</i><span><small>${t.book?"Topic "+(i+1):esc(sub(t.subject))}</small><strong lang="hi">${esc(t.hi||t.en)}</strong><small>${esc(t.en)}</small><small>${!s.N?"Notes only":s.done?`${s.done} of ${s.N} done, ${s.right} correct`:`${s.N} questions`}</small></span>${barHtml(s.done,s.N)}</button>`};
+function topicsPage(){
+ const day=topics.filter(t=>!t.book).sort((a,b)=>(b.last||"").localeCompare(a.last||"")||(b.ord||0)-(a.ord||0));
+ page(`<section class="hero"><div class="wrap"><div><h1>Topics</h1><p>Read the notes, then solve the questions.</p></div></div></section><main class="wrap over pad">${dataProblems.map(x=>`<p class="notice" style="margin-bottom:12px">${esc(x)}</p>`).join("")}${topics.length?`<div class="tl">${books.map((b,i)=>{const ok=b.topics.filter(isFull).length;return `<button class="tc" data-b="${i}"><i aria-hidden="true">${esc(b.icon||"📖")}</i><span><small>Book</small><strong lang="hi">${esc(b.hi||b.en)}</strong><small>${esc(b.en)}</small><small>${ok} of ${b.topics.length} topics done</small></span>${barHtml(ok,b.topics.length)}</button>`}).join("")}${day.map(card).join("")}</div>`:`<section class="card"><h2>${dataReady?"No topics yet":"Loading topics"}</h2>${dataReady?"<p>New topics will show up here.</p>":""}</section>`}</main>`,"topics");
+ onTopics=!dataReady;
+ app.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>topicPage(day[b.dataset.i]));app.querySelectorAll("[data-b]").forEach(b=>b.onclick=()=>bookPage(books[b.dataset.b]));
+}
+function bookPage(b,at){
+ let g="";
+ page(`<main class="wrap stack pad" style="gap:6px;padding-top:14px"><button class="back" id="all">All topics</button><div style="margin-bottom:14px"><h1 lang="hi">${esc(b.hi||b.en)}</h1><p class="soft">${esc(b.en)}, ${b.topics.length} topics, ${b.topics.reduce((n,t)=>n+t.questions.length,0)} questions</p></div><div class="tl">${b.topics.map((t,i)=>{const n=t.group?.en!==g;g=t.group?.en;return(n&&t.group?`<h2 class="gh" lang="hi">${esc(t.group.hi)}<small lang="en">${esc(t.group.en)}</small></h2>`:"")+card(t,i)}).join("")}</div></main>`,"topics");
+ $("#all").onclick=topicsPage;app.querySelectorAll("[data-i]").forEach(x=>x.onclick=()=>topicPage(b.topics[x.dataset.i]));
  if(at>=0)app.querySelector(`[data-i="${at}"]`).scrollIntoView({block:"center"});
 }
-const point=x=>{const[a,...e]=x.split(" | ");return e.length?`<p class="bi">${rich(a)}<span class="en" lang="en">${rich(e.join(" | "))}</span></p>`:`<p>${rich(a)}</p>`};
-function topicPage(t){
- const s=tpStat(t),all=s.done===s.N,bk=t.book?bookTopics():[],at=bk.indexOf(t),nx=bk[at+1],main=all?"Start again":s.done?"Continue questions":`Start ${s.N} questions`;
- page(`<main class="wrap stack pad" style="gap:16px;padding-top:14px"><button class="back" id="all">${t.book?"All book topics":"All topics"}</button><div><span class="tag">${esc(sub(t.subject))}</span><h1 lang="hi">${esc(t.hi)}</h1><p class="soft">${esc(t.en)}</p></div>
- <section class="card next">${s.done?`<div class="three" style="margin:0"><div><b class="g">${s.right}</b>Correct</div><div><b class="r">${s.wrong.length}</b>Wrong</div><div><b class="soft">${s.N-s.done}</b>Left</div></div>`:`<div class="facts">${t.book?`<span>Book pages ${esc(t.pages)}</span>`:`<span>About ${Math.round(words(t)/100)*100} words</span>`}<span>${s.N} questions</span><span>No timer</span></div>`}
- <button class="btn sun" data-go>${main}</button>${s.wrong.length?`<button class="btn alt" id="redo">Redo wrong ones (${s.wrong.length})</button>`:""}${all?share(`*${t.en}*\n${user}: ${s.right} / ${s.N} correct`):""}</section>
- <div class="nt" lang="hi">${(t.notes||[]).map(n=>`<section class="card" style="display:grid;gap:10px">${n.title?`<h2>${esc(n.title)}</h2>`:""}${n.points.map(point).join("")}</section>`).join("")}</div>
- <button class="btn ${nx&&all?"alt":"sun"}" data-go>${main}</button>${nx?`<button class="btn ${all?"sun":"alt"}" id="nt">Next topic: ${esc(nx.en)}</button>`:""}</main>`,"topics");
- $("#all").onclick=t.book?()=>bookPage(at):topicsPage;if(nx)$("#nt").onclick=()=>topicPage(nx);app.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>topicQuiz(t));if($("#redo"))$("#redo").onclick=()=>topicQuiz(t,true);
+const point=x=>{const[a,...e]=String(x).split(" | ");return e.length?`<p class="bi">${rich(a)}<span class="en" lang="en">${rich(e.join(" | "))}</span></p>`:`<p>${rich(a)}</p>`};
+const day=d=>new Date(d+"T00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});
+// Long notes are split into pages of about 900 words, always between sections
+const notePages=t=>{const P=[[]];let w=0;for(const n of t.notes){const x=nw(n);if(w&&w+x>PAGE*1.25){P.push([]);w=0}P.at(-1).push(n);w+=x}return P};
+function topicPage(t,pg=0){
+ const s=tpStat(t),all=s.N>0&&s.done===s.N,b=books.find(b=>b.id===t.book),bk=b?b.topics:[],at=bk.indexOf(t),nx=bk[at+1],P=notePages(t),w=words(t);pg=Math.min(pg,P.length-1);
+ const main=all?"Start again":s.done?`Continue, ${s.N-s.done} left`:`Start ${s.N} questions`,dates=new Set(t.notes.map(n=>n.date)).size>1||t.newestFirst;let ld="";
+ page(`<main class="wrap stack pad" style="gap:16px;padding-top:14px"><button class="back" id="all">${b?"All book topics":"All topics"}</button><div><span class="tag">${esc(sub(t.subject))}</span><h1 lang="hi">${esc(t.hi||t.en)}</h1><p class="soft">${esc(t.en)}</p></div>
+ ${s.N?`<section class="card next">${s.done?`<div class="three" style="margin:0"><div><b class="g">${s.right}</b>Correct</div><div><b class="r">${s.wrong.length}</b>Wrong</div><div><b class="soft">${s.N-s.done}</b>Left</div></div>`:`<div class="facts">${t.pages?`<span>Book pages ${esc(t.pages)}</span>`:w>100?`<span>About ${Math.round(w/100)*100} words</span>`:""}<span>${s.N} questions</span><span>No timer</span></div>`}
+ <button class="btn sun" data-go>${main}</button>${s.wrong.length?`<button class="btn alt" id="redo">Redo wrong ones (${s.wrong.length})</button>`:""}${all?share(`*${t.en}*\n${user}: ${s.right} / ${s.N} correct`):""}</section>`:""}
+ <div class="nt" id="nt0" lang="hi"><div class="nh" lang="en"><h2>${P.length>1?`Notes, page ${pg+1} of ${P.length}`:"Notes"}</h2><button class="lst" id="sayall">🔊 सुनो</button></div>${P[pg].map(n=>{const d=dates&&n.date&&n.date!==ld?`<p class="soft" lang="en"><b>${day(n.date)}</b></p>`:"";ld=n.date;return d+`<section class="card" style="display:grid;gap:10px">${n.title?`<div class="nh"><h2>${esc(n.title)}</h2><button class="lst" data-say aria-label="Listen to this part">🔊</button></div>`:""}${n.points.map(point).join("")}</section>`}).join("")}</div>
+ ${P.length>1?`<div class="two" style="margin:0"><button class="btn alt" id="pb" ${pg?"":"disabled"}>Previous page</button><button class="btn" id="pn" ${pg<P.length-1?"":"disabled"}>Next page</button></div>`:""}
+ ${s.N&&pg===P.length-1?`<button class="btn ${nx&&all?"alt":"sun"}" data-go>${main}</button>`:""}${nx?`<button class="btn ${all?"sun":"alt"}" id="nt">Next topic: ${esc(nx.en)}</button>`:""}</main>`,"topics");
+ const spk=[...app.querySelectorAll("#nt0 .card h2,#nt0 .card p")];$("#sayall").onclick=()=>listen(spk);
+ app.querySelectorAll("[data-say]").forEach(x=>x.onclick=()=>listen(spk,spk.indexOf(x.previousElementSibling)));
+ const turnTo=n=>{topicPage(t,n);$("#nt0").scrollIntoView()};
+ $("#all").onclick=b?()=>bookPage(b,at):topicsPage;if(nx)$("#nt").onclick=()=>topicPage(nx);if(P.length>1){$("#pb").onclick=()=>turnTo(pg-1);$("#pn").onclick=()=>turnTo(pg+1)}
+ app.querySelectorAll("[data-go]").forEach(x=>x.onclick=()=>topicQuiz(t));if($("#redo"))$("#redo").onclick=()=>topicQuiz(t,true);
 }
+// Asks at most 50 at a time. The rest come with the next Continue.
 function topicQuiz(t,redo){
- let s=tpGet(t);if(!s||!redo&&s.ans.every(Boolean)){s={order:newOrder(t),ans:Array(t.questions.length).fill(""),cur:0};tpSet(t,s)}
- const full=arrange(t,s.order),idx=redo?tpStat(t).wrong:full.map((_,k)=>k),Q=idx.map(k=>full[k]),N=Q.length,A=redo?Array(N).fill(""):s.ans,ui=stepper(`<strong>${redo?"Wrong ones":"Topic"}</strong>`,N);let i=redo?0:Math.min(s.cur||0,N-1);
+ let a=tpGet(t);if(!redo&&a.every(x=>x[2]))a=shuf(a).map(([k,o])=>[k,shuf(o),""]);tpSet(t,a);
+ const first=a.findIndex(x=>!x[2]),from=Math.floor(first/BLOCK)*BLOCK,idx=redo?tpStat(t).wrong.slice(0,BLOCK):a.map((_,k)=>k).slice(from,from+BLOCK),Q=idx.map(k=>tpQ(a[k])),N=Q.length,A=redo?Array(N).fill(""):idx.map(k=>a[k][2]),ui=stepper(`<strong>${redo?"Wrong ones":"Topic"}</strong>`,N);let i=redo?0:first-from;
  const mark=k=>A[k]?A[k]===Q[k].answer?"good":"bad":"",end=()=>topicPage(t);
- const draw=()=>{const q=Q[i];if(!redo){s.cur=i;tpSet(t,s)}
+ const draw=()=>{const q=Q[i];
   ui.body.innerHTML=`<section>${qHtml(q)}${A[i]?checked(q,A[i]):`<div class="opts">${q.options.map((o,k)=>optRow(L[k],o,"","",`data-l="${L[k]}"`)).join("")}</div>`}</section>`;bindStar();
-  ui.body.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{A[i]=b.dataset.l;if(redo&&A[i]===q.answer)s.ans[idx[i]]=A[i];tpSet(t,s);active();draw()});
+  ui.body.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{A[i]=b.dataset.l;if(!redo||A[i]===q.answer)a[idx[i]][2]=A[i];tpSet(t,a);active();draw()});
   ui.paint(i,mark);$("#prev").disabled=!i;$("#nx").textContent=i<N-1?"Next":"Finish";scrollTo(0,0)};
  app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{i=+b.dataset.k;draw()});
  $("#prev").onclick=()=>{i--;draw()};$("#quit").onclick=end;$("#nx").onclick=()=>{if(i<N-1){i++;draw()}else end()};draw();
@@ -381,7 +475,15 @@ function progress(){
  const text=`*${user}'s BPSC progress*\nTests passed: ${ok} / ${papers.length}\nBest score: ${num(top)}%\nStreak: ${st} days`+(subs.length?`\nWeakest topic: ${sub(subs[0][0])}\nStrongest topic: ${sub(subs.at(-1)[0])}`:"");
  page(`<section class="hero"><div class="wrap"><div><h1>Your progress</h1><p>${ok} of ${papers.length} tests passed</p></div></div></section><main class="wrap over stack pad" style="gap:18px"><section class="st"><div><b>${st}</b>day streak</div><div><b>${num(top)}%</b>best score</div><div><b>${fx}</b>mistakes fixed</div></section>
  <section class="card"><h2>By subject</h2>${subs.length?`<p class="soft">Weakest first</p>${subs.map(([k,[a,b]])=>`<div class="sb"><div><span>${ico(k)} ${esc(sub(k))}</span><strong>${Math.round(a/b*100)}%</strong></div><i><b style="width:${a/b*100}%"></b></i></div>`).join("")}`:"<p>Finish your first test to see which subjects are strong and which need work.</p>"}</section>
- <section class="card"><h2 style="margin-bottom:14px">Badges</h2><div class="bd">${B.map(([i,t,d,y])=>`<div class="${y?"":"no"}"><i aria-hidden="true">${i}</i><strong>${t}</strong>${y?"Earned":d}</div>`).join("")}</div></section>${share(text)}</main>`,"prog");
+ <section class="card"><h2 style="margin-bottom:14px">Badges</h2><div class="bd">${B.map(([i,t,d,y])=>`<div class="${y?"":"no"}"><i aria-hidden="true">${i}</i><strong>${t}</strong>${y?"Earned":d}</div>`).join("")}</div></section>${share(text)}
+ <section class="card next"><h2>Backup</h2><p>Your scores are kept in this browser. Save a copy so they can be brought back on any phone.</p><button class="btn alt" id="bsave">Save backup</button><button class="btn alt" id="bload">Restore backup</button><input type="file" id="bfile" accept=".json,application/json" hidden><p id="bmsg" role="status" hidden></p></section></main>`,"prog");
+ const say=x=>{$("#bmsg").hidden=false;$("#bmsg").textContent=x};
+ $("#bsave").onclick=()=>{const d={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith("rt_"))d[k]=localStorage.getItem(k)}
+  const a=document.createElement("a"),t=new Date;a.href=URL.createObjectURL(new Blob([JSON.stringify({backup:"rashmi-test",data:d})],{type:"application/json"}));a.download=`rashmi-progress-${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}.json`;a.click();say("Backup saved in Downloads.")};
+ $("#bload").onclick=()=>$("#bfile").click();
+ $("#bfile").onchange=async e=>{let d;try{const j=JSON.parse(await e.target.files[0].text());if(j.backup!=="rashmi-test")throw 0;d=Object.entries(j.data).filter(([k,v])=>k.startsWith("rt_")&&typeof v=="string");d.forEach(([,v])=>JSON.parse(v))}catch{return say("This is not a backup file from this page.")}
+  dlg.innerHTML=`<h2>Restore this backup?</h2><p style="margin:6px 0 20px">The scores now on this phone will be replaced by the ones in the file.</p><div class="row"><button class="btn" id="y">Restore</button><button class="btn alt" id="n">Cancel</button></div>`;dlg.showModal();e.target.value="";
+  $("#n").onclick=()=>dlg.close();$("#y").onclick=()=>{d.forEach(([k,v])=>localStorage.setItem(k,v));dlg.close();user=mem.get("name",user);progress()}};
 }
 
 /* ---------- Games ---------- */
